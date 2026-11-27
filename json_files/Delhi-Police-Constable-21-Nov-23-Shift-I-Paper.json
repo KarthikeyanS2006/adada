@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The study of rocks is called Petrology (शैल विज्ञान). It is derived from Greek words 'petra' meaning rock and 'logos' meaning study.",
-        "tanglish": "Kalgalin adhayanathai Petrology endrum peyaridalaam. Idhu 'petra' (parai/kal) matrum 'logos' (adhayanam) endra Greek solgalin uruvakkappattadhu."
+        "english": "The study of rocks is called Petrology or 'Shail Vigyan'. It is a branch of geology that deals with the origin, structure, and composition of rocks. Phal Vigyan refers to Pomology (study of fruits), Kavak Vigyan refers to Mycology (study of fungi), and Mrida Vigyan refers to Pedology (study of soil).",
+        "tanglish": "Kalgalin aivu Petrology endrum Shail Vignanam endrum sollappadum. Ithu geology oda oru pakkam. Phal Vignanam pazhangal padikkum, Kavak Vignanam poochikal (fungi) padikkum, Mrida Vignanam mannai padikkum."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Single citizenship is a unitary feature, not federal. In a federal system, there is usually dual citizenship, but India has single citizenship where every citizen is a citizen of India only.",
-        "tanglish": "Otrai nagarigam (Single Citizenship) endradhu otrariya (unitary) thanmai, samaya anivagam (federal) alla. Samaya anivaga thittangalil irandu nagarigangal irukkum, anaigarathil India otrai nagarigam mattume kondirukkirathu."
+        "english": "Single citizenship is not a federal feature; it is a unitary feature. In a true federal system like the USA, there is dual citizenship (citizen of the country and the state). However, India follows single citizenship where every citizen is a citizen of India only, regardless of their state. Written constitution, division of powers between Centre and States, and independent judiciary are federal features.",
+        "tanglish": "Oru nagara thiramam (single citizenship) endradhu federal svabhaavam illai, idhu unitary tharamana vishesham. Federal system la irandaithiramam irukkum, aanaal India oru thiramam than irukkiradhu. Ezhuttha mudivu, sakthi panguvadaivu, suyatchi nyayappalivum federal svabhaavangal."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the 2011 Census, Puducherry had the highest sex ratio of 1037 females per 1000 males among Union Territories.",
-        "tanglish": "2011 maanila adippadayathin anusaram, Kuducheryil (Puducherry) 1000 aanukku 1037 pendir endrum linganupatham irundhadhu, idhu kendrasaanupradesangalil adhigam."
+        "english": "According to the 2011 Census, Puducherry had the highest sex ratio among Union Territories with 1037 females per 1000 males. Dadra and Nagar Haveli had 774, Delhi had 868, and Daman and Diu had 618 females per 1000 males.",
+        "tanglish": "2011-il nadatha janakkanaanaipadhaiyil, Puducherry than kendra paalivu pradesangalil asthaana lingaanupatham kondirundhadhu (1000 aangalukku 1037 pengal). Dadra and Nagar Haveli 774, Delhi 868, Daman and Diu 618 irundhadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the UNDP Human Development Report 2021-22, India was ranked 132nd with an HDI value of 0.633.",
-        "tanglish": "UNDP Manitha Valarchi Arikkai (HDR) 2021-22 anusaram, India 132-am idathil HDI maanila 0.633-udan irundhadhu."
+        "english": "According to the UNDP Human Development Report 2021-22 (released in 2022), India was ranked 132nd among 191 countries with an HDI value of 0.633. This was an improvement from the previous year's rank of 131.",
+        "tanglish": "UNDP Manitha viraippu arikkai 2021-22 anusaaram, India 132-aavadhu sthaanathil irundhadhu. Ithu 191 deshngalukku madhiyil mudivariyappaduthapattadhu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The concept of Rule of Law was borrowed from the United Kingdom (British Constitution). It means everyone is equal before the law.",
-        "tanglish": "Sattathin Aazhvalarchi (Rule of Law) endra karuththu Britain (United Kingdom) samvidhanathilirundhu eduthukkappattadhu. Idhu sattam munbu ellorum saman endra porul."
+        "english": "The concept of 'Rule of Law' was adopted from the United Kingdom (UK). It was popularized by A.V. Dicey. Germany contributed the concept of Emergency provisions, USA contributed written constitution and judicial review, and France contributed the principles of liberty, equality, and fraternity.",
+        "tanglish": "Kanoonin aatchi (Rule of Law) endra karutthu Britain (UK) irundhu eduthukondaadu. A.V. Dicey idhai prachuram aaki irundhar. Germany oreemai kaalam neram poruḷgalai, America ezhuttha constitution and nyaya parisodhanaiyai, France svatantryam, samathuvam, paṅkuttaiyum kondu vandhadhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "'Untouchable' was written by Mulk Raj Anand in 1935. It depicts the caste system and a day in the life of Bakha, an untouchable sweeper.",
-        "tanglish": "'Untouchable' endra puthagam Mulk Raj Anand 1935-il ezhuthiyadhu. Idhu thanithasai vaga nindha thodu meendumavar Bakha vazhkaiyai matrum jathi thottathai varnigirathu."
+        "english": "'Untouchable' was written by Mulk Raj Anand and published in 1935. It depicts the social exclusion and discrimination faced by sweepers and latrine cleaners in India's caste system. The protagonist Bakha is a sweeper who faces severe ostracism from society.",
+        "tanglish": "'Untouchable' novel Mulk Raj Anand ezhudhi 1935-il veli vanthatu. Ithu India jaathi thotta padhivirku ketta padukai theekkuthal aalugalin nilamaiyai sitharikiradhu. Nayagan Bakha oru theekkuthal aal (sweeper)."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The original Constitution of India had 8 Schedules. Currently, there are 12 Schedules after various amendments.",
-        "tanglish": "India Samvidhanathil moolathil 8 Anusuigal (Schedules) irundhana. Pala samargaalaka thittangalukku pinbu, ippothu 12 Anusuigal ullana."
+        "english": "The Indian Constitution originally had 8 Schedules when it came into force on 26th January 1950. Currently, there are 12 Schedules. The 9th Schedule was added in 1951 by the 1st Constitutional Amendment, and the 10th, 11th, and 12th were added through amendments in 1985 and 1992 respectively.",
+        "tanglish": "Indian Constitution 1950 January 26-il arambhikkum podhu 8 anusoocigal (schedules) irundhadhu. Ipo 12 irukkiradhu. Mudal maatram 1951-il 9-aavadhu, 52-aavadhu maatram 1985-il 10-aavadhu, 73-74 maatrangal 1992-il 11, 12-aavathai saervithadhu."
       }
     }
   ]

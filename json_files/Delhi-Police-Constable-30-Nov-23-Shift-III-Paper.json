@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 118 of the Indian Constitution states that the Speaker of the Lok Sabha presides over the joint sitting of the two Houses of Parliament (Lok Sabha and Rajya Sabha). In the absence of the Speaker, the Deputy Speaker presides.",
-        "tanglish": "India Sambidhanathin Article 118 prakaaram, Lok Sabha Speaker thane Parliament'oda rendu mandrangalum serndha sadhasai nadathi vaikiraar."
+        "english": "Article 118 of the Indian Constitution deals with the procedure for joint sittings of Parliament. When both Houses disagree on a bill, a joint sitting is called, which is presided over by the Speaker of the Lok Sabha. If the Speaker is absent, the Deputy Speaker presides.",
+        "tanglish": "India Constitution la Article 118 sollurathu, Parliament rendu houses um orey nerathula sernthu meeting pannum bothu, adhukku Lok Sabha Speaker than thalaivar aaga iruppar. Adhu than joint sitting ku mudhal aal."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Mrinalini Sarabhai, the renowned Indian classical dancer, was invited to perform at the coronation festivities of Queen Elizabeth II in 1953. She was a celebrated Bharatanatyam and Kathakali exponent.",
-        "tanglish": "Periya Bharatanatyam aatchariyum aana Mrinalini Sarabhai, 1953'la Queen Elizabeth II coronation vizhavukku aatam aada alaikkappattar."
+        "english": "In 1953, during the coronation festivities of Queen Elizabeth II, Mrinalini Sarabhai, a renowned Indian classical dancer and choreographer, was invited to perform. She was a pioneer of Bharatanatyam and Kuchipudi dance forms.",
+        "tanglish": "1953 varusham Queen Elizabeth II coronation vizhavil, Mrinalini Sarabhai, periya Bharatanatyam dancer, avaru perform pannar. Avaru Indian classical dance ku oru aadhi founder."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Baking soda is chemically known as sodium hydrogen carbonate or sodium bicarbonate with the formula NaHCO3. It is used as a leavening agent in baking and also has medicinal uses as an antacid.",
-        "tanglish": "Baking soda'yin rasayanap peyar sodium hydrogen carbonate (NaHCO3). Idhu bakery'le upayogikkappadum, marundu'vagavum upayogikkappadum."
+        "english": "Baking soda is chemically known as sodium hydrogen carbonate or sodium bicarbonate with the formula NaHCO3. It is commonly used in baking as a leavening agent and also has various household uses.",
+        "tanglish": "Baking soda oda yaravu peyar sodium hydrogen carbonate (NaHCO3). Idhu bake pannum bothu foam aaga use pandradhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The basic attributes of Dhamma mentioned in Ashokan edicts include truthfulness (Satya), compassion (Karuna), charity (Dana), purity, gentleness, and respect for elders. Celibacy is not specifically mentioned as a basic attribute of Dhamma in the Ashokan edicts.",
-        "tanglish": "Ashokan kalvettugalil sonna Dhamma moola gunangal: Satyam, Karunai, Dhaanam. Brahmacharyam (Celibacy) ithu moola gunangalil ondalla."
+        "english": "Ashoka's Dhamma emphasized moral and ethical living including truthfulness (sacca), compassion (daya), and charity (dana). While purity and self-control were mentioned, celibacy (brahmacharya) was not emphasized as a basic attribute for the general populace in the edicts; it was more relevant to monastic life.",
+        "tanglish": "Ashoka edict la sathiyam, karunai, dhanam ellam solliyirukku. Aana bramhacharyam (celibacy) basic attribute illa, adhu monks mattum follow pannum."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Gopuram is the ornate entrance gateway tower found at the entrance of South Indian Hindu temples. It is a distinctive feature of Dravidian temple architecture, often elaborately decorated with sculptures.",
-        "tanglish": "South India kovilgalil, kovilukku munnadi irukkira alankaramana thiravai Gopuram endru solvathu. Idhu Dravida kovil kalachara design'oda mukkiyamaana amsam."
+        "english": "Gopuram is the ornate, monumental entrance tower found at the entrance of Hindu temples in South India, particularly in Tamil Nadu. It is pyramid-shaped and richly decorated with sculptures of deities, mythical figures, and ornamental designs.",
+        "tanglish": "South India temple la irukka alankara kodungal, malai mathiri irukkum, adhu than Gopuram. Idhu temple kku munnadi irukkum entrance."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "According to Census 2011, Lakshadweep is the Union Territory with the lowest population (64,473), followed by Daman and Diu (243,247). Dadra and Nagar Haveli had a population of 343,709, and Puducherry had 1,247,953.",
-        "tanglish": "2011 Jananganaanmai kanakku prakaaram, Lakshadweep thane India'la ellaa Union Territory'kale kammi janathaiyum kondathu (64,473 janangal)."
+        "english": "According to the Census 2011, Lakshadweep is the Union Territory with the lowest population in India, with a population of approximately 64,473. It is an archipelago off the coast of Kerala in the Arabian Sea.",
+        "tanglish": "2011 Census prakaram, India la irukkira Union Territory ellam paarthum Lakshadweep than romba kammi janathai kondathu. Idhu Kerala kumaram ariya samudhirathula irukkum theevira kuppam."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Sumit Antil won the gold medal in the Men's Javelin Throw F46 category at the Para Athletics World Championships 2023 held in Paris. He is a renowned Indian Paralympic javelin thrower.",
-        "tanglish": "Sumit Antil, 2023 Para Athletics World Championships'le Men's Javelin Throw F46 category'il thanga medal adaiyndhaar. Avar oru pravala Indian Paralympic veeran."
+        "english": "Sumit Antil won the gold medal in the Men's Javelin Throw F46 category at the Para Athletics World Championships 2023 held in Paris. He is an Indian Paralympic javelin thrower who holds the world record in his category.",
+        "tanglish": "Sumit Antil 2023 Para Athletics World Championships la Men's Javelin Throw F46 category la Gold medal vanginar. Avaru oru Indian Paralympic veeran."
       }
     }
   ]

@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Banganga Festival is celebrated in Maharashtra. It is organized at the Banganga Tank in Mumbai to pay tribute to Lord Rama.",
-        "tanglish": "Banganga Festival endradhu Maharashtra rasiyil ullathu. Idhu Mumbai il ulla Banganga Tank il Lord Ramarukku vanangga thondubadi seiyya nadakkum utsavam."
+        "english": "The Banganga Festival is celebrated in Maharashtra, specifically in Mumbai at the Banganga Tank in Walkeshwar. It is an annual festival held to pay tribute to Lord Rama.",
+        "tanglish": "Banganga thiruvizha Maharashtra'vil, visheshamaga Mumbai'yil ulla Walkeshwar'il Banganga tank'il varushanthorum nadathapadugirathu. Idhu Lord Rama'vukku padangkettum oru thiruvizha."
       }
     },
     {
@@ -45,7 +45,7 @@
         {
           "id": "2",
           "text": "3.2% per annum",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "3",
@@ -55,12 +55,12 @@
         {
           "id": "4",
           "text": "4% per annum",
-          "is_correct": true
+          "is_correct": false
         }
       ],
       "explanation": {
-        "english": "During the period 2007-2012 (11th Five Year Plan), the agricultural output grew at the rate of 4% per annum due to the provision of credit facilities to farmers.",
-        "tanglish": "2007-2012 kaalathil (11th Five Year Plan kalam), vivaasayigalukku nenjaka sagaligal kittanathaala, vivaasai thoguppu 4 percent per annum endra vegathila valarndhathu."
+        "english": "During the 11th Five Year Plan (2007-2012), the agricultural growth rate in India was approximately 3.2% per annum, attributed to improved credit facilities and other reforms.",
+        "tanglish": "Pathinonduvetriani Five Year Plan (2007-2012) kaalathil, India'vil vivasaya utpada valarchi sadharanamaaga varushathukku 3.2% aaga amaithu. Idhu thara nerkaati vaasilgal matrum seyalpadugal nimitham nerpathaaga indha valarchi adaiyapetrathu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Jyotiba Phule was a social reformer who dedicated his life for the upliftment of Dalits and women. In 1848, he opened the first school for girls from lower castes along with his wife Savitribai Phule. He founded the Satyashodhak Samaj (Truth-seekers' Society) in 1873 to fight against caste discrimination.",
-        "tanglish": "Jyotiba Phule oru samudhaaya seyyali. Avar Dalitkal matrum pengaludan uyarchi kaaga than vazhkaiya arppanithaar. 1848 aandil avar manaivi Savitribai Phule oda serndhu thaazhndha chamuthira pengalukaga palli thuranthaar. 1873 il jaathi vethuppinai edhirththu porada Satyashodhak Samaj aarambithaar."
+        "english": "Jyotirao Govindrao Phule was a social reformer who worked for the upliftment of Dalits and women. He opened the first school for girls in India in 1848 with his wife Savitribai Phule, and founded the Satyashodhak Samaj (Truth-seekers' Society) in 1873.",
+        "tanglish": "Jyotirao Govindrao Phule (Jyotiba Phule) oru samudhaaya thiruthar. Avar Dalits matrum pengalin uyarchikkaaga than vazhkhaiyai sadhithaar. 1848-il than manaivi Savitribai Phule'udan serndhu keel jaathi pengalukkaaga oru pallikoodam thirandhaar. 1873-il Satyashodhak Samaj'ai uruvakinaar."
       }
     }
   ]

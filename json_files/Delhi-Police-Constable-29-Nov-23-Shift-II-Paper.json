@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Hariprasad Chaurasia is the renowned flautist who founded the Vrindavan Gurukul in both Mumbai and Bhubaneshwar to promote and teach Indian classical music.",
-        "tanglish": "Hariprasad Chaurasia padhu periya bansuri vaasippavar. Avar Bharatha isaiyai valartha matrum karpikka, Mumbai matrum Bhubaneshwaril Vrindavan Gurukulai thondaiyunar."
+        "english": "Hariprasad Chaurasia, the renowned Indian classical flautist, founded the Vrindavan Gurukul in Mumbai and Bhubaneshwar to promote Hindustani classical music.",
+        "tanglish": "Hariprasad Chaurasia endra periya flute kalaignar dhaan Mumbai matrum Bhubaneshwar-il Vrindavan Gurukul-ai therivithu Hindustani ilakiya music-ai valarppatharku matroru idamaga maatrinaar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Pandita Ramabai was a social reformer who established the Mukti Mission in Pune in 1889 to provide shelter and education for young widows who were abandoned and mistreated.",
-        "tanglish": "Pandita Ramabai oru samuthaaya sapirumaichiyaalar. Avar 1889-il Pune-nagariyil Mukti Mission-aarambithaar. Idhu thalaimuraiyillaamal vittu vidappattaum thunbappattaum irundha indha penkalukku thangal idam matrum kalvi kidaikkum."
+        "english": "Pandita Ramabai was a social reformer who established the Mukti Mission in Pune in 1889 to provide shelter and education for widows, especially those who were abandoned by their families.",
+        "tanglish": "Pandita Ramabai oru samudhaaya seythi. Avar 1889-aam aandu Pune-il vidhavai pengalukku illam tharavu matrum kalvi tharavendum endru Mukti Mission-ai thodanginaar."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Fundamental Rights aim to promote democracy, prevent tyranny, and establish rule of law. They protect individual liberties against state interference rather than driving citizens towards government objectives.",
-        "tanglish": "Moola urimaigal rajanayaga demograsi-ai valartha, thanaadhigaara aalumaiyai thadukka, matrum seyyal murai aatchiyai uruvakkiva. Arasaangathin nokangalukku anugamikka nagarigalai thalluradhu indha urimaigalin pakuthi kadu, endraalum indha urimaigal nattin mela aniyaaya ham seyrpadvaadha parkkum."
+        "english": "Fundamental Rights aim to protect individual liberties, prevent tyranny, and ensure rule of law. They restrain the government from interfering with individual freedom, rather than driving citizens towards government objectives.",
+        "tanglish": "Moola udhigal tamil maanavarin sorpattaigalaiyum, koozhiadithalai thadukkum, maanool aaluchiyai nirmikkum. Aanal arasiyin udhavaangalukku maanavargalai eduiththukkondhupoha dhaan moola udhigal oda dhayagam illai."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Daang is a traditional tribal dance form associated with the Rathwa, Bhil and Bhilala tribes primarily residing in the Gujarat region, performed during festivals and celebrations.",
-        "tanglish": "Daang endradhu Gujarat maanilathu Rathwa, Bhil matrum Bhilala kaattu makkaludan uruthi paadiya aatam. Pandigai kaalangalil idhai aadaravaaha aaduvaargal."
+        "english": "Daang is a vibrant folk dance performed by the tribal communities of Gujarat, particularly during festivals and celebrations.",
+        "tanglish": "Daang endra aadivase kalai Gujarat maanilaththil ola aadivaseer galurundhu viladum koluththamana nadagam."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The first phase of the Green Revolution primarily benefitted states with good irrigation facilities like Punjab and Uttar Pradesh. While Andhra Pradesh also benefitted, the option with Punjab, Andhra Pradesh and Uttar Pradesh is the most appropriate among the given choices.",
-        "tanglish": "Pachai yedhal maathattin muthal paagam sirangu velayanigal nalla irundha maanilangalaikkadaiya payana paduthiyadhu, adhaiyum Punjab matrum Uttar Pradesh serkkalaam. Andhra Pradesh-um payanalaithan aanalum, kodutha thayvigalil Punjab, Andhra Pradesh matrum Uttar Pradesh ovvoru sandharbathukku yogyamaana badhu."
+        "english": "The first phase of the Green Revolution primarily benefited states with well-developed irrigation like Punjab, Haryana and Western Uttar Pradesh. Among the given options, the combination including Uttar Pradesh is the most accurate.",
+        "tanglish": "Pacchai pongiyal muthal kadam neerppaasanaiyum payojanangalum niraindha Punjab, Haryana, Uttar Pradesh maanilangal payanpetra. Kodukkappatta vaaipugalil Uttar Pradesh ulla pathil dhaan sariyaanathu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The lithosphere is the rigid outer part of the Earth, consisting of the crust and the upper part of the mantle. It is brittle and broken into tectonic plates.",
-        "tanglish": "Lithosphere endradhu bhoomiyin rigid-aana mel paagam. Idhu maippum matrum matthalin mel paagamum ondru serndha urupu. Idhu brittle-aagavum tektonic plates-aaga pirigiyadhaagavum irukkum."
+        "english": "The lithosphere is the rigid, outermost shell of the Earth, consisting of the crust and the uppermost part of the mantle.",
+        "tanglish": "Lithosphere endradhu bhoomiyin murivu matrum upper mantle oda sattaiyaana paagangalai odaikkattum."
       }
     }
   ]

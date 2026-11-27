@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Jashan-e-Mihragan is a Zoroastrian festival celebrated by the Parsi community. Songkran is a Thai festival, Milad-un-Nabi is celebrated by Muslims, and Deepawali is a Hindu festival.",
-        "tanglish": "Paris samudhaayathinar aagavippadhu Jashan-e-Mihragan. Idhu Zoroastrian madha Paris janaangal aaradhikkum pandigai. Songkran Thai country utsavam, Milad-un-Nabi Islam pandigai, Deepawali Hindu kadhai utsavam."
+        "english": "Jashan-e-Mihragan (also known as Mehregan) is an important festival celebrated by the Parsi community, who follow Zoroastrianism. Songkran is a traditional Thai festival, Milad-un-Nabi is celebrated by Muslims to commemorate the birth of Prophet Muhammad, and Deepawali is a major Hindu festival of lights.",
+        "tanglish": "Jashan-e-Mihragan endha vizha Parisi samudhaya aalgal vizhukkindra mukkiyamana vizha. Songkran Thai nadu vizha, Milad-un-Nabi Muslimkal vizha, Deepawali Hindu samaya vizha."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Devaluation of currency makes imports more expensive and exports cheaper. Therefore, imports decreased (not increased) while exports increased. It also encouraged foreign capital inflow.",
-        "tanglish": "Rupaiyai vilai kuraithal imports kodumaiyaaga maarum, athanaal edugeivu shrinkkum. Athigarithalum, edurgei vilai kuraiyum endru edurgei shrinkkku. Idhuthan foreign capital vidaithalai paanum."
+        "english": "Currency devaluation makes domestic goods cheaper for foreign buyers (increasing exports) and foreign goods more expensive for domestic buyers (decreasing imports). It also attracts foreign capital due to cheaper asset prices. Therefore, increased imports is not an effect of devaluation.",
+        "tanglish": "Rupai devaluation seidhal export kal vilai kammi aagum, import kal vilai athigamagum. Athanal import kammi aagum, mila vilaiyal foreigners invest seivadhal foreign capital inflow athigamagum. Idu than increased imports effect illa."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 32 of the Indian Constitution guarantees five writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto.",
-        "tanglish": "India Arasangam Article 32-kkeezh 5 writs undu: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto."
+        "english": "Article 32 of the Indian Constitution guarantees five types of writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto. This article is considered the 'soul of the Constitution' by Dr. B.R. Ambedkar as it provides the right to constitutional remedies.",
+        "tanglish": "Article 32 Indian Constitution il 5 vidha writs guarantee seyyappattullana. Avai: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto. Dr. B.R. Ambedkar idai Constitution in soul endru sonnar."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Dadabhai Naoroji wrote 'Poverty and Un-British Rule in India' in 1901, which attributed India's poverty to British colonial exploitation.",
-        "tanglish": "Dadabhai Naoroji than 'Poverty and Un-British Rule in India' puthagathin aatchiyar. 1901-yil elaitha ithu, British aalunga India poornessukku kaaranam endru solla vanthaathu."
+        "english": "Dadabhai Naoroji wrote the book 'Poverty and Un-British Rule in India' in 1901, where he propounded the theory of 'Drain of Wealth' from India to Britain. He was a prominent nationalist leader and the first Indian to become a Member of Parliament in Britain.",
+        "tanglish": "Dadabhai Naoroji than 1901 il 'Poverty and Un-British Rule in India' puthagathai ezhuthinar. Idhil Drain of Wealth theory solli irukkar. Avar prominent nationalist, Britain Parliament il poye first Indian MP aanaar."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Vijayalaya, the founder of the Imperial Chola dynasty, established the town of Thanjavur (Tanjore) in the 9th century after capturing the Kaveri delta from the Muttaraiyar.",
-        "tanglish": "Chola samrajya thondri Vijayalaya, 9th century-la Kaveri delta-vai Muttaraiyar idam irundhu vangi Thanjavur nagarai kattinaar."
+        "english": "Vijayalaya, the founder of the Imperial Chola dynasty, captured the Kaveri delta from the Muttaraiyars in the mid-9th century and established the town of Thanjavur (Tanjore) as his capital, building the famous Brihadeeswarar Temple.",
+        "tanglish": "Vijayalaya Imperial Chola dynasty thondaiyavar. 9th century il Muttaraiyar idam irundhu Kaveri delta ai kavalooti Thanjavur nagarai thalaivar sthalamaka kattinar. Ivan than famous Brihadeeswarar Temple kattan."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "These musicians are renowned Sarangi players. The Sarangi is a bowed string instrument prominent in Hindustani classical music.",
-        "tanglish": "I silargal anaivarum Sarangi vaadhiyam vaasithu pugazh periya kalaignerghal. Sarangi endradhu Hindustani classical music-il prasasthmaana tharai vaadhiyam."
+        "english": "Totaram Sharma, Pandit Ayodhya Prasad, Gopal Das and Babu Ram Shanker Pagaldas are renowned Sarangi players. The Sarangi is a bowed, short-necked string instrument used in Hindustani classical music, known as one of the closest instruments to the human voice.",
+        "tanglish": "Ivarghal ellam famous Sarangi vaadhiyaarhal. Sarangi endhavadhu bowed string instrument, Hindustani classical music mila payagiradhu. Idhu manushan voice ku miga samaneenamaana vaadhiyam endru solvadhar."
       }
     }
   ]

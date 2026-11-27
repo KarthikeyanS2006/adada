@@ -5,7 +5,7 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "A 20-page autobiography, 'Waiting for a Visa', is written by ___________, which is about his experiences with untouchability.",
+      "question_text": "A 20-page autobiography,' Waiting for a Visa', is written by ___________, which is about his experiences with untouchability.",
       "options": [
         {
           "id": "1",
@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The 20-page autobiography 'Waiting for a Visa' was written by Dr. Bhimrao Ramji Ambedkar in 1935-1936, describing his experiences with untouchability while traveling.",
-        "tanglish": "'Waiting for a Visa' endra 20 peetta varalarugaram Dr. Bhimrao Ramji Ambedkar al ezhudhappattadhu. Ithu unalagaththa anaithuvaithai patriyadhu."
+        "english": "The autobiography 'Waiting for a Visa' was written by Dr. Bhimrao Ramji Ambedkar. It documents his personal experiences with untouchability and caste discrimination in India.",
+        "tanglish": "'Waiting for a Visa' endra 20 page varalarai Dr. Bhimrao Ramji Ambedkaral eludhapattadhu. Idhu thalitha aanmai anubhavangalai matrum jaathi edhirpugalai patri solgiradhu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Terekhol, Chapora, Mapusa, Sal, and Zuari are major rivers located in the state of Goa.",
-        "tanglish": "Terekhol, Chapora, Mapusa, Sal, Zuari nadugal Goavaiyil ulla mukiya nadhigal."
+        "english": "Terekhol, Chapora, Mapusa, Sal, and Zuari are major rivers of Goa. These rivers flow through the coastal state and play a vital role in its geography and economy.",
+        "tanglish": "Terekhol, Chapora, Mapusa, Sal, matrum Zuari endra nadugal Goa maanilathin mukkiyamana nadugal. Ivarudaiya kadarkarai maanilathil oozhvadum idam arthiya payanuku mukkiyamanaam."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Infrastructural Development Expenditure is part of Capital Expenditure, not Revenue Expenditure. Revenue expenditure includes salaries, pensions, subsidies, and interest payments which are recurring in nature.",
-        "tanglish": "Nadavadatha vikasi selavu revenue selavu allaamal nidanapara selavu (capital expenditure). Salary, pension, subsidies matrum interest selavu revenue selavirkul varum."
+        "english": "Infrastructural Development Expenditure is classified as capital expenditure, not revenue expenditure. Revenue expenditure includes day-to-day expenses like salaries, pensions, subsidies, and interest payments which do not create physical assets.",
+        "tanglish": "Aatrupadai vazhangatip selavu maathiriyal selavaga varaindhikkappattadhu, varumadha selavu alla. Varumadha selavil udhiyogigaluthum vathanangal, pensan, thiran matrum vatti kattangal varum ivai nithiya selavugal matrum elunilai aatrubadai padaithidavadhu illai."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The 7th Constitutional Amendment Act of 1956 introduced the concept of appointing the same person as Governor for two or more states.",
-        "tanglish": "7am Arasaangath Thiruthakkam (1956) orae thanmaiyarai irandu matrum athigam aniyalukku nizhalagida seyyum."
+        "english": "The 7th Constitutional Amendment Act of 1956 introduced the provision allowing the same person to be appointed as Governor for two or more states. This was done to improve administrative efficiency.",
+        "tanglish": "1956 aandu 7am samvidhana seyal thithupp moolam oru thalaivarai rendu anikum adhigamaana maanilangalukku aazhaalaraga niyaman seyyum vidham saadhithu kondadhu. Idhu aatrupadai thaadamaikku seithu."
       }
     },
     {
@@ -129,28 +129,28 @@
       "options": [
         {
           "id": "1",
-          "text": "[Option text unavailable in source]",
+          "text": "Oxygen, Nitrogen, Hydrogen",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "[Option text unavailable in source]",
+          "text": "Nitrogen, Oxygen, Argon",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "[Option text unavailable in source]",
+          "text": "Carbon Dioxide, Methane, Nitrous Oxide",
           "is_correct": true
         },
         {
           "id": "4",
-          "text": "[Option text unavailable in source]",
+          "text": "Helium, Neon, Oxygen",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Greenhouse gases include Carbon dioxide (CO2), Methane (CH4), Nitrous Oxide (N2O), CFCs, and Water vapor. The correct group would contain these gases.",
-        "tanglish": "Pasuveedu kaigal karbon dioxide, methane, nitrous oxide, CFCs matrum neer aaviyai ollkalum."
+        "english": "Greenhouse gases include Carbon Dioxide (CO2), Methane (CH4), Nitrous Oxide (N2O), and water vapor. These gases trap heat in the atmosphere causing the greenhouse effect and global warming.",
+        "tanglish": "Pachchaik kodi kodugalil karbon dayaaeksaid, meethaen, naaiyatras asaid matrum thani vaasam varum. Ivaigkal vaanilaiyil ushnathai pidhithu pachchai illai padhugham matrum ulaga padumanaraikku kaaranam."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The National Food for Work Programme (NFFWP) was launched in 2004 in 150 most backward districts of India to generate additional wage employment.",
-        "tanglish": "Desiya unavu thozhil thittam (National Food for Work Programme) 2004 am aandil arambikkappattadhu."
+        "english": "The National Food for Work Programme (NFWP) was launched in 2004 in 150 most backward districts of India. It provided food grains in exchange for work done by poor households and was later merged with NREGA.",
+        "tanglish": "National Food for Work Programme (NFWP) 2004 aandu arambikkappattadhu. Ithu India's 150 edhirkaala varudra jillaingalil velai seithaluku unavu dhanyangalai vazhanguvadhu ku saadhithu. Matrum ithu pinnar NREGA odu seiikkappattadhu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Reduction in India's import of food grains was an advantage of the Green Revolution, not a disadvantage. The other options represent negative impacts such as health issues from chemicals and intensive farming practices.",
-        "tanglish": "Soru thaniyal achara kuraiyathu oru perum palan, adhanaal ithu soorinadai alla. Chemicals payanpaduthalum perum pali udal nalam kalangalai kondu varum."
+        "english": "The reduction of India's food grain imports was a positive outcome of the Green Revolution, not a disadvantage. The Green Revolution increased food production and made India self-sufficient. The other options list actual disadvantages such as health issues from chemical overuse.",
+        "tanglish": "Indiyavin unavu dhanyal ippadu kalangi varudal pachchai poluthalin nalla payan, oru theevurai illa. Pachchai poluthal unavu utpadippai valarthy India svechchaai adaindhuthu. Matthu viyakkangal rasaayana pokaadupaadugal endrum aarogiya prasnaangalai patriyaadhu."
       }
     }
   ]

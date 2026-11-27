@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Constitutional bodies are established by and derive their authority from the Constitution of India. They are explicitly mentioned in the Constitution itself, unlike statutory bodies which are created by acts of Parliament.",
-        "tanglish": "Samvidhana amaipugal Indiya Samvidhanathinal uruvakkappattu, adhan adhikaarathai padukuvargal. Ithu Samvidhanathil therithamaga koorappattullathu, Parliamentin saatangaal uruvakkappatta satatira amaipugalai vida."
+        "english": "Constitutional bodies are established and defined by the Constitution of India itself, which gives them permanent status and independent existence. They cannot be abolished or modified without amending the Constitution.",
+        "tanglish": "Samvidhaana urupugal India Samvidhaanathalaye amaikkappattu, mudrichuvadikkappattu irukkum. Ivarkalukku staayana nilaiyum svatantra irupum undu. Samvidhaanatthai maatravendumaiyil ataiyal athigarikkavum izhithalikkavum mudiyaathu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Uttar Pradesh has the maximum number of Lok Sabha constituencies with 80 seats, followed by Maharashtra with 48 seats and West Bengal with 42 seats.",
-        "tanglish": "Uttar Pradesh 80 talikaigaludan koodiya mikathaya Lok Sabha sattangalai kondullathu, idanudan Maharashtra 48 matrum Paschim Bengal 42 talikaigalai kondullana."
+        "english": "Uttar Pradesh has 80 Lok Sabha seats, which is the highest among all states in India, followed by Maharashtra (48 seats) and West Bengal (42 seats).",
+        "tanglish": "Uttar Pradeshil 80 Lok Sabha seattugal ullana, idhu Hindiyilulla anaithu maanilangalilum athigam. Thodarndhu Maharashtra (48 seattugal) matrum West Bengal (42 seattugal) ullana."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "When white light passes through a prism, it splits into its constituent colors due to different wavelengths refracting at different angles. This phenomenon is called dispersion.",
-        "tanglish": "Vellai velicham prizsm vinadiyil selumbol, vivittha ala nighangal vivittha konangalil vangugaiyinaal adan padaippugalai pirithu varugindrathu. Indha iyakkam vivarthanam endru peyarpadum."
+        "english": "When white light passes through a prism, it splits into its constituent colors (VIBGYOR) due to different wavelengths refracting at different angles. This phenomenon is called dispersion of light.",
+        "tanglish": "Velliya velicham prism vazhaga sendraal, vividha alai nilangal vividha konangalil vangugirathaal athu athan seyarkaiyana nirangalaga (VIBGYOR) pirigirathu. Indha iyarkaiye velichathin viraivu ena ariyappadugirathu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "In Odisha temple architecture, the Jagamohana is the porch or mandapa located in front of the sanctum (Deul). It serves as an assembly hall and dance pavilion, while Vimana refers to the tower and Gopuram is the gateway.",
-        "tanglish": "Odisha kovil kalacharamar, Jagamohana endrathu Deul munilulladhu mandapam aanathu. Ithu kuzhu mandapam matrum nada mandabamaga sevai seigindrathu, Vimana endrathu kovilin kodungal matrum Gopuram endrathu kisu pagaram."
+        "english": "In Odisha temple architecture, the Jagamohana is the dance pavilion or assembly hall (mandapa) where devotees gather. It is distinct from the Deul (sanctum sanctorum) and Vimana (tower).",
+        "tanglish": "Odisha kovil kattidathil, Jagamohana endrum natana mandapam ena solappadum, idhu bakthargal koottai serum idam. Idhu Deul (sannithi) matrum Vimana (kottagai) idangalil irunthu vithyasamanaathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Fa-Hien (Faxian) was a Chinese Buddhist monk who visited India during the reign of Chandragupta II (Vikramaditya) in the early 5th century CE to collect Buddhist texts. Hiuen-Tsang visited later during King Harshavardhana's reign.",
-        "tanglish": "Fa-Hien (Fakshiyan) oru Cheenana Buddhist samiyanar, 5-am nootrantu adhiyil Chandragupta II (Vikramaditya) arasaandathil Buddhist mozhikaigalai samikaravaendum Indiaku varigaithaar. Hiuen-Tsang piragu Harshavardhana arasan kaalathil varugaithaargal."
+        "english": "Fa-Hien (Faxian) visited India during the reign of Chandragupta II (Vikramaditya) in the early 5th century CE to collect Buddhist texts. Hiuen-Tsang visited during Harshavardhana's reign in the 7th century.",
+        "tanglish": "Fa-Hien (Faxian) 5th century CEil Chandragupta II (Vikramaditya) avargalin araachiyil bauddha grandangalai selavakki Indiavaruku payanam seithaar. Hiuen-Tsang 7th century CEil Harshavardhana araachiyil payanam seithaar."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The Lingayat movement was founded by Basavanna (Basaveshwara), a 12th-century philosopher and social reformer from Karnataka. The community worships Shiva in the form of Linga and rejects the caste system.",
-        "tanglish": "Lingayat iyakkathai 12-am nootrantu thathuvaviyiyalum samuthaaya thiruththaranaaakkiyavum aana Karnatakathin Basavanna (Basaveshwara) thodangukiraar. Indha samuha perudaivar Linga rupathil Shivane potrupathu matrum jaathi paduthalai verukkirargal."
+        "english": "Basavanna (Basaveshwara), a 12th-century philosopher and social reformer, founded the Lingayat movement in Karnataka. He advocated direct worship of Shiva without Brahminical rituals and caste discrimination.",
+        "tanglish": "12th century thathuvaviyalm matrum samudhaaya sudharakaraana Basavanna (Basaveshwara), Karnatakaavil Lingayat iyakkathai thottanginaar. Avar Brahmin rituals matrum jaathi vethikkai ingyaatha Shiva neradiya poojaiyai uruthee solliyaar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Khan Abdul Ghaffar Khan, also known as Badshah Khan or Frontier Gandhi, founded the Khudai Khidmatgar (Servants of God) movement in 1929. It was a non-violent resistance movement in the North-West Frontier Province, also known as the Red Shirt Movement.",
-        "tanglish": "Badshah Khan athava Frontier Gandhi endrum peyarpetravan, 1929-il Khan Abdul Ghaffar Khan Khudai Khidmatgar (Kadavulin adiyarkal) iyakkathai Vada-madathu Munnetra Mavattathil thodangukiraar. Ithu ahimsai poratta iyakkam, idhu Sivappu Sattai Iyakkam endrum ariyappadum."
+        "english": "Khan Abdul Ghaffar Khan, also known as Frontier Gandhi, founded the Khudai Khidmatgars (Servants of God) in 1929. It was a non-violent resistance movement against British rule in the North-West Frontier Province.",
+        "tanglish": "Khan Abdul Ghaffar Khan, Frontier Gandhi endrum ariyappaduvavar, 1929il Khudai Khidmatgars (Kadavulin uzhavanivar) ena iyakkathai thottanginaar. Idhu North-West Frontier Provinceil British aachiyukku ethiraana ahimsai poratta iyakkam."
       }
     }
   ]

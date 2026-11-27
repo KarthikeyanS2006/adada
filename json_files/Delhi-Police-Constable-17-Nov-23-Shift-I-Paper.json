@@ -8,29 +8,29 @@
       "question_text": "Which of the following dates is correct with regard to the announcement of LPG model?",
       "options": [
         {
-          "id": "1",
+          "id": "264330438528",
           "text": "August 1991",
           "is_correct": false
         },
         {
-          "id": "2",
+          "id": "264330438526",
           "text": "July 1991",
           "is_correct": true
         },
         {
-          "id": "3",
+          "id": "264330438527",
           "text": "June 1991",
           "is_correct": false
         },
         {
-          "id": "4",
+          "id": "264330438525",
           "text": "December 1991",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The LPG (Liberalization, Privatization and Globalization) model was announced in July 1991 by Finance Minister Dr. Manmohan Singh under the government of P.V. Narasimha Rao to reform the Indian economy.",
-        "tanglish": "LPG (Liberalization, Privatization, Globalization) model 1991-aam aandu July maasathil malaiyarasu mantrar Manmohan Singh alavu P.V. Narasimha Rao aatchiyil arikkaiyittathu."
+        "english": "The LPG (Liberalization, Privatization and Globalization) reforms in India were announced in July 1991 by the then Finance Minister Dr. Manmohan Singh under the government of P.V. Narasimha Rao.",
+        "tanglish": "India-la LPG model announce panna correct date July 1991. Dr. Manmohan Singh Finance Minister-a irundha 1991 July-la idha announce pannar. Ithu Liberalization, Privatization, Globalization-nu soluvom."
       }
     },
     {
@@ -38,29 +38,29 @@
       "question_text": "Who among the following has written the novel 'Pinjar'?",
       "options": [
         {
-          "id": "1",
+          "id": "264330280329",
           "text": "Bhisham Sahani",
           "is_correct": false
         },
         {
-          "id": "2",
+          "id": "264330280330",
           "text": "Mohan Rakesh",
           "is_correct": false
         },
         {
-          "id": "3",
+          "id": "264330280328",
           "text": "Amrita Pritam",
           "is_correct": true
         },
         {
-          "id": "4",
+          "id": "264330280331",
           "text": "Mannu Bhandari",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Amrita Pritam wrote the novel 'Pinjar' (The Skeleton) in 1950, which deals with the partition of India and the violence against women during that period.",
-        "tanglish": "Amrita Pritam 'Pinjar' endra novel-ai 1950-aam aandil eluthiyathu, idhu India vibhajana kaalathu ponnunga meedhu nadantha aniyathaikku pathil ullathu."
+        "english": "The novel 'Pinjar' was written by Amrita Pritam. It is originally written in Punjabi and depicts the plight of women during the partition of India.",
+        "tanglish": "'Pinjar' novel-e Amrita Pritam ezhuthirukaar. Ithu Punjabi novel. India partition time-la nadandha vishayangala pathi solguthu."
       }
     },
     {
@@ -68,29 +68,29 @@
       "question_text": "The ________ was abruptly called off by Mahatma Gandhi due to the Chauri Chaura incident.",
       "options": [
         {
-          "id": "1",
+          "id": "264330448495",
           "text": "Kheda Movement",
           "is_correct": false
         },
         {
-          "id": "2",
+          "id": "264330448496",
           "text": "Rowlatt Act Satyagraha",
           "is_correct": false
         },
         {
-          "id": "3",
+          "id": "264330448493",
           "text": "Non-cooperation Movement",
           "is_correct": true
         },
         {
-          "id": "4",
+          "id": "264330448494",
           "text": "Champaran Satyagraha",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The Non-cooperation Movement was called off by Gandhi on February 12, 1922, following the Chauri Chaura incident of February 4, 1922, where policemen were killed by a mob.",
-        "tanglish": "February 4, 1922 Chauri Chura sambavathil police mirugara kootathinara kondampattathin pinnal, Gandhi February 12, 1922-aam thethi Non-cooperation Movement-ai niruthinaar."
+        "english": "The Chauri Chaura incident occurred on 4 February 1922, where a mob killed policemen. Following this violence, Mahatma Gandhi called off the Non-cooperation Movement on 12 February 1922.",
+        "tanglish": "1922 February 4-na Chauri Chaura-la oru koottam police-ku ethirga attack panni 22 police-ayum konnar. Adhukku Gandhi Non-cooperation Movement-a 1922 February 12-na nadathi niruthinar."
       }
     },
     {
@@ -98,29 +98,29 @@
       "question_text": "Torrential rain is any amount of rain that is considered especially heavy. Accordingly, which of the following Indian regions receives this type of rainfall during October and November?",
       "options": [
         {
-          "id": "1",
+          "id": "264330448739",
           "text": "Western Rajasthan",
           "is_correct": false
         },
         {
-          "id": "2",
+          "id": "264330448737",
           "text": "Southeast Karnataka",
           "is_correct": true
         },
         {
-          "id": "3",
+          "id": "264330448740",
           "text": "North Bengal",
           "is_correct": false
         },
         {
-          "id": "4",
+          "id": "264330448738",
           "text": "Central Maharashtra",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Southeast Karnataka receives rainfall during October and November due to the retreating monsoon (North-East monsoon), which brings heavy rains to the southeastern peninsula.",
-        "tanglish": "October, November maasangalil kadumuzhukka maari mazhai varum kaalam, idhu southeast Karnataka-kku vadakku-kizakku monsoon maari mazhaiyaagum."
+        "english": "During October and November, the retreating monsoon or Northeast monsoon brings heavy rainfall to the southeastern parts of India, including Southeast Karnataka.",
+        "tanglish": "October-November month-la Northeast Monsoon (retreating monsoon) varum. Southeast Karnataka, Tamil Nadu coastal regions-la apo yeri adhigama mazhai peiyum."
       }
     },
     {
@@ -128,29 +128,29 @@
       "question_text": "Who among the following is known as the 'Shehnai maestro'?",
       "options": [
         {
-          "id": "1",
+          "id": "264330457781",
           "text": "Ustad Bismillah Khan",
           "is_correct": true
         },
         {
-          "id": "2",
+          "id": "264330457782",
           "text": "Ustad Bade Ghulam Ali Khan",
           "is_correct": false
         },
         {
-          "id": "3",
+          "id": "264330457783",
           "text": "Hariprasad Chaurasia",
           "is_correct": false
         },
         {
-          "id": "4",
+          "id": "264330457784",
           "text": "Ustad Amjad Ali Khan",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Ustad Bismillah Khan was a celebrated Indian musician renowned for playing the shehnai, a traditional reed instrument, and popularized it in Indian classical music.",
-        "tanglish": "Ustad Bismillah Khan shehnai vadhithirku periya periyavar, idhu oru traditional india isai karuvi."
+        "english": "Ustad Bismillah Khan was a renowned Indian musician credited with popularizing the shehnai (a reeded woodwind instrument) in Indian classical music.",
+        "tanglish": "Shehnai vaasipatharku Ustad Bismillah Khan arasaanaavar. Avaru than Shehnai-ye Indian classical music-kku popular aakinar."
       }
     },
     {
@@ -158,29 +158,29 @@
       "question_text": "Which of the following new words were added to Indian Constitution by the 42nd Constitutional Amendment Act? A. Socialist B. Integrity C. Fraternity D. Secular E. Equality",
       "options": [
         {
-          "id": "1",
+          "id": "264330451062",
           "text": "A, D and E only",
           "is_correct": false
         },
         {
-          "id": "2",
+          "id": "264330451064",
           "text": "B, C and D only",
           "is_correct": false
         },
         {
-          "id": "3",
+          "id": "264330451061",
           "text": "A, B and D only",
           "is_correct": true
         },
         {
-          "id": "4",
+          "id": "264330451063",
           "text": "A, C and D only",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The 42nd Constitutional Amendment Act of 1976 added the words 'Socialist', 'Secular' and 'Integrity' to the Preamble of the Indian Constitution. Fraternity and Equality were already present in the original Preamble.",
-        "tanglish": "42-aam arasangamettu sattam 1976-il India arasangal suttruch cheetiya oli padugalukku Socialist, Secular, Integrity ena mozhigalai serthathu."
+        "english": "The 42nd Constitutional Amendment Act of 1976 added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble of the Indian Constitution. Fraternity and Equality were already present in the original Preamble.",
+        "tanglish": "42nd Amendment 1976-la Indian Constitution Preamble-la Socialist, Secular, Integrity-nu moonu words add pannanga. Fraternity and Equality appave irundhathu."
       }
     }
   ]

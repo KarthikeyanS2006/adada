@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Kavadi Aattam is a traditional folk dance originating from Tamil Nadu, performed by devotees carrying a kavadi (burden) during religious processions, particularly in festivals dedicated to Lord Murugan.",
-        "tanglish": "Kavadi Aattam endruvadhu Tamil Nadu samoogathin traditional uravum aattam, idhu bakthargal kavadi yethikkonde samaya peruvizhavil, mulumaga Lord Murugan kaviyathil nadathum aattam."
+        "english": "Kavadi Aattam is a traditional folk dance native to Tamil Nadu, performed as an offering to Lord Murugan.",
+        "tanglish": "Kavadi Aattam endradhu Tamil Nadu ku uriya paerumaiyaana folk dance. Idhu Lord Muruganukku samarpanai seithu aattapadum."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "India won the third edition of the T20 Blind Cricket World Cup held in 2022, defeating Bangladesh in the final.",
-        "tanglish": "India 2022il naadathiya moondraam eduthu eduthu T20 Blind Cricket World Cup vil India vijayichadhu, idharku Bangladesh finalil thotru padaithadhu."
+        "english": "India won the third Blind Cricket World Cup T20 championship held in 2017.",
+        "tanglish": "Moondraam Blind Cricket World Cup T20 vilaiyaattil India jeyichadhu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "During the British colonial period, the Indian economy was primarily exploited as a source of raw materials for British industries and as a market for British manufactured goods.",
-        "tanglish": "British aandu kaalathil, India economy Britain udhayam thozhilalaigalukku aruvai kuraippidamaga mattrum Britain thayarippugalukku marketaga payanpaduthapattadhu."
+        "english": "During British rule, India served primarily as a source of raw materials for British industries rather than a market for finished goods.",
+        "tanglish": "British aachiyil India ore oru kalavai (raw material) moolaaga seithadhu, poorthi saaman thayarikka India moolaaga illai."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Mahatma Gandhi called off the Non-Cooperation Movement in February 1922 following the Chauri Chaura incident where 22 policemen were killed by an angry mob.",
-        "tanglish": "Mahatma Gandhi Chauri Chaura sambavathin palliyil Non-Cooperation Andolathai 1922 February nilayil niruthinaar, idhil 22 policekarar kirubavangalal kondrappattargal."
+        "english": "Mahatma Gandhi called off the Non-Cooperation Movement following the Chauri Chaura incident in 1922 where police officers were killed.",
+        "tanglish": "1922 il Chauri Chaura sambavam nadandha piragu, Gandhi non-cooperation ai otrukki vaithaar."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "In basketball, each team consists of 12 players on the roster, but only 5 players are allowed on the court at any given time during play.",
-        "tanglish": "Basketball vil oru team 12 vilayattirkalai kondirukkum, ana vilayattu samayathil 5 vilayattirkal matrame courtil irukka vendum."
+        "english": "In basketball, each team consists of 12 players but only 5 players are allowed on the court at any given time.",
+        "tanglish": "Basketball vilaiyaattil oru kuzhuvil 12 aadiavarigal irukkanum, aanal courtil 5 mattum vilaiyaadanum."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The collegium system did not start in 2007; it evolved through Supreme Court judgments in 1993 (Second Judges Case) and 1998 (Third Judges Case). The system involves the Chief Justice of India and four senior-most judges recommending judicial appointments.",
-        "tanglish": "Collegium murai 2007il thodangiyadhu allathu, idhu 1993 (Second Judges Case) mattrum 1998 (Third Judges Case) Supreme Court thirpugal moolamaga uruvagiyadhu. India Chief Justice mattrum nal varishta judges judicial niyamanukku sipyasaigal seigirargal."
+        "english": "The Collegium System was established in 1993 through Supreme Court judgments (Second Judges Case), not in 2007.",
+        "tanglish": "Collegium system 2007 il aarambikkavillai. Idhu 1993 il Supreme Court thiirppu moolama vandha system."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The Communist Party of India (CPI) was formally founded in 1925 at its first Party Conference held in Kanpur.",
-        "tanglish": "Communist Party of India (CPI) 1925il Kanpuril nadatha muthal Party Conferenceil uruppada kondadhu."
+        "english": "The Communist Party of India was founded in 1925 at its first Party Conference held in Kanpur (Cawnpore).",
+        "tanglish": "Communist Party of India 1925 il Kanpur la nadantha muthal pattimandral (conference) il udhavikka pattadhu."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "Mixed tides exhibit variations in height between successive high tides and successive low tides, unlike semi-diurnal tides where both high tides are approximately equal.",
-        "tanglish": "Mixed tides successive high tides mattrum successive low tides udhayathil maatankalai kondirukkum, semi-diurnal tides rendum sama uyarathil irukkum."
+        "english": "Mixed tides exhibit variations in tidal height, showing characteristics of both semi-diurnal and diurnal tides with unequal high and low waters.",
+        "tanglish": "Mixed tide endradhu kadal neerin uyaram matthamaaga (variations) irukkum tide."
       }
     }
   ]

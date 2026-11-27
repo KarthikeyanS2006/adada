@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "NABARD (National Bank for Agriculture and Rural Development) was established based on the recommendation of the Sivaraman Committee in 1982, not 1980. It was set up with an initial capital of ₹100 crore. Therefore, statements I and III are true while statement II is false.",
-        "tanglish": "NABARD (National Bank for Agriculture and Rural Development) 1982-la form pannadhu, 1980-la illa. Sivaraman Committee recommendation-ale than start pannadhu. Initial capital ₹100 crore. So, I and III sari, II thappu."
+        "english": "NABARD was established on the recommendations of the B. Sivaraman Committee in 1982 with an initial capital of ₹100 crore. Therefore, statements I and III are true, while statement II is false as it came into existence in 1982, not 1980.",
+        "tanglish": "NABARD 1982-il B. Sivaraman Committee thittathin padilaga arambikkappattadhu, ₹100 crore mudaladharvudan. Ivaru 1980-il illai, 1982-il than vandhadhu. Aadhaal, I matrum III unmai, II poiyyaana statement."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "The Vice President of India is elected by an electoral college consisting of members of both Houses of Parliament (Rajya Sabha and Lok Sabha) only. Members of State Legislatures do not participate in the election of the Vice President (unlike the Presidential election).",
-        "tanglish": "India Vice President-e elect pannardhu Parliament-oda both houses (Rajya Sabha + Lok Sabha) members dhan. State Legislative Assembly members participate pannamattanga, adhu President election-ku than."
+        "english": "The Vice President of India is elected by the members of both Houses of Parliament (Rajya Sabha and Lok Sabha) through a proportional representation system using a single transferable vote. State legislatures do not participate in this election.",
+        "tanglish": "Bharathathin Vice President-ai Parliament-il ulla iru maththiyangal (Rajya Sabha matrum Lok Sabha) serndha members thervudal seigiraargal. State Legislature-il paangalagavillai."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 51A of the Constitution lists the Fundamental Duties. While safeguarding public property, preserving cultural heritage, and protecting sovereignty are Fundamental Duties, promoting cooperative societies is not listed as a Fundamental Duty.",
-        "tanglish": "Constitution Article 51A-la Fundamental Duties list irukku. Public property kappathurdhu, country-oda heritage preserve pannurdhu, sovereignty protect pannurdhu ellam Fundamental Duties. Aana cooperative society promote pannurdhu Fundamental Duty-la ila."
+        "english": "The Fundamental Duties are listed in Article 51A of the Constitution. While safeguarding public property, preserving cultural heritage, and protecting sovereignty are duties under Article 51A, promoting cooperative societies is not listed as a fundamental duty (it is a Directive Principle under Article 43B).",
+        "tanglish": "Arasaangathin Article 51A-il moolbhu karthavyangal (Fundamental Duties) list-il ulladhu. Public property kaakka, culture samrakshikka, sovereignty kaakka ellaam fundamental duties aanal, cooperative society-ai promote seivadhu fundamental duty illai (idhu Article 43B-il ulla Directive Principle)."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "A Kabaddi match is officiated by 6 officials comprising 1 Referee, 2 Umpires, 1 Scorer, 1 Assistant Scorer, and 1 Timekeeper who look after the conduct of the match.",
-        "tanglish": "Oru Kabaddi match-ku 6 officials irukkanga: 1 Referee, 2 Umpires, 1 Scorer, 1 Assistant Scorer, and 1 Timekeeper. Ivanga ellarum match-a monitor pannuvanga."
+        "english": "A Kabaddi match is officiated by 6 officials: 1 Referee, 2 Umpires, 1 Scorer, and 2 Assistant Scorers who manage the match operations, timing, and scoring.",
+        "tanglish": "Oru Kabaddi match-ai 6 officials parthukkondaal: 1 Referee, 2 Umpires, 1 Scorer, matrum 2 Assistant Scorers. Ivargal match nadavadhai, timing matrum score pottigalai muraiyittu seigiraargal."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "James Prinsep, a British scholar and antiquary, conducted the census in Allahabad (now Prayagraj) in 1824 while serving as the assay master at the Banaras mint.",
-        "tanglish": "James Prinsep 1824-la Allahabad (ippo Prayagraj) town-la census conduct pannaru. Ivanga Banaras mint-la assay master-ah work pannitu irundhapovadhu."
+        "english": "James Prinsep conducted the first census in India in 1824 in Allahabad (now Prayagraj). He was a British official and numismatist who served as the Assay Master at the Banaras Mint.",
+        "tanglish": "James Prinsep 1824-il Allahabad-il (ippo Prayagraj) Bharathathin mudal census-ai nadathinaar. Avar oru British adhikari matrum numismatist."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "On Independence Day (15th August) every year, the Prime Minister of India hoists the National Flag at the ramparts of the Red Fort (Lal Qila) in Delhi.",
-        "tanglish": "Independence Day (August 15) naive India Prime Minister Delhi Red Fort (Lal Qila) mela National Flag kottai-ila ethuvanga."
+        "english": "On every Independence Day (August 15), the Prime Minister of India hoists the National Flag at the Red Fort in Delhi and addresses the nation.",
+        "tanglish": "Ovvoru Independence Day-um (August 15) Pradhan Mantri Delhi-il ulla Red Fort-il National Flag-ai ethithu, desa makkalukku sandharppam sollaigiraar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Gambhira is a devotional folk dance associated with West Bengal, particularly performed in the Rajshahi and Malda regions. It is dedicated to Lord Shiva and involves energetic dancing accompanied by drumming.",
-        "tanglish": "Gambhira idhu West Bengal-ku uriya devotional folk dance. Idhu mainly Malda region-layum Rajshahi division-layum perform pannuvanga. Lord Shiva-kku dedicated panni drum oda energetic-a nadakkum."
+        "english": "Gambhira is a devotional folk dance and song tradition associated with West Bengal, particularly the Malda region. It is performed during the Gajan festival dedicated to Lord Shiva.",
+        "tanglish": "Gambhira endradhu West Bengal-il (prathyekamaga Malda maavattathil) nadakkum oru bakthi folk dance. Idhu Lord Shiva-kku anjikka Gajan thiruvila-il nadakkum."
       }
     }
   ]

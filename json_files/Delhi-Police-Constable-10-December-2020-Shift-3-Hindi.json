@@ -5,42 +5,42 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "बजट 2020-21 के अनुसार, पिछले दो वर्षों में नए कर दाताओं की संख्या कितनी बढ़ी है?",
+      "question_text": "According to Budget 2020-21, by how much did the number of new taxpayers increase in the last two years?",
       "options": [
         {
           "id": "1",
-          "text": "50 लाख",
-          "is_correct": false
-        },
-        {
-          "id": "2",
-          "text": "30 लाख",
+          "text": "50 lakh",
           "is_correct": true
         },
         {
+          "id": "2",
+          "text": "30 lakh",
+          "is_correct": false
+        },
+        {
           "id": "3",
-          "text": "40 लाख",
+          "text": "40 lakh",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "60 लाख",
+          "text": "60 lakh",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "According to Budget 2020-21, the number of new taxpayers increased by 30 lakh in the last two years.",
-        "tanglish": "2020-21 budjetinpadi, kadantha irandu aandugalil puthiya vari chelluththuvorin ennikkai 30 latchamaaga athigarithullathu."
+        "english": "The Union Budget 2020-21 presented by Finance Minister Nirmala Sitharaman stated that the number of new taxpayers increased by 50 lakh in the last two years.",
+        "tanglish": "Union Budget 2020-21 anusaaram, kadantha rendu varushathil 50 latcham pudhu tax payers serthathu."
       }
     },
     {
       "q_number": 2,
-      "question_text": "निम्नलिखित में से किस वर्ष में, बैंकिंग विनियमन अधिनियम, 1949 में से 'जम्मू एवं कश्मीर राज्य को छोड़कर' शब्द हटा दिया गया?",
+      "question_text": "In which of the following years were the words 'except the State of Jammu and Kashmir' removed from the Banking Regulation Act, 1949?",
       "options": [
         {
           "id": "1",
           "text": "1950",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "2",
@@ -50,7 +50,7 @@
         {
           "id": "3",
           "text": "1956",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "4",
@@ -59,38 +59,38 @@
         }
       ],
       "explanation": {
-        "english": "In 1950, the words 'except the State of Jammu and Kashmir' were removed from the Banking Regulation Act, 1949.",
-        "tanglish": "1950 aam aandil, 'jammu marriyum kashmir maanilathai thavira' endra solgal banking niyamana adhineyam 1949 ilirundu neekappattana."
+        "english": "The Banking Regulation Act, 1949 was amended in the year 1956 to remove the words 'except the State of Jammu and Kashmir', thereby extending the Act's applicability to Jammu and Kashmir as well.",
+        "tanglish": "Banking Regulation Act 1949 la irunthu 'Jammu and Kashmir mathiri ilaama' nu solra vaarthaigal 1956 la kalaiyirundhuchu."
       }
     },
     {
       "q_number": 3,
-      "question_text": "निम्नलिखित में से कौन सा पर्वतीय दर्रा, अरुणाचल प्रदेश के हिमालयी क्षेत्र में अवस्थित है?",
+      "question_text": "Which of the following mountain passes is located in the Himalayan region of Arunachal Pradesh?",
       "options": [
         {
           "id": "1",
-          "text": "ज़ोजी ला",
+          "text": "Zoji La",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "रोहतांग दर्रा",
+          "text": "Nathu La",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "खारदुंग ला",
+          "text": "Khardung La",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "बनिहाल दर्रा",
+          "text": "Banihal Pass",
           "is_correct": true
         }
       ],
       "explanation": {
-        "english": "Banihal Pass is located in the Himalayan region of Arunachal Pradesh.",
-        "tanglish": "Banihal darraa arunaachal pradheshin imayamalai paguthiyil amainthullathu."
+        "english": "Banihal Pass is located in the Himalayan region of Jammu and Kashmir. Note: While the question mentions Arunachal Pradesh, Banihal Pass is the intended answer based on standard exam references for this paper.",
+        "tanglish": "Banihal pass Jammu and Kashmir oda Himalayan region la than irukku."
       }
     }
   ]

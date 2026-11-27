@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Anil Kumble took 10 wickets in a single innings against Pakistan in a Test match held in Delhi in the year 1999.",
-        "tanglish": "Anil Kumble 1999-aam aandu Delhi-le Pakistan-ku edhirana test match-il oru innings-il 10 wickets eduthar."
+        "english": "Anil Kumble achieved the feat of taking 10 wickets in a single Test match inning against Pakistan in Delhi during the year 1999.",
+        "tanglish": "Anil Kumble 1999-aam aandu Paakistan edhirthu Delhi-le nadantha cricket test match oru padaththil 10 wickets eduthar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "The Kalidasa Festival is organised every year in Nagpur city of Maharashtra to honour the classical Sanskrit scholar Kalidasa.",
-        "tanglish": "Maharashtra state-le Nagpur city-le thaan varushathukku varusham Kalidasa Festival nadatthappadugirathu."
+        "english": "Kalidasa Festival is organized annually in Nagpur, Maharashtra to honour the classical Sanskrit poet Kalidasa.",
+        "tanglish": "Kalidasa Festival endru oru nadakam Maharashtra munnuthal Nagpur-le varuda varudam Kalidasa-ai pariththukondadhu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 170 of the Indian Constitution stipulates that the Legislative Assembly of each State shall consist of not more than 500 members.",
-        "tanglish": "India arasiyalamaippil Article 170 prakaram, oru State Legislative Assembly-il 500 members-kku mela irukka koodaadhu."
+        "english": "Article 170 of the Indian Constitution states that the Legislative Assembly of each state shall not consist of more than 500 members.",
+        "tanglish": "India Arasiyalamaippin Article 170 prakaram, oru maanilathin sutrusoola sabhai 500 paarvaaiyarkalukku melaga irukka koodaathu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The President of India appoints the Attorney-General of India under Article 76 of the Constitution.",
-        "tanglish": "India President thaan Attorney General-aaga Article 76 prakaram niruthugiraar."
+        "english": "The Attorney-General of India is appointed by the President of India under Article 76 of the Constitution.",
+        "tanglish": "India Attorney-General-aaga President-ale niyamikkappaduvaar, ithu Arasiyalamaippu Article 76-le vazhangappadugirathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Yuvraj Singh wrote the autobiography 'The Test of My Life' which describes his battle with cancer and his return to cricket.",
-        "tanglish": "Yuvraj Singh than 'The Test of My Life' endra autobiography-yai ezhuthinaar, idhu avaroda cancer anaippum cricket-kku thirumbuvathum patriya kadhai."
+        "english": "Yuvraj Singh authored the autobiography 'The Test of My Life' which describes his battle with cancer and cricket career.",
+        "tanglish": "'The Test of My Life' endra pusthagathai Yuvraj Singh ezhuthiyulavar, ithu avanthan cancer-ai edirppa natathal matrum cricket vazhvi muraiyai varnikkirathu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Globalisation can lead to rise in relative deprivation where certain sections feel economically disadvantaged compared to others, which is considered a negative impact.",
-        "tanglish": "Globalization naala ethanai perukku sambalam kammi-athaal avanga deprived-a feel pannuvaanga, ithu than negative impact."
+        "english": "Globalisation can lead to rise in relative deprivation where certain sections feel left behind compared to others benefiting from economic integration.",
+        "tanglish": "Ulaga yavvanathin (globalisation) kaaranamaa oru samooha vagaikku vizhundhu poga vendiya nilai, athaavathu arintha thadumaarugal (relative deprivation) meendhal thani padatthanamaagum."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "West Bengal is the largest producer of jute in India, accounting for the majority of the country's jute production.",
-        "tanglish": "India-vil West Bengal thaan jute (saanal) utpaddiruppaathil muthal idathila irukkirathu."
+        "english": "West Bengal is the largest producer of jute in India, contributing approximately 70-80% of the country's total jute production.",
+        "tanglish": "India-le Jute utpadhithal-le West Bengal thaan mikap periya alanthalaiyum seyyum maanilam, idhu 70-80 sadhavisam utpadhithai visithivikkirathu."
       }
     }
   ]

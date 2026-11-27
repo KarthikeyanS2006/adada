@@ -5,92 +5,92 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "किस राजा ने भुवनेश्वर में लिंगराज मंदिर का निर्माण करवाया था?",
+      "question_text": "Which king commissioned the construction of the Lingaraja Temple in Bhubaneswar?",
       "options": [
         {
           "id": "1",
-          "text": "भीमरथ",
+          "text": "Bhimaratha",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "जाजमेथ",
+          "text": "Jajati",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "ययाति केशरी",
+          "text": "Yayati Kesari",
           "is_correct": true
         },
         {
           "id": "4",
-          "text": "धर्मरथ",
+          "text": "Dharmaratha",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The Lingaraj Temple in Bhubaneswar was built by King Yayati Keshari of the Ganga dynasty. It is one of the oldest temples in Bhubaneswar dedicated to Lord Shiva.",
-        "tanglish": "Bhubaneswar-il ulla Lingaraj kovil Ganga vamsathu rajaana Yayati Keshari-ala kattappattathu. Ithu Lord Shiva-kku arpitham aana oru praacheena kovil."
+        "english": "The Lingaraja Temple in Bhubaneswar, Odisha was commissioned by King Yayati Kesari I of the Somavamsi dynasty in the 11th century CE.",
+        "tanglish": "Bhubaneswar-il ulla Lingaraja kovil, Somavamsi rajavamsathin Raja Yayati Kesari I-avargalal 11-am nootraandil kattappattathu."
       }
     },
     {
       "q_number": 2,
-      "question_text": "कौन सा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "question_text": "In which state is Kanha National Park located?",
       "options": [
         {
           "id": "1",
-          "text": "कर्नाटक",
+          "text": "Karnataka",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "मणिपुर",
-          "is_correct": true
+          "text": "Manipur",
+          "is_correct": false
         },
         {
           "id": "3",
-          "text": "हरियाणा",
+          "text": "Haryana",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "मध्य प्रदेश",
-          "is_correct": false
+          "text": "Madhya Pradesh",
+          "is_correct": true
         }
       ],
       "explanation": {
-        "english": "Keibul Lamjao National Park is located in Manipur. It is the world's only floating national park situated on Loktak Lake.",
-        "tanglish": "Keibul Lamjao rasthriya udyanam Manipur-il ullathu. Ithu Loktak kulathil amarntha ulagileye mattum thaane irukkum thee plankum udyanam."
+        "english": "Kanha National Park is located in the Mandla and Balaghat districts of Madhya Pradesh. It is famous for its population of Bengal tigers and Barasingha (swamp deer).",
+        "tanglish": "Kanha rasthriya udhayanam Madhya Pradesh-il ulla Mandla matrum Balaghat mavattangalil amainthullathu. Ithu Bengal pusinga matrum Barasingha (sump mari) pukkalukku pugalcherndha idam."
       }
     },
     {
       "q_number": 3,
-      "question_text": "प्रधानमंत्री और भारतीय संघ के अन्य मंत्रियों की नियुक्ति राष्ट्रपति द्वारा निम्नलिखित में से किसके अंतर्गत की जाती है?",
+      "question_text": "Under which Article of the Constitution of India are the Prime Minister and other Union Ministers appointed by the President?",
       "options": [
         {
           "id": "1",
-          "text": "भारत के संविधान का अनुच्छेद 75",
+          "text": "Article 75",
           "is_correct": true
         },
         {
           "id": "2",
-          "text": "भारत के संविधान का अनुच्छेद 85",
+          "text": "Article 85",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "भारत के संविधान का अनुच्छेद 70",
+          "text": "Article 70",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "भारत के संविधान का अनुच्छेद 79",
+          "text": "Article 79",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "According to Article 75 of the Indian Constitution, the President appoints the Prime Minister and other ministers of the Union on the advice of the Prime Minister.",
-        "tanglish": "Bharatha samvidhanathin 75-am pathathin prakaaram, rasthrapathi nayaka mantrai matrum matra sanga mantrigalai nayaka mantrin thaalattin payannaale niyamanithu seigiraar."
+        "english": "Article 75 of the Indian Constitution states that the President shall appoint the Prime Minister and the other Ministers shall be appointed by the President on the advice of the Prime Minister.",
+        "tanglish": "Bharatheesiya arasiyal amaippin Anuschedam 75, Arasaingar Pradhan Mantriyai niyamikkiraar matrum matthiya arasu mantrigalai Pradhan Mantriyin salahaiyinpadi niyamikkiraar endru sariyakkugirathu."
       }
     }
   ]

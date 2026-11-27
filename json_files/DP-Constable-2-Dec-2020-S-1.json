@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Contractionary fiscal policy aims to reduce inflation by decreasing the money supply in the economy. This is achieved by raising taxes (which reduces disposable income) and reducing government spending.",
-        "tanglish": "Inflation-a adakkarathukkaaga government tax-ah yerumathi spending-a korakkum. Appo economy-la irukka money supply kammi aagum."
+        "english": "Contractionary fiscal policy aims to reduce inflation by decreasing the money supply. This is achieved by raising taxes (reducing disposable income) and reducing government spending, which cools down economic activity.",
+        "tanglish": "Thathkalika adhikarithathirkku (inflation), arasu vari-yai (taxes) yerpaaduthi selavai (spending) koraithu panaththin alavai (quantum of money) kuraiyuthal contractionary fiscal policy endru peyar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Shintaro Mochizuki of Japan won the 2019 Wimbledon Championships - Boys' Singles title.",
-        "tanglish": "Japan-oda Shintaro Mochizuki 2019 Wimbledon Boys' Singles title jeicharu."
+        "english": "Shintaro Mochizuki of Japan won the 2019 Wimbledon Boys' Singles title, defeating Carlos Gimeno Valero in the final.",
+        "tanglish": "Japan-idam seertha Shintaro Mochizuki 2019 Wimbledon pillaiyar thodar (Boys' Singles) thagadiyai vendru perundhar."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "According to United Nations data from August 2020, India's population was approximately 17.7% of the total world population, making it the second most populous country.",
-        "tanglish": "UN data prakaaram August 2020-la Indiaoda population world population-oda 17.7 percent. Ithu China kazhaga periya janangal irukka desham."
+        "english": "According to United Nations data from August 2020, India accounted for approximately 17.7% of the global population, making it the second most populous country.",
+        "tanglish": "United Nations podhuviripaiyal (data), Aagast 2020 ail India viswa mootta janaththukkul 17.7 sathayaththai vandhadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Baking Soda is chemically known as Sodium Bicarbonate (NaHCO3). Sodium Hydroxide is caustic soda, Sodium Hypochlorite is used in bleach, and Sodium Peroxide is a different compound.",
-        "tanglish": "Baking soda-voda chemical name Sodium Bicarbonate (NaHCO3). Sodium Hydroxide-na caustic soda, adhu strong base, ithu baking soda illa."
+        "english": "Baking Soda is chemically known as Sodium Bicarbonate (NaHCO3). It is used as a leavening agent in baking.",
+        "tanglish": "Samaithaattaal (Baking Soda) rasayanap peyar Sodium Bicarbonate (NaHCO3)."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The Sixth Schedule of the Constitution contains provisions for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram. It provides for the establishment of Autonomous District Councils.",
-        "tanglish": "Constitution-oda 6th Schedule-la Assam, Meghalaya, Tripura, Mizoram-la irukka tribal areas administration paththi solliyirukku. Ithu Autonomous District Councils form panna seyyum."
+        "english": "The 6th Schedule of the Indian Constitution contains provisions for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram, including autonomous districts and regions.",
+        "tanglish": "India Arasaangathin 6-aam Nadai (6th Schedule), Assam, Meghalaya, Tripura, Mizoram ulla pazhangudiyar nilangal (tribal areas) administration patri solkum."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Chhau dance (also spelled Chau) is a semi-classical Indian dance with martial, tribal and folk traditions. It was inscribed in the UNESCO Representative List of Intangible Cultural Heritage in 2010.",
-        "tanglish": "Chau dance (Chhau) semi-classical Indian dance. Ithu 2010-la UNESCO Intangible Cultural Heritage list-la serthanga."
+        "english": "Chau dance, originating from the Purulia district of West Bengal, Jharkhand, and Odisha, was inscribed in the UNESCO Representative List of Intangible Cultural Heritage of Humanity in 2010.",
+        "tanglish": "Jharkhand matrum West Bengal-il wiraiththa Chau aadal (Chau dance) 2010-le UNESCO palankalai pirasurukkollil (Heritage List) serththukkondadhu."
       }
     },
     {
@@ -210,7 +210,7 @@
       ],
       "explanation": {
         "english": "Madurai, the ancient capital of the Pandya Kingdom, is located on the banks of the Vaigai River in Tamil Nadu.",
-        "tanglish": "Pandya Kingdom-oda capital-aana Madurai Vaigai aathiraathu kadaila irukku."
+        "tanglish": "Pandiya samrajyathin padhiniya kalathani (ancient capital) Madurai Vaigai aatrin karaiyil (river bank) amarnthu ulladhu."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "The 76th Constitutional Amendment Act of 1994 was enacted to enable special provisions for reservations. It allowed Tamil Nadu to make provisions for reservation exceeding 50% in educational institutions and public services.",
-        "tanglish": "76th Constitutional Amendment 1994-la pass pannanga. Educational institutions and government jobs-la SC, ST, backward classes-kku reservation seyyalaam."
+        "english": "The 76th Constitutional Amendment Act (1994) was enacted to provide reservation provisions for backward classes, SC and ST in educational institutions and public employment (specifically protecting Tamil Nadu's 69% reservation policy).",
+        "tanglish": "76-aam Arasaangathiruththa Chadangu (76th Amendment), pazhangudiyar, SC, ST makkalukkaana kalvi idangalil matrum sarkar padaivil idangalukkum seyyappattathu."
       }
     },
     {
@@ -269,8 +269,8 @@
         }
       ],
       "explanation": {
-        "english": "The Central Sanskrit Universities Act, 2020 was passed to convert three deemed universities into Central Sanskrit Universities.",
-        "tanglish": "Central Sanskrit Universities Act 2020-la pass aachu. Ithu munnu deemed universities-a Central Universities-a maatha."
+        "english": "The Central Sanskrit Universities Bill was passed by Parliament in March 2020, converting three deemed Sanskrit universities into central universities.",
+        "tanglish": "Central Sanskrit Universities Act 2020-le Parliament-il edhukkappattu sattam aakkiyadhu."
       }
     },
     {
@@ -280,7 +280,7 @@
         {
           "id": "1",
           "text": "Bases don't change the colour of litmus",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "2",
@@ -295,12 +295,12 @@
         {
           "id": "4",
           "text": "Tastes sweet",
-          "is_correct": true
+          "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Bases feel slippery/soapy, conduct electricity in aqueous solution, and turn red litmus blue. They taste bitter, not sweet. Therefore, 'tastes sweet' is not a quality of bases.",
-        "tanglish": "Base-kku kaduppu taste, inimaiyana taste illai. Adhanaala 'tastes sweet' base-oda quality illai. Base slippery-a irukkum, current pass pannum."
+        "english": "Bases turn red litmus blue (so they do change litmus colour). They feel slippery, conduct electricity in solution, and taste bitter (not sweet). Therefore, both 'not changing litmus colour' and 'tasting sweet' are not qualities of bases.",
+        "tanglish": "Kararthalgal (Bases) sivappu litmus-aindhu indhiga (blue) akum, anmalam (slippery)aga irukum, kaduvirai (bitter) suvai keendum. Adhanal avai litmus neraththai maatraathu endraalum, inippu (sweet) endraalum sariyalla."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "Ghaggar and Banas are rivers that flow through Rajasthan. The Banas is a tributary of the Chambal River, while the Ghaggar flows through Haryana and Rajasthan.",
-        "tanglish": "Ghaggar and Banas river-gal Rajasthan state-la ozhuguthu. Banas Chambal-oda tributary-a irukku."
+        "english": "The Ghaggar and Banas rivers flow through Rajasthan. The Banas is a tributary of the Chambal River, while the Ghaggar flows through northern Rajasthan and Haryana.",
+        "tanglish": "Ghaggar matrum Banas nadigal (rivers) Rajasthan maanilaththil (state) oththumigal."
       }
     }
   ]

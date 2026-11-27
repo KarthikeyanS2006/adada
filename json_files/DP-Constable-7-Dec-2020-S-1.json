@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Section 194-O was introduced in the Union Budget 2020-21, which mandates a TDS of 1% on e-commerce transactions.",
-        "tanglish": "2020-21 Union Budget la Section 194-O introduce pannathu, e-commerce transaction kalukku 1% TDS apply aagum."
+        "english": "As per Section 194-O introduced in the Union Budget 2020, TDS at the rate of 1% is levied on e-commerce transactions.",
+        "tanglish": "Union Budget 2020 il ulla Section 194-O anusam, e-commerce thozhilgal mel 1% mattootathil TDS veppikkappadum."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Akela is the leader of the wolf pack in Rudyard Kipling's classic 'The Jungle Book'.",
-        "tanglish": "Akela endra siluvai Rudyard Kipling ezhuthiya 'The Jungle Book' il varum. Ithil Akela nari kottaiyin thalaivar."
+        "english": "Akela is the leader of the wolf pack in Rudyard Kipling's 'The Jungle Book'.",
+        "tanglish": "Rudyard Kipling ezhuthiya 'The Jungle Book' noolil, Akela yeeyathin thalaiyaga varugiraunar."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Family Courts Act was enacted in 1984 to promote conciliation in and secure speedy settlement of disputes relating to marriage and family affairs.",
-        "tanglish": "Family Courts Act 1984 am ekkiappattathu. Ithu thirumanam matrum kudumba ubaththukalukku dheevaaga theerpu kandupidipathukaga nyayasthanangalai amaikum."
+        "english": "The Family Courts Act was enacted in 1984 to provide for the establishment of Family Courts for speedy settlement of disputes.",
+        "tanglish": "Kudumbaththukkul varum utraadaigalai seekiram theerka, Family Court galai amaikka Family Courts Act 1984 aam varuthathil seyyappattadhu."
       }
     },
     {
@@ -105,12 +105,12 @@
         {
           "id": "2",
           "text": "Hola Mohalla",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "3",
           "text": "Maghi Mela",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "4",
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Maghi Mela is held in January to commemorate the forty Muktas (liberated ones) who sacrificed their lives in the Battle of Muktsar against the Mughals.",
-        "tanglish": "Maghi Mela (Thai maatham) Punjab il nadakkum. Ithu Guru Gobind Singh matrum Moghal senaiyodu nadantha Muktsar yuthathil uyirozhintha 40 veerargalai ninaivil nirvakkum."
+        "english": "Hola Mohalla is celebrated in Punjab to commemorate the warriors who fought alongside Guru Gobind Singh against the Mughal forces.",
+        "tanglish": "Guru Gobind Singh um Moghal senaiyum idaiyil nadandha poraattaththil poradina veerargalai ninaikka Punjabil Hola Mohalla vizha aatchikkappadugiradhu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Rohtas Fort is located near Jhelum in Punjab, Pakistan. It was built during the reign of Sher Shah Suri.",
-        "tanglish": "Rohtas Fort ippothu Pakistan ulla Jhelum (Punjab) il ullathu. Ithu Sher Shah Suri kaalathil kattappattathu."
+        "english": "Rohtas Fort is a historic fort located in the Punjab province of present-day Pakistan.",
+        "tanglish": "Rohtas kottai varalaara maranthinaththin alavil, indru Pakistanin Punjab maavil amainthu ulladhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The 61st Constitutional Amendment Act of 1988 lowered the voting age from 21 to 18 years by amending Article 326.",
-        "tanglish": "61st Constitutional Amendment Act 1988 mathappottu, Article 326 la matham seithu mathathai 21 irundhu 18 ku kuraiththathu."
+        "english": "The Constitution (Sixty-first Amendment) Act, 1988 reduced the voting age from 21 years to 18 years.",
+        "tanglish": "Arasiyal Sattaththil 61 aam thiruththam varppanam 1988 aam varuthathil, thiruthalai vayasai 21 idam 18 aaka kuraithadhu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The 2011 Census was the 7th census after Independence. Previous censuses were held in 1951, 1961, 1971, 1981, 1991, and 2001.",
-        "tanglish": "2011 ana madha census swathanthiram adaintha piragu nadathappatta 7-am census. Munnaadi 1951, 1961, 1971, 1981, 1991, matrum 2001 il nadandhathu."
+        "english": "The Census of India 2011 was the 7th national census conducted after independence in 1947.",
+        "tanglish": "India 2011 anaivilippu, 1947 suthanthira snathiyaanaththukku shesithu nadatha padatta 7 aam desiya anaivilippu."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "Mahela Jayawardene served as the head coach of Mumbai Indians during the 2019 IPL season.",
-        "tanglish": "Mahela Jayawardene 2019 il Mumbai Indians IPL team in thala coach aaga irundhar."
+        "english": "Mahela Jayawardene served as the head coach of Mumbai Indians during the IPL 2019 season.",
+        "tanglish": "IPL 2019 kalathil Mumbai Indians kuzhuvin thala coach aaga Mahela Jayawardene panniyer pettrar illai."
       }
     },
     {
@@ -269,8 +269,8 @@
         }
       ],
       "explanation": {
-        "english": "Iodine deficiency causes goitre (enlargement of thyroid gland), not anaemia. Anaemia is caused by deficiency of iron.",
-        "tanglish": "Iodine kuraivu moolam goitre (thyroid gland perumal) varum. Anemiauku karutham iron kuraivu."
+        "english": "Iodine deficiency causes goitre (thyroid enlargement), not anaemia. Anaemia is caused by iron deficiency.",
+        "tanglish": "Iyodin knaivu thaayroyd perukkalai erpaduthum, sooraivilai erpaduthadhu. Sooraivukku kaaranam iran koorai."
       }
     },
     {
@@ -299,8 +299,8 @@
         }
       ],
       "explanation": {
-        "english": "Bhaichung Bhutia, the former Indian football captain, was born in Sikkim. A stadium named after him was built in Namchi, Sikkim.",
-        "tanglish": "Bhaichung Bhutia India football team mudhala captain. Avar Sikkim il pirandhavar. Avargal peril oru football stadium Sikkim ulla Namchi vil amaikappattullathu."
+        "english": "A football stadium named after the Indian footballer Bhaichung Bhutia is located in his home state of Sikkim.",
+        "tanglish": "Indiaiya football aatakar Bhaichung Bhutia peyaril amaikappatta football stadium avarin pirandha nadu Sikkimil amainthu ulladhu."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "Wipro does not operate a Payment Bank. Fino, India Post, and Jio Payments Bank are approved Payment Banks in India.",
-        "tanglish": "Wipro Payment Bank operate seiyavillai. Fino, India Post matrum Jio Payment Bank India vil operate seigirathu."
+        "english": "As of August 2020, Wipro does not operate a Payment Bank. Fino Payments Bank, India Post Payments Bank, and Jio Payments Bank are operational payment banks in India.",
+        "tanglish": "2020 Aagasth nilaiyil Wipro Payment Bank nerathaivu nadathavillai. Fino, India Post matrum Jio ivai Indiaavil Payment Bank nerathaivu nadathugindrana."
       }
     }
   ]

@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Chandragupta Maurya defeated Dhana Nanda, the last ruler of the Nanda dynasty, with the help of Chanakya to establish the Maurya Empire around 322 BCE.",
-        "tanglish": "Chandragupta Maurya, Chanakya de uthaviyoda Dhana Nanda vaithu veththu Maurya samrajathai thondriyanar."
+        "english": "Chandragupta Maurya defeated Dhana Nanda, the last ruler of the Nanda dynasty, with the help of Chanakya (Kautilya) to establish the Maurya Empire around 321 BCE.",
+        "tanglish": "Chandragupta Maurya, Chanakya (Kautilyaavin) Udhaviyudan Nanda vamsathin mudalveraiyaana Dhana Nandai vetti, 321 BCE veli Maurya samrajyathai sthapanithaar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 131 of the Indian Constitution provides for the Exclusive Original Jurisdiction of the Supreme Court in disputes involving the Government of India and State governments.",
-        "tanglish": "Article 131 anusarippu, Kendra arasu matrum State arasu idaiyana vadagaathi kargalukku Supreme Court Exclusive Original jurisdiction udaiyathu."
+        "english": "Under Article 131 of the Indian Constitution, the Supreme Court has exclusive original jurisdiction over disputes involving the Government of India and State(s), meaning no other court can hear such disputes initially.",
+        "tanglish": "Indhiya Arasiyal Sattathin Article 131, Indhiya Arasu matrum nadugal/idainadu vivaadhangalil matra yarum illatha nilaiyil staapana maithanathil Uchcha Nyayamandram vinavu ketkum adhikaaram pettadhu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Kajli Teej is a traditional cultural festival celebrated mainly in Rajasthan, particularly in the Bundi region, during the monsoon season.",
-        "tanglish": "Kajli Teej Rajasthan maanilathin samudhaya uthsavam, visheshamaga Bundi paaguthiyil mazhai kaalamil aatchikappadum."
+        "english": "Kajli Teej is a significant cultural festival celebrated in Rajasthan, especially by married women who pray for the well-being and long life of their husbands during the monsoon season.",
+        "tanglish": "Kajli Teej endradhu Rajasthan maanilathin mukkiyamaana saarbaoumiya vizha. Madanangal thangal kanavarin nirvaanam matrum deergha ayusu ku vendi maazhai kaalathil vigiruththi kondadum vizha."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "According to Article 159 of the Constitution, in the absence of the Chief Justice of the High Court, the Governor takes oath in the presence of the senior-most available judge of that High Court.",
-        "tanglish": "Article 159 anusarippu, High Court Chief Justice illaiyel, avalvil irukindra Senior-most judge munbu Governor sapatham edupar."
+        "english": "According to Article 159 of the Constitution, the Governor takes oath before the Chief Justice of the High Court, and in his absence, before the senior-most Judge of that Court available.",
+        "tanglish": "Sattam Article 159, Aayakor Uchcha Nyayamandhram mudalvar sarbolaas illaiyil, antya Uchcha Nyayamandhramulla mudal semippulla sudhandhiraanin munbaga aippattam eduppar."
       }
     },
     {
@@ -135,7 +135,7 @@
         {
           "id": "2",
           "text": "MeraKhaata, MeraAdhikar",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "3",
@@ -145,12 +145,12 @@
         {
           "id": "4",
           "text": "Mera Khaata, Bhagya Vidhaata",
-          "is_correct": true
+          "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The official slogan of Pradhan Mantri Jan Dhan Yojana (PMJDY) launched in 2014 is 'Mera Khata, Bhagya Vidhata' which means 'My Account, Fortune Maker'.",
-        "tanglish": "Pradhan Mantri Jan Dhan Yojanavin adhikariyalana slogan 'Mera Khata, Bhagya Vidhata' aagum."
+        "english": "Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched in 2014 with the slogan 'Mera Khaata, Mera Adhikaar' (My Account, My Right) to ensure financial inclusion for all households.",
+        "tanglish": "Pradhan Mantri Jan Dhan Yojana (PMJDY) 2014 il 'Mera Khaata, Mera Adhikar' ('En Kadai, En Urimai') endru solvadhai-mozhiyudan tholaiyirundhudan, ella veetukkum vaangu iraiporul sevai arulbathukaga arambithapadindradhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "According to Census 2011, Jains recorded the highest literacy rate of 87.4% among all religious communities in India.",
-        "tanglish": "2011 Census anusarippu, India ullil Jain madham thaan highest literacy rate (87.4%) adaithullathu."
+        "english": "According to Census 2011, Jains recorded the highest literacy rate at approximately 97.4%, followed by Christians (84.5%), Buddhists (81.3%), Sikhs (75.4%), Hindus (73.3%), and Muslims (68.5%).",
+        "tanglish": "2011 Manithak kottu anaithin paadhi, Jaina madathinar 97.4% saksharatha etarpaatiyudan mun nilaiyil ullargal. Idarkurithu Christian, Buddhist, Sikh, Hindu matrum Muslim madathinar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The Poona Pact was signed on September 24, 1932, between Mahatma Gandhi and Dr. B.R. Ambedkar at Yerwada Central Jail, Pune, regarding the representation of depressed classes in the legislature.",
-        "tanglish": "1932 September 24-il Mahatma Gandhi matrum Dr. B.R. Ambedkar idaiyil Yerwada Central Jail, Pune-il Poona Pact podhikka pattathu, arasalaiyil dalit prajkalin pratinidhithuvukkaaga."
+        "english": "The Poona Pact was signed on September 24, 1932 between Mahatma Gandhi and Dr. B.R. Ambedkar at Yerwada Central Jail, Pune, to secure reserved seats for the depressed classes (Dalits) in provincial legislatures.",
+        "tanglish": "September 24, 1932 indraiya thethi Yerwada Central Jail, Pune vil Mahatma Gandhi matrum Dr. B.R. Ambedkar idaiye Poona Odamaiyum saindhadhu. Idhu thisai vargathinarku (Dalits) idam tharudhalukkaga."
       }
     }
   ]

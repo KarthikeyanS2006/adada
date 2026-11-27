@@ -1,15 +1,15 @@
 {
   "document_info": {
-    "exam_name": "Delhi-Police-Constable-Previous-Paper-Held-On-10-Dec-2020-Shift-2-Hindi.pdf"
+    "exam_name": "Delhi-Police-Constable-Previous-Paper-Held-On-10-Dec-2020-Shift-2-Hindi"
   },
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "नेपाल की सबसे लंबी नदी, करनाली नदी का आरंभिक स्रोत निम्नलिखित में से कौन सा है?",
+      "question_text": "नेपाल की सबसे लंबी नदी, करनाली नदी का आधिकारिक स्रोत निम्नलिखित में से कौन सा है?",
       "options": [
         {
           "id": "1",
-          "text": "ट्सांगपो (Tsangpo)",
+          "text": "त्सांगपो (Tsangpo)",
           "is_correct": false
         },
         {
@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Karnali River is Nepal's longest river. It originates from the Mapcha Khambab Glacier in the Tibetan Plateau near Mount Kailash. This river flows through western Nepal and is known as the Ghaghara in India before joining the Ganges.",
-        "tanglish": "Karnali nadhi Nepalil ulla neelamana nadhi. Idhu Tibetile, Kailas malaiyil ulla Mapcha Khambab sinthu punnagaiyil (glacier) thodangi varugiradhu. Indha nadhi Nepal mudal India varai ootikkondudhu, Ghaghara endrum alaikkappadum idhu Ganges nadhiyil santhikiradhu."
+        "english": "The Karnali River is Nepal's longest river. Its official source is the Mapcha Khambab glacier located near Lake Manasarovar in the Himalayas.",
+        "tanglish": "Nepalil ulla mudhala aatrae Karnali aatru, athan mudhalittaagam Mapcha Khambab sumeru urugin malaiyil ulladhu. Ithu India-Tibet border pakathil Manasarovar eral pakathil ulladhu."
       }
     },
     {
@@ -59,13 +59,13 @@
         }
       ],
       "explanation": {
-        "english": "The Dandi March (Salt Satyagraha) led by Mahatma Gandhi began on March 12, 1930, from Sabarmati Ashram and continued for 24 days. The march covered approximately 240 miles to reach Dandi on April 6, 1930, where Gandhi broke the salt laws.",
-        "tanglish": "Gandhiji netrittil nadatha Dandi payanam (Salt March) 1930-aam aandu martu 12-aam thedhi Sabarmati Ashramathilirundhu arambithadhu. Indha padyathra 24 naatkal nilai nadanthathu. 240 mail thoorathai nadanthu April 6-aam thedhi Dandi serndhu, Gandhiji uppu sattathai muru paarthar."
+        "english": "The Dandi March (Salt March) was undertaken by Mahatma Gandhi and his followers for 24 days, from March 12, 1930, to April 6, 1930.",
+        "tanglish": "Mahatma Gandhi avargalum avargalin pithargalum kooda nadathiya Dandi payanam 24 naatkal nadandhadhu. March 12, 1930 mudhal April 6, 1930 varai ithu nadandhadhu."
       }
     },
     {
       "q_number": 3,
-      "question_text": "निम्नलिखित में से किस वर्ष में, भारत सरकार द्वारा एक एकीकृत संरक्षण मिशन 'नमामि गंगे कार्यक्रम' को अनुमोदित किया गया था?",
+      "question_text": "निम्नलिखित में से किस वर्ष में, भारत सरकार द्वारा 'प्रमुख कार्यक्रम' के रूप में एक एकीकृत संरक्षण मिशन 'नमामि गंगे कार्यक्रम' को अनुमोदित किया गया था?",
       "options": [
         {
           "id": "1",
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Namami Gange Programme was approved by the Union Cabinet in June 2014 as an integrated conservation mission. It was established to accomplish effective abatement of pollution, conservation and rejuvenation of the River Ganga.",
-        "tanglish": "Namami Gange thittam 2014-aam aandu June maadhathil Union arasal oppukkondadhu. Idhu oru integrated conservation mission-aaga amaldharpattadhu. Ganga nadhai poluttion illamal kaakkavum, punarujjevi paduthavum indha thittam seyyappadugiradhu."
+        "english": "The Namami Gange Programme was approved by the Government of India in June 2014 as a flagship integrated conservation mission for the Ganga river.",
+        "tanglish": "Namami Gange thittam 2014 am aandhu Bharatha arasal avarudha muttruppuruvai payanamaagathan anumadikkappattadhu. Ithu Ganga aatrinai kappaaka oru orungiya surakcha thittam."
       }
     }
   ]

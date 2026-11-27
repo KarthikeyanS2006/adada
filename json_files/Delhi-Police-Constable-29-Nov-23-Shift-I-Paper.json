@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "R Venkataraman served as the President of India from 1987 to 1992. Giani Zail Singh was President from 1982-1987, Fakhruddin Ali Ahmed from 1974-1977, and Shankar Dayal Sharma from 1992-1997.",
-        "tanglish": "R Venkataraman 1987 muthal 1992 varai India Presidentaga pannalithu seythaar. Giani Zail Singh 1982-1987 varai, Fakhruddin Ali Ahmed 1974-1977 varai, Shankar Dayal Sharma 1992-1997 varai India Presidentaga irunthaar."
+        "english": "R. Venkataraman served as the President of India from 1987 to 1992. Giani Zail Singh was President from 1982-1987, Fakhruddin Ali Ahmed served earlier (1974-1977), and Shankar Dayal Sharma succeeded Venkataraman (1992-1997).",
+        "tanglish": "R. Venkataraman 1987-il irundhu 1992 varai Indiaavin President aaha paaniyal seythaar. Giani Zail Singh 1982-1987 varai President aaga irundhaar, Fakhruddin Ali Ahmed 1974-1977 varai paaniyal seythaar, Shankar Dayal Sharma Venkataraman pin vandhu 1992-1997 varai President aanaar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Dipavamsa and Mahavamsa are ancient Buddhist chronicles written in Pali that originated from Sri Lanka. They provide important historical information about the Mauryan period, particularly about the spread of Buddhism.",
-        "tanglish": "Dipavamsa matrum Mahavamsa endraivai Sri Lankaavil irundhu varum anaithiga Buddha varalaru eluthu mozhigal. Ivai Maurya kaalam patriya thagavalgalai nalgum."
+        "english": "Dipavamsa and Mahavamsa are ancient Buddhist chronicles written in Pali language that originated from Sri Lanka (Ceylon). These texts provide important historical information about the Mauryan period, especially regarding Emperor Ashoka and the spread of Buddhism to Sri Lanka.",
+        "tanglish": "Dipavamsa matrum Mahavamsa engindra pali mozhiyil ezhutha pattadum baudha varalaadhu Sri Lanka (Ceylon) desaththil irundhu vandhadhu. Ividathu Maurya kaala varalaaru, ashoka chakravarthy matrum Lanka desaththil baudha madham payirchi seytha varalaatril mukkiyamaana aatchaikalaaga ulladhu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Nalanda University was located in Magadha (modern-day Bihar). It was an ancient Buddhist center of learning and one of the world's first residential universities.",
-        "tanglish": "Nalanda perarasi padappazhagu Magadha desathil (inru Bihar matram) amainthu irunthathu. Idho oru anaithig buddha kalvi matrum aanmai padappazhagu."
+        "english": "Nalanda University was located in the ancient kingdom of Magadha (modern-day Bihar) near Rajgir. It was a renowned Buddhist center of learning established in the 5th century CE and flourished until the 12th century.",
+        "tanglish": "Nalanda University paandiya kaalaththu Magadha (innatriya Bihar) rajiyaththil Rajagriya pakkaththil amainthu irundhadhu. Idhu 5-aam nodi thalaththil ezhumbiya prasiddhamana baudha kalvi padapeedam, 12-aam thalaththu varai vaazhnthadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "India won its first Olympic gold medal in hockey in 1928 at the Amsterdam Olympics. India defeated the Netherlands 3-0 in the final.",
-        "tanglish": "Indiya mudal muraiyaaga 1928 am aandu Amsterdam Olimpiyavil hockeyil thanga medai adainthathu. Kadasiyil Netherlandsai 3-0 endra thokuvathil Indiya vettri adainthathu."
+        "english": "India won its first Olympic gold medal in hockey at the 1928 Amsterdam Olympics. The Indian hockey team, led by Jaipal Singh Munda, defeated the Netherlands 3-0 in the final. India went on to win six consecutive gold medals in hockey from 1928 to 1956.",
+        "tanglish": "India 1928-aam aandu Amsterdam Olympics-il hockey-il thantha muthal Olympic pon medalai velliyathu. Jaipal Singh Munda thalaimaiyil irundha indian hockey kuzhu Netherlands-ai 3-0 endru mudivu seythu velliya sirappu seythadhu. India 1928-il irundhu 1956 varai thodarndhu aaru pon medalgalai hockey-il velliya sirappu seythadhu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "High Powered Money (H) consists of currency held by the public (C) and cash reserves with the banks (R). It does not include demand deposits, which are part of the money supply but not base money.",
-        "tanglish": "Uyarntha valla atmak kadan (High Powered Money) manaithunaiyidamulla nagai matrum bankkalidamulla panai kadanaiyai (cash reserves) ondrikka seyyappadum. Demand deposits idhil serkappadathu."
+        "english": "High Powered Money (also called Monetary Base or Reserve Money) consists of currency held by the public, cash reserves of banks with the RBI, and other deposits with the RBI. It does not include demand deposits of banks. Statement (i) is correct while statement (ii) is incorrect.",
+        "tanglish": "High Powered Money (Monetary Base endrum solluvom) enginaal matamannilirukkum kaasu, bangalukku Reserve Bank-il therkkaiyaga irukkum kaasu matrum Reserve Bank-il mattetra depositehalai sollarum. Demand deposits-ai idhil serpadaadhu. Aache (i) sari, (ii) theriyadhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "NABARD (National Bank for Agriculture and Rural Development) set up the task force on Supportive Policy and Regulatory Framework for Micro-Finance in India in 1999.",
-        "tanglish": "1999 am aandil NABARD (National Bank for Agriculture and Rural Development) Indiaavil Micro-Finance-uku uthavi seyala matrum kawal thittangalukkaana vaelanpu kuzhu onrai amaithathu."
+        "english": "NABARD (National Bank for Agriculture and Rural Development) established the Task Force on Supportive Policy and Regulatory Framework for Micro-finance in India in 1999. This task force was headed by Shri S. P. Hazell and submitted its report in 1999 to promote and regulate microfinance institutions.",
+        "tanglish": "NABARD (National Bank for Agriculture and Rural Development) 1999-aam aandile Indiaavil Micro-Finance-kku anumadhi matrum kanman sudhandhiram seithu kudukka oru task force-ai amaithadhu. Ithai Shri S. P. Hazell thalaimaiyil ezhubinaar, microfinance santhaihalai valarikkum matrum kanivu seiyya 1999-il aatchaikkalai samarpithaar."
       }
     }
   ]

@@ -29,13 +29,13 @@
         }
       ],
       "explanation": {
-        "english": "Laterite soils are formed in tropical regions with heavy rainfall where intense leaching occurs. This process removes silica and nutrients from the soil, resulting in poor fertility.",
-        "tanglish": "Ushnakadibandhiya varusham kaaranaama tivramaana leaching nilathilirundhu posanaigalai kadainthu sellum. Laterite nilam intha nilaiyil thaan erpakkappadugirathu. Idhanal athan pasu uridhi kammi aagirathu."
+        "english": "Laterite soil is formed in tropical regions with heavy rainfall where intense leaching occurs. This process removes nutrients like silica and bases, washing them away while leaving behind iron and aluminum oxides, which significantly reduces soil fertility.",
+        "tanglish": "Adhigamana mazhai padum tropical anaigalil laterite mannil erpadugiradhu. Ithil leaching nariya, silica matrum kalisugal kalinju sendruvidum, iron matrum aluminium oxide migaiyaga vilagi irukkum, idhanala mann utpadai tharam kuraindhu vidum."
       }
     },
     {
       "q_number": 2,
-      "question_text": "मैरी कॉम, 2014 के एशियाई खेलों में स्वर्ण पदक जीतने वाली प्रथम भारतीय महिला थी। वह निम्नलिखित में से किस खेल में भारत का प्रतिनिधित्व करती है?",
+      "question_text": "मैरी कॉम, 2014 के एशियाई खेलों में कांस्य पदक जीतने वाली प्रथम भारतीय महिला थी। वह निम्नलिखित में से किस खेल में भारत का प्रतिनिधित्व करती है?",
       "options": [
         {
           "id": "1",
@@ -44,7 +44,7 @@
         },
         {
           "id": "2",
-          "text": "मुक्केबाज़ी",
+          "text": "मुक्केबाजी",
           "is_correct": true
         },
         {
@@ -59,13 +59,13 @@
         }
       ],
       "explanation": {
-        "english": "Mary Kom is a renowned Indian boxer who won the gold medal in women's boxing at the 2014 Asian Games held in Incheon, South Korea. She is a six-time world champion.",
-        "tanglish": "Mary Kom periyathirpatta Indian boxer. Avar 2014 Asia vilaiyattru potigal-il women boxing-il thanga padam jettaar. Avar aaru murai world champion aagi ullar."
+        "english": "Mary Kom is an Indian boxer who won the bronze medal at the 2014 Asian Games held in Incheon, South Korea. She represents India in the sport of boxing.",
+        "tanglish": "Mary Kom oru Indian mukkebaazi. Avar 2014-aam aandu Asian Games-il (Incheon, South Korea) kaansya padhagam vunadaindhaargal. Avar mukkebaazi vilayattil India-va pratinidhithuvam seigiraargal."
       }
     },
     {
       "q_number": 3,
-      "question_text": "रानी लक्ष्मीबाई ने ब्रिटिश औपनिवेशिक शासकों के साथ लड़ाई करते हुए निम्नलिखित में से किस वर्ष में वीरगति प्राप्त की थी?",
+      "question_text": "रानी लक्ष्मीबाई ने ब्रिटिश औपनिवेशिक शासकों के साथ लड़ाई करते समय निम्नलिखित में से किस वर्ष में वीरगति प्राप्त की थी?",
       "options": [
         {
           "id": "1",
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Rani Lakshmibai died fighting against British forces on 18 June 1858 in Gwalior during the Indian Rebellion of 1857. She was one of the leading figures of the revolt.",
-        "tanglish": "Rani Lakshmibai 1858-aam aandu June 18-il British padaiyodaga poradidum potu veergathi adainthaar. Idayavathi 1857 India vidhrohathil mukhiya thalaivarigalil onraavar."
+        "english": "Rani Lakshmibai, the queen of Jhansi, died fighting against British colonial forces on 18th June 1858 during the Indian Rebellion of 1857 (First War of Independence).",
+        "tanglish": "Jhansi rani Rani Lakshmibai, British aalunghala udane poradi, 1858-aam aandhu June 18-aam thethi veergathai adaindhaargal. Idhu 1857 India por-il nadandha sambavam."
       }
     }
   ]

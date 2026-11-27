@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Government of India launched the Atal Community Innovation Centre (ACIC) programme to foster entrepreneurship in underserved/unserved regions of India by providing enabling infrastructure and a supportive environment for innovation.",
-        "tanglish": "Bharathathin alagaservitha maavattangalil udhayamithanaiyai protsahippatharkum, navacharathukku sadhamana mooladhi adaiyalam matrum soogamiya pookolam alippatharkum sarkar Atal Community Innovation Centre (ACIC) thittathai thuvangiyadhu."
+        "english": "The Government of India launched the Atal Community Innovation Centre (ACIC) program to promote entrepreneurship in underserved/unserved regions by providing enabling infrastructure and conducive environment for innovation.",
+        "tanglish": "Bharatha arasu alpaservita matrum asevitha kshetrangalil udhayamithuvai valarthum uddesathirkaka Atal Samudaya Navachara Kendra (ACIC) thittathai arambithullathu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Hydrogen ions (H+) are unstable in water and immediately combine with water molecules (H2O) to form hydronium ions (H3O+), which is the correct representation of hydrogen ions in aqueous solution.",
-        "tanglish": "Hydrojen ayinikal thanithu nilaigalaka irukka mudiyadhu. Adhu veettu anugaludan serndhu H3O+ (hydronium ion) endra seyalpaduthiya varumaithiyaaga kanbikkum."
+        "english": "Hydrogen ions (H+) cannot exist alone in aqueous solutions. They immediately combine with water molecules to form hydronium ions (H3O+).",
+        "tanglish": "Hydrogen ionkal thanithu irukka mudiyadhu, avai neer molekuludan serndhu H3O+ (hydronium ion) aagum."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Western Disturbances are cyclonic storms originating in the Mediterranean Sea that cause rainfall in the northwestern parts of India during the winter months (December to February).",
-        "tanglish": "Indiaavin vadakku marunthu paagathil maadhakiya kaalathu mazhai paduvadhu Western Disturbances endra pookkalin seyalpaatu kaaranamaha varugiradhu."
+        "english": "Western Disturbances are low-pressure systems originating from the Mediterranean region that move eastward and cause winter rainfall in the northwestern parts of India.",
+        "tanglish": "Indiaavin vada mel parvathamangalil kulirkala mazhai paduvatharku karanam Mediterranean paravai kadalilirundhu varum Western Disturbances."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The Swaran Singh Committee recommended in 1976 that the payment of taxes should be included as a fundamental duty of citizens, which was later added as Article 51A in the Constitution.",
-        "tanglish": "Udaiyaigalai seludhuvadhu nagarigalin mooleega kadan endrum Swaran Singh Committee sollarndhadhu. Indha solseithi pinbu Samvidhanathil Article 51A-il serkappattadhu."
+        "english": "The Swaran Singh Committee recommended the inclusion of Fundamental Duties in the Constitution, including the duty of citizens to pay taxes.",
+        "tanglish": "Swaran Singh Kuzhu kudimakkalin moola kadavaigalil vari chluthuvathaiyum serkkavendum endru parindhu uruthaithathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The Supreme Court's appellate jurisdiction covers civil, criminal, and constitutional cases. However, disputes between the Centre and States fall under the Original Jurisdiction (Article 131), not appellate jurisdiction.",
-        "tanglish": "Arasi yendrai appeall kuriye civil, criminal, matrum urasnalarappatta velaigalukku matrame. Arasum maanilangalum endranjira vindugal Arasi yendrai mudhalaaka kuriyil varum, adhu appeall kuriye alla."
+        "english": "Conflicts between the Central Government and State Governments fall under the Original Jurisdiction of the Supreme Court (Article 131), not Appellate Jurisdiction. Appellate jurisdiction covers civil, criminal, and constitutional appeals.",
+        "tanglish": "Central matrum State arasugalukku idaiyana sandaigal Supreme Courtin Asal Adhikarathil (Article 131) varum, Melurayettu Adhikarathil alla."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The Har Ghar Tiranga campaign was launched in 2022 as part of the Azadi Ka Amrit Mahotsav to celebrate 75 years of India's independence and encourage citizens to hoist the national flag at their homes.",
-        "tanglish": "Har Ghar Tiranga yendriya thittaam 2022-aam Suvadharanerthu naalil Azadi Ka Amrit Mahotsav-il bagamaga thuvangappattadhu, 75-vaam Suvadharanae sireebu naalukku munbadhu."
+        "english": "The Har Ghar Tiranga campaign was launched in 2022 as part of the Azadi Ka Amrit Mahotsav celebrations to encourage citizens to hoist the national flag at their homes.",
+        "tanglish": "Har Ghar Tiranga iyakkam 2022 aandu Azadi Ka Amrit Mahotsav vaibhavathil oror veetilum thayatharai vanthikkum uddesathudan aarambikkappattathu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The 86th Constitutional Amendment Act of 2002 added the 11th Fundamental Duty (Article 51A(k)), which requires parents or guardians to provide opportunities for education to their children or wards between the ages of 6 and 14.",
-        "tanglish": "Indiya Samvidhanathil 11-am mooleega kadanai serthadhu 86-am Samvidhaana Suththiram Saettu (2002). Idhu thaaykalo kaavalarkalo 6 mudhal 14 vayathu kuzhandhaikalukku kalvi moolam amaikkavendum endrarthaathi."
+        "english": "The 86th Constitutional Amendment Act of 2002 added Article 51A(k) as the 11th Fundamental Duty, which mandates parents or guardians to provide opportunities for education to their children or wards between the ages of 6 and 14 years.",
+        "tanglish": "2002 aandu varuna 86am Arasiyalamaipu Thirutham Sattam 11am moola kadavaiyaai serthathu; idhu 6-14 vayathu kuzhanthaigalukku kalvi kodukka thandhai matrum kaavalar kadamai."
       }
     }
   ]

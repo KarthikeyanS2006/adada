@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Maulana Abul Kalam Azad wrote the book 'India Wins Freedom' which describes the Indian independence movement.",
-        "tanglish": "'India Wins Freedom' noolai Maulana Abul Kalam Azad ezhuthinaar. Idhu Indian swathanthra poratta varalarai surungiya nool."
+        "english": "Maulana Abul Kalam Azad wrote the book 'India Wins Freedom'. He was a prominent leader of the Indian independence movement and the first Minister of Education of independent India.",
+        "tanglish": "'India Wins Freedom' pusthagathai ezhudhiyavar Maulana Abul Kalam Azad. Avargal Indian viduthalai porattathil periya thalaiverum, viduthalai petra Bharatathin muthal kalvi thurai mudhalvaramaaga irundhaargal."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Market Price equals Factor Cost plus Net Indirect Taxes. Net Indirect Taxes is calculated as Indirect Taxes minus Subsidies.",
-        "tanglish": "Market Price-um Factor Cost-um net indirect taxes (indirect taxes kurippu subsidies) alavuku matravikkum."
+        "english": "The difference between market price and factor cost is accounted for by net indirect taxes (indirect taxes minus subsidies). Market price equals factor cost plus net indirect taxes.",
+        "tanglish": "Market price matrum factor cost idaiyilulla vithyasathukku kaaranam net indirect taxes (indirect taxes kuruthal subsidies). Market price enpathu factor cost kooda net indirect taxes serthathu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Madan Singh Chauhan, popularly known as 'Guruji', is a renowned folk and Sufi singer from Chhattisgarh.",
-        "tanglish": "Madan Singh Chauhan (Guruji), Chhattisgarh maavattathukku uriya prasiddhamana folk matrum Sufi paadalgaar."
+        "english": "Madan Singh Chauhan, popularly known as 'Guruji', is a renowned folk and Sufi singer from Chhattisgarh, known for his contributions to folk music traditions.",
+        "tanglish": "Madan Singh Chauhan, 'Guruji' endru petrapetra peyar, Chhattisgarh maanilathil irundu varum oru periya folk matrum Sufi paadal ugapporul. Avargal samooga isaiyil perithaagam seithulargal."
       }
     },
     {
@@ -99,7 +99,7 @@
       "options": [
         {
           "id": "1",
-          "text": "Article15",
+          "text": "Article 15",
           "is_correct": false
         },
         {
@@ -109,18 +109,18 @@
         },
         {
           "id": "3",
-          "text": "Article14",
+          "text": "Article 14",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "Article16",
+          "text": "Article 16",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Article 13 of the Indian Constitution declares that any law inconsistent with or in derogation of fundamental rights shall be void.",
-        "tanglish": "Indian arasiyalachaattathin Article 13, moola urimaigalukku edhiraaga amaikkappatta sattangal invalid endru solgirathu."
+        "english": "Article 13 of the Indian Constitution states that all laws that are inconsistent with or in derogation of the fundamental rights shall be void. This article protects fundamental rights from legislative infringement.",
+        "tanglish": "Bharatha Arasiyalamaippin Article 13, moola urimaigalukku edhiraaga irukkum ella sattangalum azhivaa sindhithappadum endru sollugirathu. Indha article moola urimaigalai niyama thadaivugalil irundhu kaakkum."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The 12th Five-Year Plan (2012-2017) was the last five-year plan before NITI Aayog replaced the Planning Commission in 2015.",
-        "tanglish": "12th Five-Year Plan (2012-2017) thaan NITI Aayog varum munbu iruntha kadaisi aindhu aandu thittam."
+        "english": "The 12th Five-Year Plan (2012-2017) was the last Five-Year Plan in India. After its completion, the Planning Commission was replaced by NITI Aayog in 2015, ending the Five-Year Plan era.",
+        "tanglish": "12th Five-Year Plan (2012-2017) than Indiaavin kadaisi Five-Year Plan. Ithu mudintha pin, Planning Commission 2015-il NITI Aayog endru maaru paduthappattathu, Five-Year Plan kaalam muganthathu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Ajanta Caves are famous for their pillared verandahs and monastery cells which are characteristic features of Buddhist rock-cut architecture.",
-        "tanglish": "Ajanta Caves-il ulla pillared verandahs matrum Buddhist viharas (cells) ivai Buddhist kalai architectur-il mukyamaan amsaangal."
+        "english": "Pillared verandahs and cells are characteristic architectural features of Ajanta Caves in Maharashtra. These rock-cut Buddhist caves date back to the 2nd century BCE and feature monastic cells with pillared verandahs.",
+        "tanglish": "Pillared verandah matrum cells endra amaipugal Maharashtra-il ulla Ajanta Caves-ile ullana. Ithu kal-thondi vettiya Buddhist guhaigal, 2nd century BCE-il irundhu varugirathu, pillared verandahs ulla monastic cellsai kondullana."
       }
     }
   ]

@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Pooja Gehlot won a bronze medal in the women's 50kg wrestling event at the Commonwealth Games 2022, while Naveen Kumar, Ravi Dahiya, and Vinesh Phogat won gold medals in their respective categories.",
-        "tanglish": "Pooja Gehlot Commonwealth Games 2022-la women's 50kg wrestling-la bronze medal vanginar. Avargal gold medal vangalai. Naveen Kumar, Ravi Dahiya, Vinesh Phogat ellarum gold medal thaan vanginar."
+        "english": "At the Commonwealth Games 2022, Ravi Dahiya won gold in men's freestyle wrestling (57kg) and Vinesh Phogat won gold in women's freestyle wrestling (53kg). Naveen Kumar won a silver medal in men's 74kg category, while Pooja Gehlot won a bronze medal in women's 50kg category. Therefore, Pooja Gehlot was not a gold medallist.",
+        "tanglish": "Commonwealth Games 2022-le, Ravi Dahiya aattralathil gold medalum, Vinesh Phogat aattralathil gold medalum vanginaargal. Naveen Kumar velli medalum vanginaar, aanaal Pooja Gehlot bronze medal thaan vanginaar. Adhanaal Pooja Gehlot gold medallist illa."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "WACA (Western Australian Cricket Association) Cricket Ground is located in Perth, Western Australia.",
-        "tanglish": "WACA (Western Australian Cricket Association) Cricket Ground Perth, Western Australia-la irukku."
+        "english": "WACA stands for Western Australian Cricket Association. The WACA Ground is a major cricket stadium located in Perth, Western Australia, and has been a historic venue for international cricket matches.",
+        "tanglish": "WACA endraal Western Australian Cricket Association endru artham. Idhu Perth, Western Australia-le ulla oru cricket stadium. Idhu international cricket matches-kku pazhamaiyaana idam."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Chauri Chaura is located in the Gorakhpur district of Uttar Pradesh. The incident occurred on 4 February 1922 when a mob killed 22 policemen and burnt the police station, leading Gandhi to suspend the Non-Cooperation Movement.",
-        "tanglish": "Chauri Chaura Uttar Pradesh state-la ulla Gorakhpur district-la irukku. 1922-aandu February 4-naa idhu nadandhuchu, oru koottam police station-a erithu 22 police-karar-a kondruviduchu. Idhunala Gandhi Non-Cooperation Movement-a niruthinar."
+        "english": "The Chauri Chaura incident occurred on 4 February 1922 when a mob killed 22 policemen in Chauri Chaura, which is located in the Gorakhpur district of present-day Uttar Pradesh. Following this incident, Mahatma Gandhi suspended the Non-Cooperation Movement.",
+        "tanglish": "Chauri Chaura sambavam 1922-le nadandhadhu. Idhu ippozhuthu Uttar Pradesh-le ulla Gorakhpur district-le stithi seyyum. Idhai thudarnthu Gandhi Non-Cooperation Movement-ai niruththinaar."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The general circulation of the atmosphere refers to the worldwide system of planetary winds that blow across the globe due to differences in pressure and temperature, determining the Earth's climate patterns.",
-        "tanglish": "Atmosphere circulation-nu sonna ulagam muzhukkum blow agura planetary winds pattern-a thaan sollaradhu. Idhu pressure and temperature vithyasam nala erpadum."
+        "english": "The general circulation of the atmosphere refers to the large-scale pattern of planetary winds (global wind systems) that distribute thermal energy across the Earth's surface. These include trade winds, westerlies, and polar easterlies.",
+        "tanglish": "Valkamalaiyin general circulation endrathu planetary winds-in periya alavu movement pattern ai koorum. Ithu trade winds, westerlies, polar easterlies-ai serththathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The 42nd Constitutional Amendment Act was passed in 1976 during the Emergency period. It added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble of the Indian Constitution.",
-        "tanglish": "42nd Constitutional Amendment Act 1976-aandu dhaan pass pannanga. Idhu Emergency kaalathula nadandhadhu. Indian Constitution Preamble-la 'Socialist', 'Secular', 'Integrity' nu solra words-a sethanga."
+        "english": "The 42nd Constitutional Amendment Act, passed in 1976, added the words 'Socialist', 'Secular' and 'Integrity' to the Preamble of the Indian Constitution. This amendment is also known as the 'Mini Constitution'.",
+        "tanglish": "42nd Constitutional Amendment Act 1976-le, Indian Constitution-in preamble-le 'Socialist', 'Secular', 'Integrity' endra solgalai cherthaargal. Idhu 'Mini Constitution' endrum azhaikkappadum."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "During the Mughal period, Khud-kasht were peasants who cultivated their own land (hereditary landholders), while Pahi-kasht were temporary tenants or outsiders who cultivated others' land. Zamindars were revenue collectors.",
-        "tanglish": "Mughal kaalathule, thanka bhoomiya svayama velai seithavar Khud-kasht nu solluvanga. Pahi-kasht nu solradhu mathavanga bhoomiya velai seithavar. Zamindar-nu solradhu tax collect pannavanga."
+        "english": "During the Mughal period, 'Khud kashta' were peasants who owned and cultivated their own land. 'Pahi Kasht' were tenant farmers who cultivated land owned by others. Zamindars were revenue collectors or landlords.",
+        "tanglish": "Mughal kaalam-le, sondha nilathai velanju vazhndha vivasaayigalai 'Khud kashta' endru solluvaargal. Pahi Kasht endrathu verorin nilathai velanjudhavargal, Zamindar endrathu nilathai varikootuvavar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The demand for Swaraj was first put forward at the Calcutta session of the Indian National Congress in 1906, under the presidentship of Dadabhai Naoroji. This was the first time the Congress demanded self-government or Swaraj.",
-        "tanglish": "Indian National Congress oda Calcutta session 1906-la dhaan muthal muraiyaaga Swaraj kattayam ethirpaada pettadhu. Dadabhai Naoroji avaru appo president-aga irundhar."
+        "english": "The Indian National Congress session held in Calcutta in 1906, presided by Dadabhai Naoroji, was the first to demand 'Swaraj' or self-government. This was later elaborated as 'Purna Swaraj' (Complete Independence) in the 1929 Lahore session.",
+        "tanglish": "1906-le Calcutta-le nadanda Indian National Congress koottam, Dadabhai Naoroji adhyakshathuvathile, mudhal muraiyaaga 'Swaraj' koorikkai eduththadhu. Idhu pinbu 1929 Lahore koottathile 'Purna Swaraj' endru velipaduthappattadhu."
       }
     }
   ]

@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the India Skills Report 2022, Maharashtra secured the first rank among Indian states for having the most employable talent.",
-        "tanglish": "India Skills Report 2022 anusaram, athigama velaikku thaguthiulla thirunar kalvi petra ratchiyil Maharashtra state mudhal idathai eduthu ulladhu."
+        "english": "According to India Skills Report 2022, Maharashtra secured the first rank for having the most employable talent among all Indian states.",
+        "tanglish": "India Skills Report 2022 anusaaram, thyaga tharamana thiramaiyullorkalai serum munnilai sthaanathai Maharashtra maanilam eduththathu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Baishagu is a traditional spring festival celebrated by the Bodo people in the state of Assam, marking the beginning of the new year.",
-        "tanglish": "Baishagu endradhu Assam ratchiyil Bodo samuda makkal varudapirappai kondnadakkum malligai maanudamana puthu varusha vizha."
+        "english": "Baishagu (also spelled Baisagu) is a traditional festival celebrated by the Bodo community in the state of Assam.",
+        "tanglish": "Baishagu pandigai Assam maanilaththil Bodo samudaaya makkal aal aagarikkappadum oru vizha."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "In kabaddi, 'cant' refers to the continuous rhythmic chanting of the word 'kabaddi' by the raider, which must be maintained without taking a breath during the raid.",
-        "tanglish": "Kabaddi vilayattil 'cant' endradhu raider niruthatha uchchilai pidithu 'kabaddi' endra padathai thirumbavum thirumbavum solli thodarndhu sendhu kalikkirarudan porundiyadhu."
+        "english": "In Kabaddi, 'cant' refers to the continuous repetition of the word 'kabaddi' by the raider without taking a breath while crossing the baulk line.",
+        "tanglish": "Kabaddi vilaiyaattil 'cant' endraal raider 'kabaddi' endra solai muzhukkuralil repeated aaga sollumpothu adhai solla vendum. Idhu thaan cant."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Tarapur Atomic Power Station located in Maharashtra is the oldest nuclear power plant in India, which was commissioned in the year 1969.",
-        "tanglish": "Maharashtra ratchiyil ulla Tarapur paramaana oviyam indiavin mudhalaana nuclear power plant, adhu 1969 aam aandum arambikkappattadhu."
+        "english": "The Tarapur Atomic Power Station (TAPS) is the oldest nuclear power plant in India, commissioned in 1969.",
+        "tanglish": "Indiaavil mudhal mudalamaaga amaiyapatta paramaanu min uruththala nilayam Tarapur. Idhu 1969 amaikkappattathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 19 guarantees six fundamental freedoms including speech, assembly, association, movement, residence, and profession. Employment eligibility is covered under Article 16, not Article 19.",
-        "tanglish": "Article 19 pechchirithal, kootta-chindanai, sangga organisaasu, movement, vasam matrum tozhil swaathanthiramkalai uruthi paduthugiradhu. Tozhil thakuthi Article 16 il ulladhu, Article 19 il illai."
+        "english": "Article 19 of the Indian Constitution guarantees Fundamental Rights including freedom of speech, assembly, association, movement, residence and profession. It does not include any provision regarding prohibition of ineligibility in employment.",
+        "tanglish": "Indian Sambidhathin Article 19, suththamana sudhandirangalai koorugirathu: pechu, sabhai, sangam, nadavadai, vaazhkkai, velai. Velai paadukaiyin anumathi illamai endhravai thadukkugira utharivu idharku uriyathu alla."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The secretariat of the Goods and Services Tax (GST) Council is located in New Delhi.",
-        "tanglish": "Goods and Services Tax Council enra amaipin seyalaga puthukottaiyil (New Delhi) than amainthu ulladhu."
+        "english": "The Secretariat of the Goods and Services Tax (GST) Council is located in New Delhi.",
+        "tanglish": "Goods and Services Tax Council secretariat New Delhiil thaan ullathu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Samudragupta, the great Gupta emperor, is depicted playing the veena (a stringed musical instrument) on his coins, which highlights his patronage of music and arts.",
-        "tanglish": "Perum Gupta samrarat Samudragupta than sikkalil vaasiththa padi kaattappadukira veenai vaasikkira padi ullar, adhu avarin isai matrum kalaigondu anbanai kattugiradhu."
+        "english": "Samudragupta is depicted playing the veena (a string instrument) on his coins, showcasing his patronage of arts and culture.",
+        "tanglish": "Samudragupta kaalathu kasugalil avar veena vaasiththukondirukira paadaththai kaana mudiyum. Idhu avar kalai mattum thamizhar samuthayathai poraattathai kaanikirathu."
       }
     }
   ]

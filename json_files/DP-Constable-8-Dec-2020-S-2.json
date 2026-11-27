@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Musi River is a tributary of the Krishna River. It originates in the Ananthagiri Hills and flows through Hyderabad before joining the Krishna River.",
-        "tanglish": "Musi aaru Krishna aarudan ulla oru kila aaru. Ithu Ananthagiri malaiyil undaki Hyderabad vazhaga oadi Krishna aaril saerum."
+        "english": "Musi River is a tributary of the Krishna River flowing through the Deccan Plateau.",
+        "tanglish": "Musi nadhi Krishna nadhi oda otru nadhi."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Antibiotics are effective against bacteria because they target bacterial cell walls or protein synthesis. Viruses lack cell walls and are acellular, so antibiotics are ineffective against them.",
-        "tanglish": "Antibiotics bacteria mel prabavamaaga ullathu seythiyaal virusku cell wall illai. Virus cell wall illamal iruppathaal antibiotics virus saethai theerkkaadhu."
+        "english": "Antibiotics target bacterial cell walls or protein synthesis mechanisms, which viruses lack, making antibiotics ineffective against viral infections.",
+        "tanglish": "Virusgalukku cell wall illai, anaithu antibiotics avargalai asarathu seyyathu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Rolling friction is the resistive force that opposes the rolling motion of an object over a surface. It is different from sliding friction which occurs when surfaces slide against each other.",
-        "tanglish": "Oru padartham maru oru padarthathin mela urundaiyaaga sendraal atharku rolling friction endra peyar. Ithu sliding friction oda vithyasaanaathu."
+        "english": "Rolling friction is the resistive force that occurs when an object rolls over a surface, as opposed to sliding friction.",
+        "tanglish": "Oru porul mattoru porul meethu sutrum podhu undaagum attralai rolling friction endru sollappaadum."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the IMD World Competitiveness Index released in June 2020, India secured the 43rd position among 63 countries.",
-        "tanglish": "June 2020 vil vantha IMD World Competitiveness Indexil India 63 nattugalil 43 am idathai adaindhu irukkirathu."
+        "english": "According to the IMD World Competitiveness Index released in June 2020, India was ranked 43rd among 63 nations.",
+        "tanglish": "India 2020 IMD World Competitiveness Index il 43am idathai eduthullathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Razia Sultan, the daughter of Iltutmish, became the Sultan of Delhi in 1236. She was the first and only woman ruler of the Delhi Sultanate.",
-        "tanglish": "Iltutmishin magal Razia Sultan 1236 am aandil Delhi Sultan aanaar. Aval Delhi Sultaanathin mudhal peN aalunar."
+        "english": "Razia Sultan ascended the throne of Delhi in 1236 AD and became the first and only female ruler of the Delhi Sultanate.",
+        "tanglish": "Raziya Sultan 1236 am aandu Delhi sultan aai padaviku vandhaar."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Ashokan pillars were inspired by the Achaemenid Persian pillars, not by his father Bindusara. They are monolithic, mostly made of sandstone, and highly polished.",
-        "tanglish": "Ashoka sthambangal Persiya sthambangalin paadathil undakkappattana, avan than endhran Bindusarin paadathil alla. Ithu monolithic, sand stoneil undakappattathu, polish seyyaappattana."
+        "english": "Ashokan pillars were inspired by Persian pillars, not by his father Bindusara. The other statements about them being monolithic, made of sandstone, and polished are true.",
+        "tanglish": "Ashokan kambangal patriya poi endathu Bindusara idam irundhu inspire aiyathu endra statement. Ashoka Persian sthambangal irundhu inspire aiyaar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Alauddin Khalji was the first Delhi Sultan to start military campaigns in southern India. He sent his general Malik Kafur to conquer the Deccan and South Indian kingdoms.",
-        "tanglish": "Alauddin Khalji thanithu Delhi Sultaanatharku therku Indiaavil padai poka aarambithavar. Avan than thalapathi Malik Kafurai Deccan matrum therku India raajyangalai vettai aaga arulinaan."
+        "english": "Alauddin Khalji was the first Delhi Sultan to lead military campaigns into South India, expanding the empire beyond the Vindhyas.",
+        "tanglish": "Alauddin Khalji thaan Delhi sulthan kalil therku India ku senai mudhalil arppanithavan."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "The Constitution (Forty-Fourth Amendment) Act, 1978 deleted Article 31 which provided the Right to Property as a Fundamental Right. It was replaced by Article 300A making it a legal right.",
-        "tanglish": "44th Constitution Amendment 1978 il Article 31 ai neekkiyathu. Ithu Fundamental Right aana sampaththai urimaiyai neekki, ithai Article 300A vaippu kanoon urimaiyaakka maatrkiyathu."
+        "english": "Article 31 which guaranteed the Right to Property was deleted from Fundamental Rights by the 44th Amendment in 1978 and made a legal right under Article 300A.",
+        "tanglish": "44th Samvidhaana Thiruthal Article 31 a delete seithathu. Adhu ippo Article 300A kilae sadharana urimai."
       }
     },
     {
@@ -269,8 +269,8 @@
         }
       ],
       "explanation": {
-        "english": "Public health and sanitation is listed in the State List (Entry 6) of the Seventh Schedule, while Insurance, Railways, and Corporation tax are in the Union List.",
-        "tanglish": "Public health and sanitation State Listil (Entry 6) ullathu. Insurance, Railways, Corporation tax yavaiyum Union Listil ullana."
+        "english": "Public health and sanitation falls under the State List (List II) of the Seventh Schedule, while Insurance, Railways, and Corporation tax are subjects in the Union List (List I).",
+        "tanglish": "Public health matrum sanitation Union List il illai, athu State List il ulla sadangu."
       }
     },
     {
@@ -299,8 +299,8 @@
         }
       ],
       "explanation": {
-        "english": "The pro tem Speaker of the Lok Sabha is appointed by the President of India from among the senior-most members of the House. He presides over the first sitting of the new Lok Sabha until the election of the Speaker.",
-        "tanglish": "Lok Sabhayin pro tem Speaker India President al niyamikkappadugiraar. Avar new Lok Sabhayin mudhal aasanai nadathi vaithu, Speaker theraippadum varai kadamai seigiraar."
+        "english": "The President of India appoints the pro-tem Speaker from among the senior-most members of the Lok Sabha to preside over the first sitting of the new House before the election of the Speaker.",
+        "tanglish": "Pro-tem Speaker Parliament ezhaabberum podhu, Rashtrapathi idam irundhu senyor members idaiyil irundhu nominate seiyappaduvaar."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "Kerala is the leading producer of natural rubber in India, accounting for about 90% of the country's total production. It is followed by Tamil Nadu and Karnataka.",
-        "tanglish": "Indiaavil prakriti rubber utpattil Kerala mudhal idathil ullathu. Indiaavin 90% rubber utpattu Kerala vil nadakkirathu."
+        "english": "Kerala is the largest producer of natural rubber in India, accounting for about 90% of the country's total rubber production.",
+        "tanglish": "Kerala Indiaavil rubber utpadikkum mukyamaana maanilam."
       }
     }
   ]

@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Musi River is a tributary of the Krishna River. It originates in the Anantagiri Hills and flows through Hyderabad before joining the Krishna River at Wagar in Andhra Pradesh.",
-        "tanglish": "Musi River Krishna River oda tributary. Idhu Anantagiri Hills lerundhu thodangi Hyderabad city vazhiya poguthu, apparam Krishna River kooda Wagar apdingra edathla cheruthu."
+        "english": "Musi River is a tributary of the Krishna River. It flows through Telangana and joins the Krishna River in the Deccan Plateau region.",
+        "tanglish": "Musi aaru Krishna aathin uthira nadhi. Idhu Telangana vazhiya oadi, Deccan Plateau paadhugal la Krishna aaru kooda cherum."
       }
     },
     {
@@ -39,28 +39,28 @@
       "options": [
         {
           "id": "1",
-          "text": "cell membrane",
+          "text": "Genetic material",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "cell wall",
+          "text": "Cell wall",
           "is_correct": true
         },
         {
           "id": "3",
-          "text": "genetic material",
+          "text": "Protein coat",
           "is_correct": false
         },
         {
           "id": "4",
-          "text": "proteins",
+          "text": "Host machinery",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Antibiotics are effective against bacteria because they target bacterial cell walls or metabolic processes. Viruses lack cell walls and do not have their own metabolic machinery as they are obligate intracellular parasites that use host cell machinery for replication.",
-        "tanglish": "Antibiotics bacteria mela mattum than work aagum, virus mela illa. Virus ku cell wall illai, athanale antibiotics work aagala. Virus ku svontha metabolism um illai, avunga host cell ah use pannikittu than multiply aaguvanga."
+        "english": "Antibiotics typically target the cell wall or metabolic processes of bacteria. Viruses lack cell walls and do not have their own metabolic machinery, making antibiotics ineffective against them.",
+        "tanglish": "Antibiotics bacteria oda cell wall ah target panni attack pannum. Virus ku cell wall illai, adhanala antibiotics virus mela work aagathu."
       }
     },
     {
@@ -69,28 +69,28 @@
       "options": [
         {
           "id": "1",
-          "text": "static friction",
+          "text": "Static friction",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "sliding friction",
+          "text": "Sliding friction",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "rolling friction",
+          "text": "Rolling friction",
           "is_correct": true
         },
         {
           "id": "4",
-          "text": "fluid friction",
+          "text": "Fluid friction",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "When a body rolls over another surface, the resistance to motion is called rolling friction. It is generally less than sliding friction and occurs when objects like wheels, balls, or rollers move over a surface.",
-        "tanglish": "Oru body veroru surface mela roll pannum bodhu varra resistance than rolling friction nu soluvom. Idhu sliding friction vida kammi. Wheel road mela sutha porathu, ball roll aagurathu ithu ellam rolling friction examples."
+        "english": "Rolling friction is the resistive force that opposes the motion of a rolling object on a surface. It is generally less than sliding friction.",
+        "tanglish": "Oru vasthu innoru surface mela roll aagum podhu varum resistance force ah rolling friction nu solluvom. Idhu sliding friction vida kammi."
       }
     }
   ]

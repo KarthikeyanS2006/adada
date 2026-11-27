@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Cashpor Micro Credit operates in the backward districts of Bihar, Chhattisgarh, and Jharkhand, but does not operate in Telangana.",
-        "tanglish": "Cashpor Micro Credit company Bihar, Chhattisgarh, Jharkhand maanila pasumpettu districts la work seiyuthu aanal Telangana la work seiyathu illa."
+        "english": "Cashpor Micro Credit operates in states like Bihar, Jharkhand, Chhattisgarh and Uttar Pradesh, but does not operate in Telangana.",
+        "tanglish": "Cashpor Micro Credit uththagam Bihar, Jharkhand, Chhattisgarh, Uttar Pradesh maanilangalil oodu padugiradhu, aanaal Telangana vil oodu paduvadhillai."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 124(2) of the Indian Constitution deals with the appointment of Supreme Court Judges by the President of India.",
-        "tanglish": "India Arasangam Article 124(2) President Supreme Court judges appoint seivathu pathi solla ennai."
+        "english": "Article 124(2) of the Indian Constitution states that the President shall appoint judges of the Supreme Court after consultation with such judges of the Supreme Court as deemed necessary.",
+        "tanglish": "Bharatha arasiyalamaippin Article 124(2) padi, araasan sarvacha nyaayalaya nyaayamaanigalai mudhala aalosithu pinbu kaiyezhuththu mudra vaithu niyamikka vendum."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Green Revolution replaced traditional farming methods including the use of organic manures with chemical fertilizers and high-yielding variety seeds.",
-        "tanglish": "Green Revolution natural pourul use pandratha stop panni chemical fertilizers matrum high yield seeds use pannathu."
+        "english": "The Green Revolution replaced traditional agricultural practices including the use of organic manures with chemical fertilizers and modern techniques.",
+        "tanglish": "Pasumai pazhakkiya kadan valarum padhadigalai rasayachaenkal matrum puthiya thakaval sindhanaigalal maatrappaduthi, iyarkai mannputkotchigal upayogatha marutiyadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "According to Census of India 2011, the Hindu population growth rate during 2001-2011 was approximately 16.76%, rounded off as 16.8%.",
-        "tanglish": "2011 Census anusam Hindu janapatham 2001-2011 kadalavasapthil 16.8% growth rate eduthirundhathu."
+        "english": "According to Census of India 2011, the Hindu population grew at a rate of 16.8% during the decade 2001-2011.",
+        "tanglish": "India 2011 jaanga arippu prakaram, 2001-2011 kaaalakattathil Hindu janasthi pirivu 16.8% aaaga ulperindhadhu."
       }
     },
     {
@@ -149,38 +149,38 @@
         }
       ],
       "explanation": {
-        "english": "The Cripps Mission was sent to India in March 1942 under Sir Stafford Cripps to offer Dominion Status to India.",
-        "tanglish": "Cripps Mission 1942 varutham India ku Dominion Status offer seithathu."
+        "english": "The Cripps Mission was sent to India in 1942 under the leadership of Stafford Cripps to offer Dominion Status and seek Indian cooperation in World War II.",
+        "tanglish": "Cripps Mission 1942 aam aandil India ku anuppappattadhu, India ku Dominion Status alith thara ulvikka matrum World War II il India oozhal kodukka."
       }
     },
     {
       "q_number": 6,
-      "question_text": "Which syndrome causes a thick hump between the shoulders, a round face and pink or purple stretch marks on the skin?",
+      "question_text": "किस सिंड्रोोम के कारण कंधों के बीच एक मोटा कूबड़, एक गोल चेहरा और त्वचा पर गुलाबी या बैंगनी खिंचाव के निशान हो जाते हैं?",
       "options": [
         {
           "id": "1",
-          "text": "Down syndrome",
+          "text": "डाउन सिंड्रोोम (Down syndrome)",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "Angelman syndrome",
+          "text": "एंजेलमैन सिंड्रोोम (Angelman syndrome)",
           "is_correct": false
         },
         {
           "id": "3",
-          "text": "Cushing syndrome",
+          "text": "कुशिंग सिंड्रोोम (Cushing syndrome)",
           "is_correct": true
         },
         {
           "id": "4",
-          "text": "Marfan syndrome",
+          "text": "मार्फन सिंड्रोोम (Marfan syndrome)",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Cushing syndrome is characterized by a fatty hump between the shoulders (buffalo hump), moon face, and purple striae on the skin due to excess cortisol.",
-        "tanglish": "Cushing syndrome nizhalal buffalo hump, round face, pink or purple skin marks ithuvarai symptoms irukkum."
+        "english": "Cushing Syndrome is caused by prolonged exposure to high levels of cortisol, resulting in symptoms like a fatty hump between shoulders, rounded face, and pink/purple stretch marks on skin.",
+        "tanglish": "Cushing Syndrome endradhu kortal neermukamai karanamaaga varum, idhil tholukku idaiyil puzhu koorai, kola munai, tholaiyil gulaabi/oodal niraththa siriya varum."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "After independence, the Government of India took control over major industries under the Public Sector, following the Industrial Policy Resolution.",
-        "tanglish": "Swathanthram pinnar Arasu established industries meedhu complete control eduthukondathu."
+        "english": "After independence, the Government of India had complete control over established industries as per the Industrial Policy Resolution of 1948.",
+        "tanglish": "Swaadheenaththin pinbu, India arasu 1948 aam aandu Vizhakthi Thatthuvaththin padi amaichcha udhthagangalai poota niyandranthathil ammukkiyaadhu."
       }
     }
   ]

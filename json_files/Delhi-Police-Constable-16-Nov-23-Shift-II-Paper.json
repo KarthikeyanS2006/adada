@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Sale of a car represents the transaction of a final good. GDP measures the market value of all final goods and services produced within the country. Therefore, the sale of a car increases GDP.",
-        "tanglish": "Oru car vikravu oru muduporul vagaipadhai kattupidikindradhu. GDP endrathu oru naattil utpannikkappadum anaithu mudupporul matrum sevaiyin matket pazhaiya aalaikkum. Adhanal car vikravu GDP velaiyai athigarithum."
+        "english": "The sale of a car is a transaction of a final good, which contributes to the GDP of the country. Therefore, it results in an increase in GDP.",
+        "tanglish": "Oru car vikravathu oru mudivana porul viyapaaram. Idhu GDP velaiyiyalil kootappadum endru artham, adhanal GDP valarchiyil eeru padugirathu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Kalibangan is particularly known for its unique fire altars and ploughed fields, which are distinctive features discovered at this site of the Harappan civilization.",
-        "tanglish": "Kalibangan nagaaram, adharkku uriya eri balipeedangal matrum nirayeriya nilangal patri pugazh peyyuginradhu. Ivai harappa nagaarigalil kanudhakka Sirappu amsaangal."
+        "english": "Fire altars have been discovered at Kalibangan, which is an important site of the Harappan civilization providing evidence of ritualistic fire worship.",
+        "tanglish": "Kalibangan matra Harappan nagara theevugalil sudaradangal (fire altars) kandupidikkappattullana. Idhu aanmiga vazhipadu muraiyai kaatugirathu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Expenses on electricity by a factory are intermediate consumption and excluded from national income. Financial help to earthquake victims is a transfer payment, not representing production. Imputed value of production for self-consumption and brokerage on sale of bonds are included in national income estimation.",
-        "tanglish": "Thozhilalayathin minviyach selavu madhdhiya vaganam, adhanal National Income vil serkappadadhu. Bhoomikampathin aalumikalukku kudukkum sinethana mudhalghal oru maruvari selavu, adhu velaiyagadhai paduthudhal illai. Thaan padukkai porulukkaana anithanai padai matrum bond vikravukku kudukkum commission National Income kadasiyil serkappadum."
+        "english": "Expenses on electricity by a factory represent intermediate consumption, and financial help to earthquake victims is a transfer payment. Neither intermediate consumption nor transfer payments are included in the estimation of national income.",
+        "tanglish": "Factoryilirundhu min sevaiyai vangugira nagai madhiyaal athanbu seyyappadum, bhukampathin kodi网路kku tharapatra selvagal. Indha rendum yer moola aththanaiyil serkkappadathu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Diamond is the hardest known natural mineral with a Mohs hardness scale rating of 10, making it harder than Gypsum, Talc, and Calcite.",
-        "tanglish": "Vairam edhaiyum vittu valiya Sirappamana varkalagagamana isaiyudan (Mohs scale 10) sila. Adhanal adhu Gypsum, Talc matrum Calcite vittum sirappamana maniyagam."
+        "english": "Diamond is the hardest known natural mineral with a Mohs hardness of 10, while talc is the softest with a hardness of 1.",
+        "tanglish": "Vairam (Diamond) sirithala kanithu sedhi, Mohs kattrchiyil 10 endra kadamaiyil irukkum."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The city of Agra was founded in 1504 by Sultan Sikandar Lodi of the Delhi Sultanate.",
-        "tanglish": "Agra nagaram Delhi padaiyapurathin Sultan Sikandar Lodi alavargalal 1504 am aandil thondaiyadharku utpattadhu."
+        "english": "The city of Agra was founded by Sultan Sikandar Lodi of the Delhi Sultanate in the year 1504.",
+        "tanglish": "Agra nagaram Delhi Sultan Sikandar Lodi alavathil 1504 aandil sthapikkappattathu."
       }
     }
   ]

@@ -5,7 +5,7 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "With which musical instrument was the noted musician Pandit Kishan Maharaj associated?",
+      "question_text": "Which musical instrument was the noted musician Pandit Kishan Maharaj associated?",
       "options": [
         {
           "id": "1",
@@ -29,13 +29,13 @@
         }
       ],
       "explanation": {
-        "english": "Pandit Kishan Maharaj (1923-2008) was a renowned Indian classical musician and tabla maestro belonging to the Benares Gharana. He was famous for his mastery of the tabla, a percussion instrument used in Hindustani classical music.",
-        "tanglish": "Pandit Kishan Maharaj (1923-2008) Benares Gharanaiyil seerntha perumaiyaana tabla vaadhiyaar. Avar Hindustani klassical isaiyil muulipaga upayogikkappadum tabla vaadhiyathil parangam udaiyavar."
+        "english": "Pandit Kishan Maharaj was a renowned Indian musician belonging to the Benares gharana, and he was associated with the Tabla.",
+        "tanglish": "Pandit Kishan Maharaj Benares gharanai sarntha periya Indian sangeetha alungal. Avar Tabla vaadhiyathil Uyarntha parichayam perugiyavaru."
       }
     },
     {
       "q_number": 2,
-      "question_text": "The Prime Minister and the other Ministers of the Indian Union are appointed under:",
+      "question_text": "The Prime Minister and the other Ministers of the Indian Union are appointed by the:",
       "options": [
         {
           "id": "1",
@@ -60,7 +60,7 @@
       ],
       "explanation": {
         "english": "Article 75 of the Constitution of India states that the Prime Minister shall be appointed by the President and the other Ministers shall be appointed by the President on the advice of the Prime Minister.",
-        "tanglish": "India Arasiyal Amaippin Article 75, Pradhana Mantri Rastrapathi dwaara niyamikkappeduvaar endrum, matra mantrigal Pradhana Mantriyin salikaiyil Rastrapathi dwaara niyamikkappedugiraargal endrum koorum."
+        "tanglish": "Bharathiya Arasiyal Sattathin Article 75, Prime Minister matrum matroru Ministers President moolama niyamikkappadavargal endru kurikkum. Prime Minister-ai President niyamikuvadhu matrum matroru Ministers-um Ungal President-udan Prime Minister-in solliyadapadi niyamikkappaduvaargal."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "As per Article 333 of the Constitution of India, the Governor of a State is empowered to nominate one member of the Anglo-Indian community to the State Legislative Assembly if the community is not adequately represented in the House.",
-        "tanglish": "India Arasiyal Amaippu Article 333 ku edaiyil, oru maanilathin Governor, Anglo-Indian samudhaayam chiridha predhithinidhi payanpaduthappaduvathillai yendru ninaithaal, Arasa mantri kuzhathil aanga samudhaayathilirundhu oru iiyalaanai kuripiduthum adhigaarathai petrullar."
+        "english": "Article 333 of the Constitution of India empowers the Governor to nominate one member of the Anglo-Indian community to the Legislative Assembly of the State if the community is not adequately represented.",
+        "tanglish": "Arasiyal Sattathin Article 333 anusarikkai, oru State Governor-ukku Anglo-Indian samooga perinbugal sariyana parinidhiyam illai endru ninaitha poadhu, avargalil ontru vai Legislative Assembly-ku aanmeegaaga nominate seithu kolla adhikaram undo."
       }
     }
   ]

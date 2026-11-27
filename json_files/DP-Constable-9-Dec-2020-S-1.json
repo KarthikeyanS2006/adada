@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Bhavabhuti was a renowned Sanskrit poet and playwright. His famous works include Malatimadhava, Uttararamacharita, and Mahaviracharita. However, Ramacharitam was not authored by him.",
-        "tanglish": "Bhavabhuti oru periya Sanskrit kavi mattum nataka paduththalar. Avarkaludaiya mudhal pundaiyadugal: Malatimadhavam, Uttararamacharitam, Mahaviracharitam. Ramacharitam avarkaludaiya padaippu illai."
+        "english": "Bhavabhuti was a renowned Sanskrit scholar who authored Mahaviracharita, Malatimadhava and Uttararamacharita. Ramacharitam was written by Sandhyakar Nandi, not Bhavabhuti.",
+        "tanglish": "Bhavabhuti endra sanskrit aasiriyar Mahaviracharitam, Malatimadhavam, matrum Uttararamacharitam endra noolkalai ezhuthiyuldar. Ramacharitam endra noolai Bhavabhuti ezhuthalaiyendralum, idanai Sandhyakar Nandi ezhuthiyadhu."
       }
     },
     {
@@ -59,23 +59,23 @@
         }
       ],
       "explanation": {
-        "english": "The Sanchi Stupa was discovered by Sir Henry Taylor, a British officer, in the year 1818. John Marshall later played a key role in its restoration.",
-        "tanglish": "Sanchi Stupa 1818-il British adhikari Sir Henry Tayloral kandupidi karappattathu. John Marshall pinbu athan maatrappaduthathil mukkiyam pangu perrar."
+        "english": "The Sanchi Stupa was discovered by General Henry Taylor in the year 1818. John Marshall later led restoration efforts in the 20th century.",
+        "tanglish": "Sanchi Stupa 1818 aandil General Henry Taylor dhan kandu pidithar. John Marshall pinbu 20am nootraandil punaradhara velaiyai nadathinaar."
       }
     },
     {
       "q_number": 3,
-      "question_text": "निम्नलिखित में से किसके द्वारा इस तंत्र के रोगों का उपचार किया जाता है?",
+      "question_text": "निम्नलिखित में से किसके द्वारा स्नायु तंत्र के रोगों का उपचार किया जाता है?",
       "options": [
         {
           "id": "1",
-          "text": "रुधिर रोग विशेषज्ञ (हीमैटोलॉजिस्ट)",
+          "text": "रक्त रोग विशेषज्ञ (हीमैटोलॉजिस्ट)",
           "is_correct": false
         },
         {
           "id": "2",
-          "text": "फुफुसीय रोग विशेषज्ञ (पल्मोनोलॉजिस्ट)",
-          "is_correct": true
+          "text": "फुप्फुसीय रोग विशेषज्ञ (पल्मोनोलॉजिस्ट)",
+          "is_correct": false
         },
         {
           "id": "3",
@@ -84,13 +84,13 @@
         },
         {
           "id": "4",
-          "text": "निश्चेतना विशेषज्ञ (एनेस्थिसियोलॉजिस्ट)",
-          "is_correct": false
+          "text": "स्नायु रोग विशेषज्ञ (न्यूरोलॉजिस्ट)",
+          "is_correct": true
         }
       ],
       "explanation": {
-        "english": "Pulmonologists are medical specialists who diagnose and treat diseases related to the respiratory system (श्वसन तंत्र).",
-        "tanglish": "Pulmonologistgal shvasa thanthira noikalukku maruthuvam seivathirkaka samarpitha maruthuvarigal."
+        "english": "Neurologists specialize in treating diseases of the nervous system (स्नायु तंत्र). Hematologists treat blood disorders, Pulmonologists treat lung diseases, and Dermatologists treat skin conditions.",
+        "tanglish": "Snayu thittathin rogangalai maruthuvam seivatharku Neurologist udavugiraar. Ratham sambandha rogangalukku Hematologist, Moochai patriya rogangalukku Pulmonologist, matrum thol nadaigalukku Dermatologist aavedhu sevai seigiraar."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "The Constituent Assembly of India was formed in 1946 under the Cabinet Mission Plan to draft the Constitution of India.",
-        "tanglish": "Bharatha Arasiyalamaippu Sabai 1946-il Cabinet Thittaththin kizha India Sattathirku vakaikkapattathu."
+        "english": "The Constituent Assembly of India was formed in 1946 under the Cabinet Mission Plan. It first met on December 9, 1946.",
+        "tanglish": "Indiaavin Sattamasuppu Kuzhu 1946 aandil Cabinet Mission Plan kizhil sthapikkappattadhu. Ithu mudhal muraiyaga December 9, 1946 nilaiyil koodiyadhu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "As of August 2020, the Government of India announced Minimum Support Price (MSP) for 22 crops. Flax seeds (Alsi) were not included in the announced list.",
-        "tanglish": "2020 August nilaiyil, Bharatha arasaa MSP-in kizha 22 paanaiyagal irunthana. Alsi vithugal (Flax seeds) indha pattiyal illai."
+        "english": "As of August 2020, the Government of India announces Minimum Support Price (MSP) for major crops including Groundnut, Paddy, and Ragi. Flax seeds (Linseed) were not included in the regular MSP announcement cycle for that period.",
+        "tanglish": "2020 August varai India arasu Groundnut, Paddy, Ragi pondra mukkiyathuvaaya payirgalukku MSP therivithadhu. Flax seeds (Linseed) aanadhu ithanaiyudan varudhapokku MSP padiyil varavillai."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The Santosh Trophy is a national-level football tournament held in India, while Ranji Trophy, Duleep Trophy, and Irani Cup are associated with cricket.",
-        "tanglish": "Santosh Trophy endrathu India desiya noorball pootiyeduupugalil ondru. Ranji Trophy, Duleep Trophy, Irani Cup endhavai cricket pootiyeduupugal."
+        "english": "Santosh Trophy is a national football tournament held in India. Ranji Trophy, Duleep Trophy, and Irani Cup are associated with cricket.",
+        "tanglish": "Santosh Trophy endradhu Indiaavile naadaga munnetra football sarpattai throphiyagum. Ranji Trophy, Duleep Trophy, Irani Cup ivai ellam cricket vilayattudan sambandhapattadhu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "In the Interim Government formed in 1946, Liaquat Ali Khan of the Muslim League held the Finance portfolio. Jagjivan Ram was in charge of Labour.",
-        "tanglish": "1946 niruthi arasangathil, Muslim Sangathin Liaquat Ali Khan malaiyiyal thuraimaiyai vahithaar. Jagjivan Ram thozhil thuraiyai vahithaar."
+        "english": "In the Interim Government formed in 1946, Liaquat Ali Khan was appointed as the Finance Minister. Jagjivan Ram held the Labour portfolio.",
+        "tanglish": "1946 aandil amaithiyaana arasiyalathaiyil Liaquat Ali Khan varumai thuraiyai vaithirundhar. Jagjivan Ram aavedhu tholil thuraiyai vaithirundhar."
       }
     },
     {
@@ -219,7 +219,7 @@
       "options": [
         {
           "id": "1",
-          "text": "Kashmir's untold story: Declassiﬁcation",
+          "text": "Kashmir's untold story: Declassification",
           "is_correct": false
         },
         {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "'The India Way: Strategies for an Uncertain World' is a book authored by S. Jaishankar, the current Minister of External Affairs of India.",
-        "tanglish": "S. Jaishankar ezhuthiya 'The India Way' puthagam India vin videsha selvi thurai virindhullathu."
+        "english": "S. Jaishankar, the External Affairs Minister of India, authored 'The India Way: Strategies for an Uncertain World'. Sapiens was written by Yuval Noah Harari.",
+        "tanglish": "India arasiyal maatru thurai S. Jaishankar aavedhu 'The India Way: Strategies for an Uncertain World' endra noolin niraiveraalar. Sapiens endra noolai Yuval Noah Harari ezhuthiyadhu."
       }
     },
     {
@@ -269,8 +269,8 @@
         }
       ],
       "explanation": {
-        "english": "The Index of Industrial Production (IIP) is published monthly by the National Statistical Office (NSO), formerly Central Statistical Organisation.",
-        "tanglish": "Uthpatti sudharippu index (IIP) maasathil makkal thakaval kuttiyal (NSO) molikkappadugirathu."
+        "english": "The Index of Industrial Production (IIP) is computed and published monthly by the National Statistical Office (earlier Central Statistical Organisation).",
+        "tanglish": "Index of Industrial Production (IIP) endradhu oro maasamum National Statistical Office dhan velipaduthi veliyidugiradhu."
       }
     },
     {
@@ -299,8 +299,8 @@
         }
       ],
       "explanation": {
-        "english": "Beawar is an industrial city located in the Ajmer district of Rajasthan. Bhagalpur is in Bihar, Bellary is in Karnataka.",
-        "tanglish": "Beawar endrathu Rajasthan maaanilathil Ajmer jillaathil ulla oru paDyana ur. Bhagalpur Bihar-ilum, Bellary Karnataka-vilum ullana."
+        "english": "Beawar is an industrial city located in the Ajmer district of Rajasthan. Bhagalpur and Bhabua are in Bihar, while Bellary is in Karnataka.",
+        "tanglish": "Beawar endradhu Rajasthan maanilathin Ajmer jillayil ulla oru paarvai nagaram. Bhagalpur matrum Bhabua endravai Biharilum, Bellary endradhu Karnatakavilum ulladhu."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "The First Schedule of the Indian Constitution contains the names of the States and Union Territories and their territories.",
-        "tanglish": "India Sattathin mudhal pattiyal naadugal matrum samakhetraangalin peyargal mulum avatraalin ellai parappu kurippidappattullathu."
+        "english": "The First Schedule of the Constitution of India contains the list of states and union territories along with their territorial jurisdictions.",
+        "tanglish": "India Sattathin First Schedule la maanilangalin peyargalum, sindhanaitholaivu nadu unmudhalivum kurikkappadum."
       }
     }
   ]

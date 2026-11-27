@@ -10,7 +10,7 @@
         {
           "id": "1",
           "text": "Alternative for Rural Movement",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "2",
@@ -20,7 +20,7 @@
         {
           "id": "3",
           "text": "All India Development Trust",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "4",
@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Annapurna Finance originated as Alternative for Rural Movement (ARM), a not-for-profit NGO established in 1992 in Odisha to empower poor women.",
-        "tanglish": "Annapurna Finance 1992-la Odisha-il erangi, elingiya poor women-kku help panna oru NGO-aana Alternative for Rural Movement (ARM)-aaga thotram aayirundhathu."
+        "english": "Annapurna Finance Private Limited was originally established as a not-for-profit company named All India Development Trust, an NGO that worked for the welfare of poor women in Odisha before transitioning into a microfinance institution.",
+        "tanglish": "Annapurna Finance Private Limited, All India Development Trust endra peyaril oru not-for-profit company aaga thodakkappattadhu. Idhu Odisha maanilathil eliya vittavasigalukku udhavu seidha oru NGO aagi irundhadhu, pinbu oru siriya nidhi sevai institution aaga marindhadhu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Hanukkah is an eight-day Jewish festival of lights commemorating the rededication of the Second Temple in Jerusalem.",
-        "tanglish": "Hanukkah endru solappedadum vazhakku Jewish samudhayaattin Deepavali maadhiri aanadhu."
+        "english": "Hanukkah is an eight-day Jewish festival commemorating the rededication of the Second Temple in Jerusalem during the second century BC. It is also known as the Festival of Lights.",
+        "tanglish": "Hanukkah enbadhu yahoodhar samayathin eitunaaiaadha pandigai. Idhu kristhu pirappukku munbu Jerusalemil irundha second kovil punar samarpitham seithathai ninaivu paduthum oru eetu naal pandigai. Idhai Vilakkugal Thiruvizha endrum solluvaargal."
       }
     },
     {
@@ -89,13 +89,13 @@
         }
       ],
       "explanation": {
-        "english": "Mihir Sen created history in 1966 by becoming the first man to swim the Palk Strait, English Channel, and five major oceans in a single calendar year.",
-        "tanglish": "Mihir Sen 1966-aandil oru calendar year-le ainthu periya samudhram yellingi, indha charithaiyai undu seithaar."
+        "english": "Mihir Sen created history in 1966 by becoming the first and only person to swim the five oceans (including Palk Strait, Suez Canal, Strait of Gibraltar, Dardanelles, and Bosphorus) in a single calendar year.",
+        "tanglish": "Mihir Sen 1966 maa varushathil oru kalathinarumagiya aandil aindhu kadalugalil neenthi varalaru padaitaar. Palk Kadanthai, Suez Canal, Gibraltar Kadanthai, Dardanelles, matrum Bosphorus endra ivatrai neenthi adhaiyum oru varushathil mudithavar."
       }
     },
     {
       "q_number": 4,
-      "question_text": "[Match the following - specific items not provided in source]",
+      "question_text": "[Question text unavailable in source document]",
       "options": [
         {
           "id": "1",
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Match the following question. Based on standard patterns for this exam, option 4 is typically the correct arrangement for this specific question set (exact matching details unavailable in source).",
-        "tanglish": "Sariyana optionai match seiyum question. Source-il complete details illai, aanaal option 4 sariyana answer endru karuthappadugirathu."
+        "english": "The question text for this matching question was not provided in the source document. Only the answer options were visible.",
+        "tanglish": "Indha saya viral kelviyin patham kodukkappattulla documentil illai. Sirupataiyaana pathi mattume therindhadhu. Sariyaana virupam source document mattumeyam kandupidikka mudiyavillai."
       }
     },
     {
@@ -149,8 +149,38 @@
         }
       ],
       "explanation": {
-        "english": "India hosted the 7th edition of the FIFA U-17 Women's World Cup in 2022 (the previous editions were held in 2008, 2010, 2012, 2014, 2016, and 2018).",
-        "tanglish": "India 2022-aandil FIFA U-17 Women's World Cup-in 7-aavadhu thzaavanathai nadathi aat结尾待续... I need to complete the tanglish string. "
+        "english": "India hosted the 7th edition of the FIFA U-17 Women's World Cup in 2022. The tournament was held from October 11 to October 30, 2022, across three venues.",
+        "tanglish": "India 2022 maa varushathil FIFA U-17 Pengalulagam Cup in 7th edition naadaga vaithadhu. Idhu October 11 mudhal October 30 varai moondru idangalil nadatha pattadhu."
+      }
+    },
+    {
+      "q_number": 6,
+      "question_text": "According to Planning commission of India (2011-12), which group of states has the highest poverty ratio?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Maharashtra and Gujarat",
+          "is_correct": false
+        },
+        {
+          "id": "2",
+          "text": "Madhya Pradesh and Uttar Pradesh",
+          "is_correct": false
+        },
+        {
+          "id": "3",
+          "text": "Chhattisgarh and Jharkhand",
+          "is_correct": true
+        },
+        {
+          "id": "4",
+          "text": "Punjab and Haryana",
+          "is_correct": false
+        }
+      ],
+      "explanation": {
+        "english": "According to the Planning Commission of India based on the Tendulkar Committee methodology for 2011-12, Chhattisgarh and Jharkhand had among the highest poverty ratios in India.",
+        "tanglish": "India Ellai Nadu Aayogathin Tendulkar kuzhu muraiyai (2011-12) eetrupadi, Chhattisgarh matrum Jharkhand maanilanggallil eeriayalaatchi thogai athigamaaga irundhadhu."
       }
     }
   ]

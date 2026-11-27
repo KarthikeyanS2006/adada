@@ -10,7 +10,7 @@
         {
           "id": "1",
           "text": "Both (i) and (ii) are true",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "2",
@@ -20,7 +20,7 @@
         {
           "id": "3",
           "text": "Only (ii) is true",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "4",
@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Both statements are true. Self-help groups (SHGs) are registered collectives of micro-entrepreneurs, and they typically comprise members from similar socio-economic backgrounds who voluntarily form groups for mutual financial support and development.",
-        "tanglish": "Irandu koorthidugalum unmai. Suya-uthavi kuzhangaal (SHGs) cholaiyalar muzhumaiyaana registered kuzhangaal, matrum ivai samana samudhaya matrum selvara thotta nirubaargalai orey edathil serthu, thogai uthavi matrum paguthiyarivu kaga thangal ichaiyal santhaikkappadum kuzhangaal."
+        "english": "Self-help groups (SHGs) are generally informal associations formed by people from similar socio-economic backgrounds to pool their savings and provide mutual support. They are not necessarily registered from inception, though they may register later for bank linkages. Thus, statement (i) is false and statement (ii) is true.",
+        "tanglish": "Suyadhu sei kuzhuvugal (SHGs) ondraana samauga selvara pinjamum matrum samsaayamum udaiya makkalal thamthan iruthi iyakkappadum kuzhuvugal. Avaigal sadharanamaaga record seyyapadatha kuzhuvugalaaga thodangappattu, pinbu bank sambandhathukkaaga matram record seyyappadalaam. Aagave, kooru (i) poiyathu, kooru (ii) sariyana uthirvu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Maharaja Ranjit Singh belonged to the Sukarchakia Misl. He united the various Sikh Misls and established the Sikh Empire in the Punjab region during the early 19th century.",
-        "tanglish": "Maharaja Ranjit Singh Sukarchakia Misl-ku serndhaavar. Avar pala Sikh Misls-inai ondraithu, 19-ndam nootraattu muthalil Punjab p/kathil Sikh Samrajyathai nyadithar."
+        "english": "Maharaja Ranjit Singh belonged to the Sukarchakia misal, which was one of the twelve Sikh misls. He consolidated the power of this misal and established the Sikh Empire in the Punjab region.",
+        "tanglish": "Maharaja Ranjit Singh Sikh samudhaaya pathugalin Sukarchakia misalku seendhu piranthavar. Ivan than rule laikki Sikh samrajyathai uruvaakkiyathu."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Parti Sarkar was established in 1943 in Satara, Maharashtra during the Quit India Movement. It functioned as a parallel government organizing people's courts and constructive programs outside British control.",
-        "tanglish": "Parti Sarkar 1943-aam andu Maharashtra Satara-il Quit India Iyakkathinum asathanai seyyappattathu. Idhu British aalvukku veliyil makkal neethi manram matrum payaaneeri thittathalgalai sambralithu parallel arasaga velaithathu."
+        "english": "During the Quit India Movement in 1943, young leaders in Satara, Maharashtra established a parallel government called 'Prati Sarkar' (Parti Sarkar). This underground government organized people's courts and undertook various constructive activities resisting British rule.",
+        "tanglish": "1943-aandil Quit India Iyakkathin poadhu, Maharashtra Satara-il ilangiya nethaargal 'Prati Sarkar' endra anaiththu sarkar-ai uruvaakkinaargal. Ithu makkal neethi mandarangalai nadathi paguthariya velaiygalai seithathu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Ramchandra Manjhi received the Padma Shri for preserving and promoting the tradition of Gramin Natak (folk theater) and folk dance, particularly the Launda Naach of Bihar, which he performed for over seven decades.",
-        "tanglish": "Ramchandra Manjhi Gramin Natak (naattupura nadagam) matrum naattupura aattina parambarai-yai kaapaaththi valartha thaguthalukkaga, viseshamaha Bihar-ilulla Launda Naach padhathirku ezha padha padhithu vandha thakuthalukkaga Padma Shri virudhu vaanginaar."
+        "english": "Ramchandra Manjhi was awarded the Padma Shri in 2021 for his contribution to carrying forward the legacy of Gramin Natak (folk theater) and folk dancing, particularly preserving the Launda Naach tradition of Bihar.",
+        "tanglish": "Ramchandra Manjhi 2021-aandu Bihar-il Gramin Natak matrum naattupura aadalai thodarapalikka seidha thondaanukkaaga Padma Shri award paeththaar."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Gautamiputra Satakarni was one of the greatest Satavahana rulers who restored the empire's glory by defeating foreign invaders like the Sakas and strengthening the administrative structure in the Deccan.",
-        "tanglish": "Gautamiputra Satakarni Satavahana Samrajyathirku perum seyalvaalargalil ondru. Avar Saka paradesiyargalai vella adithu Dakkan p/kathil aalumai amaippai urudhi seyyum moolamaga samrajya pugazhathai punarvaithar."
+        "english": "Gautamiputra Satakarni was the greatest of the Satavahana rulers who restored the glory of the Satavahana empire in the Deccan by defeating the Shaka rulers and expanding the empire's territory.",
+        "tanglish": "Gautamiputra Satakarni Satavahana chakravarthigalin udaiya miga periya pudhar. Ivan Deccan-il Satavahana samrajya pugazhaiththu Shaka padhaiththali vettri petru samrajyathai adistamaanavan seithavar."
       }
     }
   ]

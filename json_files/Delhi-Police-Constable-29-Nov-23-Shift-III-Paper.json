@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Allah Rakha, Sabir Khan, Pandit Kishan Maharaj, Pandit Gyan Prakash Ghosh and Sandeep Das are all renowned tabla maestros.",
-        "tanglish": "Allah Rakha, Sabir Khan, Pandit Kishan Maharaj, Pandit Gyan Prakash Ghosh mattrum Sandeep Das ellorum prasiddhamana tabla vidhwaansargal."
+        "english": "These artists are renowned exponents of the Tabla, a percussion instrument central to Hindustani classical music.",
+        "tanglish": "Ivarghal ellam Hindustani klassiscal sangeethathil mukkiyamana thabala vaadhiyathil velundhadhu petra kalaijnargal."
       }
     },
     {
@@ -54,13 +54,13 @@
         },
         {
           "id": "4",
-          "text": "व्यय उपागम",
+          "text": "व्य उपागम",
           "is_correct": false
         }
       ],
       "explanation": {
-        "english": "The production approach to national income accounting involves classifying production centers into primary, secondary and tertiary sectors.",
-        "tanglish": "Desiya aadai kanakkiley utpada upaagathil, utpada kendrangalai mudal, irandam, mattrum moonram thurangalaga vargikarikka padum."
+        "english": "The Production Approach classifies economic activities into primary, secondary, and tertiary sectors to calculate national income.",
+        "tanglish": "Utpadan muraiyil, desiya varambu kanakku seivadhardhardhaka hardhathai mudal, irandam, moonram vagaiyaga punithu kollappadum."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Atal Tunnel (also known as the Rohtang Tunnel) located in Himachal Pradesh is the longest highway tunnel in India.",
-        "tanglish": "Himachal Pradeshil ulla Atal Tunnel (Rohtang Tunnel), Hindiyil ulla ilantha highway tunnel agum."
+        "english": "Himachal Pradesh houses the Atal Tunnel (Rohtang), which is the longest highway tunnel in India and the world above 10,000 feet.",
+        "tanglish": "Himachal Pradeshil ulla Atal Tunnel, Indiaavil mattum illamal 10,000 adi meel ulla ulagin neelamana highway tunnel."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Bal Gangadhar Tilak was not associated with the Prarthana Samaj. He was a leader of the extremist faction of the Indian National Congress. Atmaram Pandurang was the founder, and R.G. Bhandarkar and Govind Ranade were associated with it.",
-        "tanglish": "Bal Gangadhar Tilak Prarthana Samajudan uravu illai. Avar Congress extremist pakkathin thalaivar. Atmaram Pandurang samajathin thodakka重ithavar, R.G. Bhandarkar mattrum Govind Ranade ivalargaludan uravukondavargal."
+        "english": "Bal Gangadhar Tilak was a nationalist leader not associated with the Prarthana Samaj, whereas the others were its founders or prominent members.",
+        "tanglish": "Bal Gangadhar Tilak, Prarthana Samaj oda uravu illatha desiya thalaivar; matravargal andha sangathin arpudhalalar alladhu pagudhargal."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the Census 2011 data, Lakshadweep has the highest male literacy rate among all union territories of India.",
-        "tanglish": "2011 Census payil Hindiya union territory galil Lakshadweep thaan aandar literacy rate athigamaga ullathu."
+        "english": "According to the 2011 Census data, Lakshadweep recorded the highest male literacy rate among all Union Territories of India.",
+        "tanglish": "2011 Census padhivugal prakaram, India ookkumia nadaagangalil Lakshadweepil aan padicharivu visadam athigam."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "The 9th Schedule of the Indian Constitution provides immunity from judicial scrutiny for laws listed under it, though this was later subject to review after the Kesavananda Bharati and I.R. Coelho judgments.",
-        "tanglish": "Indian arasiyal amaippin 9th Schedule, athil sertta sattangalukku needhi thiruporul (judicial review) vilakku tharugirathu."
+        "english": "The 9th Schedule was added by the 1st Constitutional Amendment to protect certain laws, particularly land reforms, from being challenged in courts.",
+        "tanglish": "9avadhu Schedule, nilathathu seirpeetal matrum konjha seithigalukku nyaayasthanathil poraadi padhandhadhai kappaaga serthukondadhu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The Mahabodhi Temple is a UNESCO World Heritage Site located in Bodh Gaya, Bihar. It is the location where Gautama Buddha is said to have attained enlightenment.",
-        "tanglish": "Mahabodhi Temple, Bihar maanilathile Bodh Gaya vil ulla UNESCO World Heritage Site. Ithu Gautama Buddha ku gnaanam将球 (attained) aan sthalam."
+        "english": "The Mahabodhi Temple Complex is a UNESCO World Heritage Site located in Bodh Gaya, Bihar, where Lord Buddha attained enlightenment.",
+        "tanglish": "Mahabodhi kovil complex, Bihar ulla Bodh Gayaavil ulladhu; inge Prabu Buddha gnaanam adaindhaar."
       }
     }
   ]

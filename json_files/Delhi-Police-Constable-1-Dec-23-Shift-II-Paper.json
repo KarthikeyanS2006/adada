@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "When the Sun, Moon, and Earth align in a straight line, their combined gravitational pull creates higher high tides and lower low tides, which are called spring tides. This occurs during full moon and new moon periods.",
-        "tanglish": "Sooriyan, Chandran, Boomi moondrum ondraaga neraaga amaindhirukkum podhu, andha grahabalam high tides-ah thaluthi, adhai Spring tides endru sollalaam. Ithu pournami matrum amavasai natkalil nadakkum."
+        "english": "When the sun, moon, and earth are aligned in a straight line, the combined gravitational pull of the sun and moon causes higher high tides known as spring tides. This occurs during the full moon and new moon periods.",
+        "tanglish": "Suriya, Chandran, mattum Bhoomi neraaga ondha straight line-la varum podhu, graavittiyal valimpu kootti serum. Idhaala spring tides endra uyarntha kadal alaiyethirppugal undakum. Idhu pournami ammavaasai kaalangalil sambhavikkum."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Bhangra is a traditional energetic folk dance that originated in the Punjab region of India. It is typically performed during harvest festivals like Vaisakhi.",
-        "tanglish": "Bhangra endradhu India-vin Punjab maavattathil pirandha oru mangathaana naatupura aadalam. Ithu Vaisakhi pondra viplaya thirunaalil aadapadum."
+        "english": "Bhangra is a traditional folk dance that originated in the Punjab region of India. It is energetically performed during harvest festivals and celebrations.",
+        "tanglish": "Bhangra endrathu India voda Punjab maelatiyil varum oru thanthonthiya aatam. Idhu vellanaatu thirunaalgalil parenga aaduvargal."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Saansad Adarsh Gram Yojana (SAGY), launched in 2014, aimed to develop three model villages (Adarsh Grams) by March 2019 in each MP's constituency, with the broader goal of developing more villages subsequently.",
-        "tanglish": "Saansad Adarsh Gram Yojana (SAGY) 2014-il aarambikkapattadhu. Oru parliament sannithal sila varushathirkul moondru Adarsh Gram vilaiyalatham seyyanum endru lakkiyam vaithadhu."
+        "english": "The Saansad Adarsh Gram Yojana (SAGY) was launched with the objective of developing three Adarsh Grams (model villages) by each Member of Parliament by March 2019.",
+        "tanglish": "Saansad Adarsh Gram Yojana thittathin munnivu prakaram, oru Member of Parliament kitta irundhu March 2019-kulle moonu Aadarsa Graamangalai valarppathu."
       }
     },
     {
@@ -119,13 +119,13 @@
         }
       ],
       "explanation": {
-        "english": "In Mohenjo-Daro, the citadel contained public structures like the Great Bath (Great Courtyard), granary (Warehouse), and Assembly Hall (Pillared Hall). Residential buildings were located in the lower town, not the citadel.",
-        "tanglish": "Mohenjo-Daro mathiyaanathil Great Bath, kadangalai vaithiraikkum idam, thoonalayam pondra pagalnilai amaipugal irundhana. Kudiyiruppu kottadaigal keel nakarathil mattume irundhadhu, mathiyaanathil illai."
+        "english": "The citadel in Mohenjo-Daro contained public structures such as the Great Bath, Warehouse (Granary), and Pillared Hall. Residential buildings were located in the Lower Town, not in the citadel area.",
+        "tanglish": "Mohenjo-Daro oda kottaiyil periya kulamam, variyalam (warehouse), thoonalagam (pillared hall) podra umakka saadhanangal irunthana. Kudidam veetugal yellam keel nagariyil thaan irunthathu, kottaiyil illai."
       }
     },
     {
       "q_number": 5,
-      "question_text": "Posthumus Padma awardee in 2022, Gosaveedu Shalik Hassan was a renowned player of the _________ .",
+      "question_text": "Posthumus Padma awardee in 2022, Gosaveedu Shalik Hassan was a renowned player of the _________.",
       "options": [
         {
           "id": "1",
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Gosaveedu Shailik Hassan was a renowned Nadaswaram maestro from Andhra Pradesh who was posthumously awarded the Padma Shri in 2022 for his contributions to Carnatic music.",
-        "tanglish": "Gosaveedu Shailik Hassan endradhu Andhra Pradesh saendrha oru prasiddha Nadaswaram karthar. Avar Carnatic sangeethathil seithha pangukalukkaaga 2022-il Padma Shri seththa pinbu alikkappattadhu."
+        "english": "Gosaveedu Shaik Hassan was a renowned Nadaswaram maestro who was posthumously awarded the Padma Shri in 2022 for his contributions to Indian classical music.",
+        "tanglish": "Gosaveedu Shaik Hassan endravan oru prasiddhamaana Nadaswaram vaasithavar. Issaaiyil avaroda thaghaiyalkaalukku 2022-la Iraivaaga Padma Shri viruthu kidaithathu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "In Karate terminology, 'Tsuki' (or Zuki) refers to a punch or thrusting technique. Waza-ari and Ippon are scoring terms in Judo/Karate competitions, while Seiri refers to organization.",
-        "tanglish": "Karate silambathil, 'Tsuki' endradhu kuthu adi endra artham. Waza-ari matrum Ippon endradhu Karate panthaayathil mark kurippugal."
+        "english": "In Karate terminology, 'Tsuki' refers to a punching technique. 'Ippon' denotes a full point, 'Waza-ari' denotes a half-point, and 'Seiri' is not standard terminology for punch.",
+        "tanglish": "Karate vaarthaijalathil 'Tsuki' endrathu punch seivadhai sonnadhu. 'Ippon' endraal oru mattam, 'Waza-ari' endraal arai mattam."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Saccharomyces cerevisiae (brewer's yeast) is a fungus widely used in fermentation technology to produce alcohol and bread. Rhizobium is a nitrogen-fixing bacteria, not a fungus.",
-        "tanglish": "Saccharomyces cerevisiae (mavu) endradhu punamivu teknologiyil adhigamaga upayogikkappadum oon suvai. Ithu saaraya seivithal matrum rotti pakkuvakkum moolamaga velaipadum. Rhizobium endradhu bakteeriya."
+        "english": "Saccharomyces is a genus of yeast (a type of fungus) that is extensively used in fermentation technology for producing alcoholic beverages, bread, and other products. Rhizobium is a bacterium, while smuts are plant pathogens.",
+        "tanglish": "Saccharomyces endrathu oru yeast inam. Idhu oru fungus. Idhai padarppa technology-la malar sarayam mattum appam padathukku payanpaduthugiraar. Rhizobium oru bacteria, smuts podu thaaaivu."
       }
     }
   ]

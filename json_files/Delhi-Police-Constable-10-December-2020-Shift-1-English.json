@@ -10,12 +10,12 @@
         {
           "id": "1",
           "text": "Madhya Pradesh",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "2",
           "text": "Nagaland",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "3",
@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Nagaland was not created based on cultural or geographical inequalities. Madhya Pradesh, Uttarakhand and Jharkhand were formed addressing specific regional, cultural or geographical considerations.",
-        "tanglish": "Nagaland state samooga samuththira maatrangal mattum bhoolakshana vithyasangal kaaranamaaga create seyyappadadhu. Madhya Pradesh, Uttarakhand, Jharkhand maandhargalukkaaga uruvakkappattadhu."
+        "english": "Madhya Pradesh was formed in 1956 by reorganizing states and merging regions, not recently created based on specific cultural or geographical demands like Nagaland (Naga ethnicity), Uttarakhand (Himalayan region), and Jharkhand (tribal culture).",
+        "tanglish": "Madhya Pradesh 1956-il uruvakkappattadh. Nagaland (Naga samudayathin), Uttarakhand (malai bhugalathin), Jharkhand (kondh makkal samudayathin) mootrathil kalacharam athava geography-ai mun kondu serrukkappatta maanilam."
       }
     },
     {
@@ -40,7 +40,7 @@
         {
           "id": "1",
           "text": "Bhungal",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "2",
@@ -55,12 +55,12 @@
         {
           "id": "4",
           "text": "Bidi",
-          "is_correct": true
+          "is_correct": false
         }
       ],
       "explanation": {
-        "english": "Bidi is the musical instrument associated with Rajasthan according to the exam context.",
-        "tanglish": "Bidi endradhu Rajasthan naattil vaasithu kollappadum oru isaik karuvi."
+        "english": "Bhungal is a traditional brass wind instrument associated with Rajasthan, played by Bhil and Meena communities. Chyabrung is a Limbu instrument from Nepal/Sikkim region, while Bidi refers to a hand-rolled cigarette, not a musical instrument.",
+        "tanglish": "Bhungal endradhu Rajasthanku uriya ottu vaathiyam. Idhai Bhil, Meena samudayam vaasikkum. Chyabrung Nepal/Sikkim ooraalar vaathiyam. Bidi endradhu oru pugaiyilai, isai karuvi illai."
       }
     },
     {
@@ -70,7 +70,7 @@
         {
           "id": "1",
           "text": "Reduction in tax rates",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "2",
@@ -80,7 +80,7 @@
         {
           "id": "3",
           "text": "Repo rate increase",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "4",
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Repo rate increase is indicated as the measure for implementing expansionary fiscal policy during recession.",
-        "tanglish": "Recession samayathil expansionary fiscal policy Repo rate increase seyyapattu nadappilakkip padugiradhu."
+        "english": "During recession, expansionary fiscal policy aims to increase aggregate demand by putting more money in people's hands, primarily achieved through tax cuts (reduction in tax rates) and increased government spending. Repo rate changes and lending restrictions are monetary policy tools managed by the central bank, not fiscal policy.",
+        "tanglish": "Mandikkala samayathil, fiskal thanithuvam moolam vari kattaththai kuraiyudhal (tax reduction) dhaan vivasayatha thoontrum. Repo rate matrum lending restrictions endradhu monetary policy (Reserve Bank) seyalpaadu, fiskal policy illai."
       }
     }
   ]

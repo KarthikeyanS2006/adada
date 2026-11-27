@@ -5,17 +5,17 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) ने विपणन सत्र 2020 - 2021 हेतु A ग्रेड वाले धान के लिए ______ रुपये प्रति कुंतल न्यूनतम समर्थन मूल्य (MSP) निर्धारित किया है।",
+      "question_text": "आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) ने विपणन के 2020-2021 हेतु A ग्रेड वाले धान के लिए ______ प्रति कुंतल न्यूनतम समर्थन मूल्य (MSP) निर्धारित किया है।",
       "options": [
         {
           "id": "1",
           "text": "₹1,868",
-          "is_correct": false
+          "is_correct": true
         },
         {
           "id": "2",
           "text": "₹1,888",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "3",
@@ -29,13 +29,13 @@
         }
       ],
       "explanation": {
-        "english": "The Cabinet Committee on Economic Affairs (CCEA) approved the Minimum Support Price (MSP) for Kharif crops for marketing year 2020-21. For Grade A paddy, the MSP was fixed at ₹1,888 per quintal while for common paddy it was ₹1,868.",
-        "tanglish": "Arasangaththin aarthika maattra koottatchi (CCEA), 2020-21 vippanana aandukkaaka Grade A nellikku (paddy) ₹1,888 mutivu vila (MSP) nirnayithathu. Sadharana nellikku ₹1,868."
+        "english": "For the marketing year 2020-2021, the Cabinet Committee on Economic Affairs (CCEA) approved a Minimum Support Price (MSP) of ₹1,868 per quintal for Grade A paddy.",
+        "tanglish": "2020-2021 amaipu varushathukku, aarthiya payanaigal manthiri mandaliyamaanuruthi (CCEA), A grade arisikku quintelukku ₹1,868 anaathaaga nyoonatamaana aadharavu vila (MSP) ye nirdharithathu."
       }
     },
     {
       "q_number": 2,
-      "question_text": "The ﬁrst session of the Indian National Congress was held at ______ in 1885.",
+      "question_text": "The first session of the Indian National Congress was held at ______ in 1885.",
       "options": [
         {
           "id": "1",
@@ -59,13 +59,13 @@
         }
       ],
       "explanation": {
-        "english": "The first session of the Indian National Congress was held from 28-31 December, 1885 at Gokuldas Tejpal Sanskrit College in Bombay (now Mumbai) with W.C. Bonnerji as the first President.",
-        "tanglish": "Indian National Congress nadaththa muthal mandram December 28-31, 1885 maatuṟaiyiṉpōtu Mumbaiyil (appōḷ Bombay) nadandathu. W.C. Bonnerji avaraḷar muthal adhyakṣarāki irundhaar."
+        "english": "The first session of the Indian National Congress was held in Bombay (now Mumbai) from 28 to 31 December 1885, under the presidency of W.C. Bonnerjee.",
+        "tanglish": "India nasnaal kongrasin muthal maanaadu 1885 aam aandu disambar maadhamil pombayil (inru mumbai) W.C. Bonnerjee adhyakshathuvathil nadandhathu."
       }
     },
     {
       "q_number": 3,
-      "question_text": "The Gandhara School of Art was inﬂuenced by ______ art.",
+      "question_text": "The Gandhara School of Art was influenced by ______ art.",
       "options": [
         {
           "id": "1",
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Gandhara School of Art developed in the Gandhara region (present-day Pakistan and Afghanistan) during the Kushan period. It was greatly influenced by Greek and Roman art styles due to Alexander's invasion and the subsequent Greco-Bactrian rule.",
-        "tanglish": "Gandhara kalai palli Kushan kaalathil Gandhara naattil (ippōḷ Pakistan/Afghanistan) viraintathu. Idhu Greek matrum Roman kalaiyāl kuḷaipaṭṭaṭṭa saayalam udaithu, ivai Alexander aagkkuṟinam matrum Greco-Bactrian aatchi nāṭṭiyatṟathāl."
+        "english": "The Gandhara School of Art was heavily influenced by Greek and Roman (Greco-Roman) artistic styles, which is evident in the wavy hair and realistic drapery of Buddha statues.",
+        "tanglish": "Gandhaara kalai palli kirispaan matrum roomaan kalai muraiyal mikavum pattindhadhu, idhu buddha silaigaḷin alaigal matrum nijaamaana udukkuppai kaatta eriyadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "In taxonomy, species is the basic unit of classification. It is defined as a group of living organisms consisting of similar individuals capable of exchanging genes or interbreeding.",
-        "tanglish": "Taxonomyil, ondṟānudaṉ mūla vittiyaasaṅgaḷ uḷḷa jīvaṅgaḷin kūṭṭaththai 'pasi' (species) endṟu sollukiṟārkaḷ. Idhu jeeva variyippeetṭin mūla aṇi."
+        "english": "In taxonomy, species is considered the basic unit of classification, defined as a group of organisms with similar characteristics capable of interbreeding.",
+        "tanglish": "Jaipayrabhediyaadhalil, jaathi endradhu moola vakuppaanrhu, oru vakaippaadu serndha suvaiyugal punarukkal thakuthi udayathaaaga virindhuduvathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "The Government of India mints coins at four locations: Mumbai (Maharashtra), Kolkata (West Bengal - located at Alipore), Hyderabad (Telangana), and Noida (Uttar Pradesh). Alipore is the location of the Kolkata mint.",
-        "tanglish": "India arasangam nāṇayaṅkaḷai naalu sthalangaḷil iṭikkikṟathu: Mumbai, Kolkata (Alippoṟil uḷḷatu), Hyderabad matrum Noida. Alippoṟ endrathu Kolkata nāṇaya iṭikkaṭai."
+        "english": "The Government of India operates mints at Mumbai, Hyderabad, Kolkata (Alipore), and Noida. Alipore is the location of the Kolkata mint.",
+        "tanglish": "India arasu mumbai, haidaraabaad, kalkaithaa (alippoor), matrum noyidaaavil nalangeeru nadathi varugindradhu. Alippoor endradhu kalkaithaa nalangeeru idam."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "As of 2020, Andhra Pradesh was ruled by the YSR Congress Party (YSRCP) under Chief Minister Y.S. Jagan Mohan Reddy. Uttarakhand, Madhya Pradesh, and Karnataka had BJP governments.",
-        "tanglish": "2020il, Andhra Pradesh YSR Congress kaṭciyin aatchiyil (mudalvar Jagan Mohan Reddy) irundhathu. Uttarakhāṇṭ, Madhya Pradesh matrum Karnataka BJP aatchiyil irundhathu."
+        "english": "As of 2020, Andhra Pradesh was governed by the YSR Congress Party, while Uttarakhand, Madhya Pradesh, and Karnataka were ruled by the BJP.",
+        "tanglish": "2020 aandil andhra pradesh ysr kongras pattachi aaluppattathu, maatra moondu ratchangalum bjp aatchiyil irundhathu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The occipital lobe is located at the back of the brain and is the primary visual processing center. It receives sensory information from the retinas and is responsible for processing visual stimuli.",
-        "tanglish": "Manitha mūḷaiyil pinpoṟattuḷḷa occipital lobe dṛṣṭi thagavalaik kattupaatu seyyum pradhaana paṭu. Idhu kaṇṇa retina-virundu varum samikaḷaik karuvalithu dṛṣṭi uyarkalkaḷaik saeparrukum."
+        "english": "The occipital lobe, located at the posterior part of the brain, is primarily responsible for processing visual information received from the eyes.",
+        "tanglish": "Moolaip paguthiyil amarnthirukkum aksipittal lob endradhu, vizhundhulla padakkangalai viyakkum padilukku mudan mudhal utaaravu seyyum."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "Shahjahan Nama was written by Inayat Khan, not Mirza Mohammad Qasim. Abul Fazl wrote Akbarnama, Gulbadan Begum (Babur's daughter) wrote Humayun Nama, and Abdul Hamid Lahori wrote Padshahnama during Shah Jahan's reign.",
-        "tanglish": "Shahjahan Nama endra pusthagaththai Inayat Khan ezhutha, Mirza Mohammad Qasim alla. Abul Fazl Akbarnama, Gulbadan Begum Humayun Nama matrum Abdul Hamid Lahori Padshahnama ezhutiṉār."
+        "english": "The Shahjahan Nama was actually written by Inayat Khan, not Mirza Mohammad Qasim. The other pairs are correctly matched.",
+        "tanglish": "Shahjahan nama inaayat khaan ettudhiyadhu, mirza mohammed kaasim alla. Maatra jodigal sariyaaana iahanam seyya pattullana."
       }
     },
     {
@@ -269,13 +269,13 @@
         }
       ],
       "explanation": {
-        "english": "Tamaasha is a traditional folk theatre form from Kashmir, not Uttarakhand. Maach is from Madhya Pradesh, Mudiyettu is a ritual theatre from Kerala, and Bhavai is a folk theatre from Gujarat.",
-        "tanglish": "Tamaasha endra kalaigaḷ Kashmirin nāṭṭupura naatakam, Uttarakhand alla. Maach Madhya Pradeshil, Mudiyettu Keralaavil matrum Bhavai Gujaratil uḷḷa naataka vagaikaḷ."
+        "english": "Tamaasha is a traditional folk theatre form from Maharashtra and Jammu & Kashmir, not Uttarakhand. Maach is from Madhya Pradesh, Mudiyettu from Kerala, and Bhavai from Gujarat.",
+        "tanglish": "Thamaashaa endradhu maharashtra matrum jammu kaashmirukku uriya naatupuriya koothu, uttarakhandukku alla. Maack madhya pradeshukku, mudiyettu keralakku, matrum bhaavai gujaraatukku sondham."
       }
     },
     {
       "q_number": 10,
-      "question_text": "In the context of tennis, what is the nationality of Steﬃ Graf?",
+      "question_text": "In the context of tennis, what is the nationality of Steffi Graf?",
       "options": [
         {
           "id": "1",
@@ -299,8 +299,8 @@
         }
       ],
       "explanation": {
-        "english": "Steffi Graf is a retired German professional tennis player. She is one of the greatest tennis players of all time, having won 22 Grand Slam singles titles and completing the Golden Slam (all four Grand Slams plus Olympic gold) in 1988.",
-        "tanglish": "Steffi Graf oru Germany naatṭu tennis viḷaiyāṭṭakkaari. Aval thanina Grand Slam viḷaiyāṭṭangaḷil 22 veṟṟikaḷaiyum 1988il Golden Slam (naalu Grand Slam + Olympic pon) puriya vāṅgiyavaḷ."
+        "english": "Steffi Graf is a retired German professional tennis player who won 22 Grand Slam singles titles and achieved the Golden Slam in 1988.",
+        "tanglish": "Steffi graf endradhu jarman naadaarin, 22 grand slaam tholaivu chiraparangalai vella moththa oreeru tennis aadagai."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "As recognized by Sangeet Natak Akademi, there are eight classical dance forms in India: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi, and Sattriya.",
-        "tanglish": "Sangeet Natak Akademi aṟiviththakkathupadi Indiaavil 8 saanga naatakaṅgaḷ (classical dance) uṇṇai: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi, matrum Sattriya."
+        "english": "As of 2020, the Sangeet Natak Akademi recognizes eight classical dance forms: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Sattriya, Manipuri, and Mohiniyattam.",
+        "tanglish": "2020 varaiyil, indiaavil ettu aṟivuppeṟṟa klasikaal naatiyangal ullana: paaratanaatiyam, kathak, kathakali, kuchippuṭi, odissi, sattriya, maṇippuṟi, matrum mohiniyaatṭam."
       }
     }
   ]

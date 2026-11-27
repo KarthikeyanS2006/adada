@@ -5,7 +5,7 @@
   "archive_data": [
     {
       "q_number": 1,
-      "question_text": "Who was known as ‘Zinda Pir’?",
+      "question_text": "Who was known as 'Zinda Pir'?",
       "options": [
         {
           "id": "1",
@@ -29,13 +29,13 @@
         }
       ],
       "explanation": {
-        "english": "Aurangzeb was known as 'Zinda Pir' (Living Saint) due to his austere lifestyle and strict adherence to Islamic law.",
-        "tanglish": "Aurangzeb 'Zinda Pir' (Uyirullavar) endru arikappattar, avarudaiya kathinamaana vazhkai matrum Islam madha niyathaalugalukku kattubaadanala."
+        "english": "Aurangzeb was known as 'Zinda Pir' (Living Saint) due to his strict adherence to Islamic principles and simple lifestyle despite being an emperor.",
+        "tanglish": "Aurangzeb 'Zinda Pir' (Uyirudan Irukkum Peer) endru ariyappadavar. Samrajyathin sarbaraal irundhum, Islamiya kurugalukku kattubaadhithaga vazhinthadum, porta vazhakkathaalum ivarukku ithai perundhaaraar."
       }
     },
     {
       "q_number": 2,
-      "question_text": "Suryoday Small Finance Bank is the company from _________ to obtain a ‘small finance bank’ license from the Reserve Bank of India.",
+      "question_text": "Suryoday Small Finance Bank is the company from _________ to obtain a 'small finance bank' license from the Reserve Bank of India.",
       "options": [
         {
           "id": "1",
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Suryoday Small Finance Bank is based in Mumbai, Maharashtra. It is the first company from Maharashtra to obtain a small finance bank license from the RBI.",
-        "tanglish": "Suryoday Small Finance Bank Mumbai, Maharashtra-il adithangalai kondadhu. Idhu RBI-irundhu 'small finance bank' license petra Maharashtra-ilirundhu muthal sandadham."
+        "english": "Suryoday Small Finance Bank is headquartered in Navi Mumbai, Maharashtra. It received the small finance bank license from RBI in 2015.",
+        "tanglish": "Suryoday Small Finance Bank Maharashtra-la ulla Navi Mumbai-yil thalaammaikappattulladhu. Idhu 2015-il Reserve Bank of India kottuthaan 'small finance bank' permission perundhadhu."
       }
     },
     {
@@ -74,7 +74,7 @@
         },
         {
           "id": "2",
-          "text": "The batsman’s body interferes with a bowled ball that would hit the wicket.",
+          "text": "The batsman's body interferes with a bowled ball that would hit the wicket.",
           "is_correct": true
         },
         {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "LBW stands for Leg Before Wicket. It is given when the batsman's body (usually the leg) blocks the ball that would otherwise have hit the wicket.",
-        "tanglish": "LBW endru parappaduvadhu Leg Before Wicket. Ball wicket-ai eduthukondal endru ninaikkappadum idathil batsman-udaiya udal (sadharnamaga kaal) athai thadukkum pozhuthu idhu kodukkappadum."
+        "english": "LBW (Leg Before Wicket) occurs when the batsman's body (usually leg) prevents the ball from hitting the wicket when the ball would have gone on to hit the stumps.",
+        "tanglish": "Cricket-il LBW (Leg Before Wicket) endradhu, ball wicket-ai thaakum pozhuthu batsman-in udambu athanai thadukkum pozhuthu adaiyum. Adhigamaga batsman-in kaal idhil varum."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "In T20 cricket, each team consists of 11 players on the field, similar to other formats of cricket like Test matches and ODIs.",
-        "tanglish": "T20 cricket-il oru team-il 11 aadanaiyalar iruppar, udane Test matrum ODI format-galum ippadithaan."
+        "english": "In T20 cricket, each team consists of 11 players on the field during match play, which is the standard for all professional cricket formats.",
+        "tanglish": "T20 Cricket match-il oru team-la 11 aḷavargal thaanae vaḷaṇṭaṭṭalam. Idhu yellaa cricket vakaikalukkum uruthi paduthappatta mattam."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Geeta Chandran, a renowned Delhi-based Bharatanatyam dancer, was honored with the Nritya Perunjyothi award in 2021 for her contributions to classical dance.",
-        "tanglish": "Delhi-il urimaivudaiya prasiddha Bharatanatyam naarthaki Geeta Chandran, 2021-il samakala natanathil avarudaiya pangukkaga Nritya Perunjyothi virudhu perunjadai kondar."
+        "english": "Geeta Chandran is a renowned Delhi-based Bharatanatyam dancer who was honored with the Nritya Perunjyothi award in 2021 for her contributions to classical dance.",
+        "tanglish": "Geeta Chandran Delhi-il irukkum prasiddha Bharatanatyam aḷavar. Avar 2021-aam aandu Nritya Perunjyothi virudhu paṇṇiṅgāḷaṟ."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Typhoid fever is caused by the bacterium Salmonella typhi. It spreads through contaminated food and water.",
-        "tanglish": "Typhoid pani Salmonella typhi bacteria karanamaagum. Indhadhu samugal vazhika parikkum unavum neerum kalandu parakkum."
+        "english": "Typhoid fever is caused by the bacterium Salmonella typhi, which spreads through contaminated food and water.",
+        "tanglish": "Typhoid noyai Salmonella typhi endra bacteria moolamaaga erpadugiradhu. Kuttrilaatha saappadu matrum thanner moolam indha bacteria payaniyidum."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Bhuban Kumar is a renowned Chhau dancer from Purulia, West Bengal. Chhau is a traditional martial tribal dance form of the region.",
-        "tanglish": "Bhuban Kumar endravor Purulia, West Bengal-ilirundhu petrorumana Chhau kuthukaaran. Chhau endravadhu andha pakuthiyin paarambariya yudha-based tribal nadanamaagum."
+        "english": "Bhuban Kumar is a famous Chhau dancer from Purulia, West Bengal. Chhau is a traditional martial dance form originating from the Purulia region.",
+        "tanglish": "Bhuban Kumar Purulia (West Bengal) vil irundhu varum Chhau naṭanathin prasiddha aḷavar. Chhau naṭanam Purulia maavattathil melum panpaattu sariyaana samprathaaya naṭanam."
       }
     }
   ]

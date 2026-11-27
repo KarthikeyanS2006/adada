@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Capital Account of the Government includes all transactions related to assets and liabilities such as borrowings, investments, disinvestment, and loans extended. Revenue receipts and expenditures are recorded separately in the Revenue Account, not in the Capital Account.",
-        "tanglish": "Arasangathin Aanmai Madippu (Capital Account) kanakkil sampathugal matrum kadhanai kurippugal varum. Ithil kadhanai, petti adayarangu, matrum seluthiyan madhigal varum. Varumaanam matrum seluthalgal Revenue Account il padiyidha padum."
+        "english": "The Capital Account of the Government deals with assets and liabilities. Revenue of the Government is accounted for in the Revenue Account, not the Capital Account.",
+        "tanglish": "Arasasanathin Capital Account-il assets matrum liabilities varum. Arasasathin revenue Revenue Account-il varum, Capital Account-il alla."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "In October 2021, the Ministry of Social Justice and Empowerment launched the SACRED portal (Senior Able Citizens for Re-Employment in Dignity) on the occasion of International Day of Elder Persons to provide dignified reemployment opportunities for senior citizens.",
-        "tanglish": "2021 Aam October maasathil, Samooka Needhi matrum Sudhanthira Saadhanai Manthirathurai, International Day of Elder Persons notril, mudhanthoorgalukku meendum velai avasaralai alikka SACRED (Senior Able Citizens for Re-Employment in Dignity) yantra vilasi padalam aarampithathu."
+        "english": "SACRED (Senior Able Citizens for Re-Employment in Dignity) portal was launched by the Ministry of Social Justice and Empowerment on October 1, 2021, to provide reemployment opportunities for senior citizens.",
+        "tanglish": "Social Justice and Empowerment Mantralaya October 2021-il International Day of Elder Persons-kaaga SACRED (Senior Able Citizens for Re-Employment in Dignity) portal aarambithathu. Idhu senior citizens-ku velai tharalam endru seyyapadum."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Money evolved through the following stages: Commodity Money (goods with intrinsic value), Metal Money (precious metal coins), Paper Money (representative currency), and Credit Money (bank deposits, cheques, and digital forms).",
-        "tanglish": "Panathin valarchi padhivu: Panaka porulgal (Commodity Money), Thulam panam (Metal Money), Kayedu panam (Paper Money), matrum Kredit panam (Credit Money) enru munnootru sellum."
+        "english": "The evolution of money followed the order: Commodity Money (goods like grains, cattle), then Metal Money (gold, silver coins), followed by Paper Money (currency notes), and finally Credit Money (cheques, digital transactions).",
+        "tanglish": "Panam-evolution kadamai: Commodity Money (paal, nellu), pin Metal Money (thangam, velli kaasu), pinbu Paper Money (kagidha panam), ippothu Credit Money (atm, digital panam)."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Amit Shah was appointed as India's first Minister of Cooperation in July 2021. The Ministry of Cooperation was created to strengthen the cooperative movement and streamline cooperative societies in India.",
-        "tanglish": "2021 Aam July maasathil, Amit Shah Indiaavin mudhal Sahakarathottapiyaa (Minister of Cooperation) niyamikkappattar. Ii puthiya Manthirathurai naatil sahaayaga uzhugathai valarppatharkum amaikappattathu."
+        "english": "Amit Shah was appointed as India's first Minister of Cooperation in July 2021 when a separate Ministry of Cooperation was created to strengthen the cooperative movement in the country.",
+        "tanglish": "Amit Shah July 2021-il India-vin mudal Cooperation Minister-aka niymanam seyya pattar. Idhu cooperative societies-ai ottumikka uthavi seyyum oru pudhu mantralayaam."
       }
     }
   ]

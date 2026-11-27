@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "Gour Mohan Addy established the Oriental Seminary in 1829. It was one of the earliest private educational institutions in Calcutta during the British period.",
-        "tanglish": "Gour Mohan Addy 1829 varudathil Oriental Seminary ai arambithaar. Idhu British kaalathile Calcutta vil oru adhyapaka utpatta idam."
+        "english": "Gour Mohan Addy established the Oriental Seminary in 1829 in Kolkata. It was one of the earliest privately organized English schools in India, aimed at imparting modern education to Indian students.",
+        "tanglish": "Gour Mohan Addy 1829-aal Oriental Seminary-ai thiranthaar. Idhu India-vil munbaga amaikkappatta ushaar sontha English palligalil ondru, Indian maa?avarhalukku aadhunika kalvi alikkathakkaaga amaikkappattadhu."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Dola Purnima is another name for Holi festival celebrated in West Bengal and Odisha, where devotees worship Lord Krishna and Radha on decorated swings.",
-        "tanglish": "Dola Purnima endru periyadhu West Bengal matrum Odishaavil Holi pandigaiyaaga kondadapadum. Ithil bakthargal Krishna matrum Radhai alangarikka pattadhu oonjalil valipireergal."
+        "english": "Dola Purnima (also known as Dol Purnima or Dol Jatra) is celebrated in the eastern Indian states of Odisha and West Bengal around the same time as Holi. It is dedicated to Lord Krishna and Radha.",
+        "tanglish": "Holi thirunaal Odisha matrum West Bengal maanilangalil Dola Purnima endru aa?yappadugiradhu. Idhu Kadavul Krishna matrum Radha pugazh paaduthathukkaka kondadappadum thirunaal."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "The Sardar Swaran Singh Committee was appointed in 1976 by the Indian National Congress government headed by Indira Gandhi to recommend Fundamental Duties for the Constitution.",
-        "tanglish": "Sardar Swaran Singh Committee 1976 il Indira Gandhi thalaimaiyilana Congress arasalin kaalathil Constitution il Fundamental Duties serthidave recommend seya utpattadhu."
+        "english": "The Sardar Swaran Singh Committee was appointed in 1976 by the Indian National Congress government led by Indira Gandhi to study the question of amending the Constitution. The committee recommended the inclusion of Fundamental Duties, which were later added through the 42nd Constitutional Amendment Act, 1976.",
+        "tanglish": "Sardar Swaran Singh Committee 1976-aal Indian National Congress aatchiyal ameekappattadhu. Ivarhal Arasiyal Sattathil moola kadamaikal (Fundamental Duties) patri kurippitalithu, antha 42am Thirutham maanakkaththil idhai serthutharalithadhu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 43B was inserted by the 97th Constitutional Amendment Act of 2011 to promote co-operative societies and ensure their democratic functioning.",
-        "tanglish": "Article 43B 2011 il varintra 97th Constitution Thirutham Seithigal Moolama co-operative societies valarpithal matrum aathidhika muraiyil nadathu paduthalukaka serthapattadhu."
+        "english": "Article 43B was inserted by the Constitution (Ninety-seventh Amendment) Act, 2011. It states that 'The State shall endeavour to promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies'.",
+        "tanglish": "97am Arasiyal Sattathirutham 2011-aal Article 43B serthappattadhu. Idhu o?hungaliniyal sangathai valarkkum nokkathai patriyathu, suthanthira thodarpu matrum jananaayaga niyanthranathai thoondukindrathu."
       }
     },
     {
@@ -130,7 +130,7 @@
         {
           "id": "1",
           "text": "125 days",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "2",
@@ -145,12 +145,12 @@
         {
           "id": "4",
           "text": "120 days",
-          "is_correct": false
+          "is_correct": true
         }
       ],
       "explanation": {
-        "english": "Garib Kalyan Rojgar Abhiyaan was launched on 20 June 2020 to provide 125 days of employment to migrant workers who returned to villages during COVID-19 lockdown.",
-        "tanglish": "Garib Kalyan Rojgar Abhiyaan 20 June 2020 il COVID-19 lockdown samayathu oorukku thirumbiya thoorathozhilalarku 125 naatkal velai kidaikka aarambikkappattadhu."
+        "english": "The Garib Kalyan Rojgar Abhiyaan (GKRA) was launched on 20th June 2020 as a special scheme to provide 120 days of employment to migrant workers who had returned to their home states during the COVID-19 lockdown period.",
+        "tanglish": "Garib Kalyan Rojgar Abhiyaan 20 June 2020-aal aarambithadhu. COVID-19 kaalathil thangal naadu thirumbiya thozhilaadha suvarasihalukku 120 naatkal velai alikkathakkakka idhu urchithappattadhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Yamini Krishnamurthy received the Padma Vibhushan in 2016 for her exceptional contributions to Bharatanatyam and Kuchipudi classical dance forms.",
-        "tanglish": "Yamini Krishnamurthy Bharatanatyam matrum Kuchipudi aadumuraiyil seitha mika mukkiyamana thodarbanathukaka 2016 il Padma Vibhushan parisu petradhu."
+        "english": "Yamini Krishnamurthy is a renowned Indian classical dancer and choreographer. She was awarded the Padma Vibhushan, India's second-highest civilian award, in 2016 for her exceptional contribution to Bharatanatyam and Kuchipudi dance forms.",
+        "tanglish": "Yamini Krishnamurthy Bharatanatyam matrum Kuchipudi aatta variyil vilangina aatta kalai??ari. Avar 2016-aal Padma Vibhushan virudhu perugiraar. Idhu India-vil irundhu second highest civilian award."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "In a game of chess, there are two white rooks (also called castles) placed at the corners of the board at the start of the game.",
-        "tanglish": "Chess vilayattil adhihaga irandu vellai rooks (kottai endrum sollalam) vilayattu aarambathil boardin marthaangalil veikkappattuladhu."
+        "english": "In the game of chess, each player starts with two rooks (also called castles or elephants in some contexts). Therefore, the white player has two white rooks positioned at the corners of the board.",
+        "tanglish": "Satharangathil (chess) vilayattil oru vilaiyaadhu?ku irandu rookkaigal (yaanai kallukal) irukkum. Appadiyenil, vel?la niramulla paadhaiyil irandu rookkaigal irukkum."
       }
     }
   ]

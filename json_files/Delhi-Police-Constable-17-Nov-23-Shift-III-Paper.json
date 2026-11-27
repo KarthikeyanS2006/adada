@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "India defeated Indonesia in the finals of the Thomas Cup 2022 to win the prestigious badminton tournament for the first time.",
-        "tanglish": "India 2022 Thomas Cup Final-il Indonesia-ve thottu vijayam petrathu."
+        "english": "India defeated Indonesia 3-0 in the finals of the Thomas Cup 2022 held in Bangkok, Thailand, to win their first-ever Thomas Cup title.",
+        "tanglish": "India 2022 Thomas Cup finals-la Bangkok, Thailand-la Indonesia-ai vethu mudhaladave champion aaganar."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Gulabo Sapera is a renowned folk dancer from Rajasthan, famous for performing the traditional Kalbelia dance.",
-        "tanglish": "Gulabo Sapera Rajasthan sampradhayatha Kalbeliya naatiyathin prasiddhamaana aadarippaalar."
+        "english": "Gulabo Sapera is a renowned folk dancer from Rajasthan who has popularized the Kalbelia dance form, which is included in UNESCO's Intangible Cultural Heritage list.",
+        "tanglish": "Gulabo Sapera Rajasthan-ku sencholiya prasiddha Kalbelia aattangara, idhu UNESCO Intangible Cultural Heritage list-il idam petrathu."
       }
     },
     {
@@ -70,7 +70,7 @@
         {
           "id": "1",
           "text": "पंजाब",
-          "is_correct": true
+          "is_correct": false
         },
         {
           "id": "2",
@@ -85,12 +85,12 @@
         {
           "id": "4",
           "text": "हरियाणा",
-          "is_correct": false
+          "is_correct": true
         }
       ],
       "explanation": {
-        "english": "The Nalwadi Fair is a famous cattle fair held annually in the state of Punjab.",
-        "tanglish": "Nalwadi mela Punjab maanilathil varuda varuda nadathapadum prasiddhamaana pasu thiruvizha."
+        "english": "Nalwadi Mela is a famous annual fair organized in the Yamunanagar district of Haryana state.",
+        "tanglish": "Nalwadi Mela Haryana rajya Yamunanagar district-la varushathamum nadappikkappadum oru prasiddha theru."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Kandla Port is located in Gujarat and serves as a major port on the western coast of India.",
-        "tanglish": "Kandla bandhar India padhigaarathil amaindha Gujarat maanilathil ullathu."
+        "english": "Kandla port is located in the Kutch district of Gujarat on the western coast of India, while the others are located on the eastern coast.",
+        "tanglish": "Kandla bandar India vada kadal karaiya irukkum Gujarat state Kutch district-la ullathu, matra ellam kilakku kadal karaiyil ullana."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Rath Saptami is a Hindu festival dedicated to the Sun God, primarily celebrated in the state of Andhra Pradesh.",
-        "tanglish": "Rath Saptami Sooriyanuku samarpithamaana hindu thiruvizha, ithu mukkiyamaaga Andhra Pradesh-il kondadappadugirathu."
+        "english": "Rath Saptami is a Hindu festival dedicated to Lord Surya, mainly celebrated in Andhra Pradesh and other South Indian states with great devotion.",
+        "tanglish": "Rath Saptami Surya Bhagavan-ku samarpitha oru Hindu vizha, idhu Andhira Pradesh matrum daksina Indian states-la perum pakkuvaga kondadakkappadum."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Under Article 72 of the Indian Constitution, the President of India has the constitutional power to grant pardons, reprieves, respites or remissions of punishment.",
-        "tanglish": "Bharatha Arasangathin Article 72 anusaram, Rashtrapathi mannippu aruludhaluku adhikaram kondirukkiraar."
+        "english": "According to Article 72 of the Indian Constitution, the President of India has the power to grant pardons, reprieves, respites or remissions of punishment.",
+        "tanglish": "Indian Constitution Article 72 prakaram, India President-ku thandanaiyal irundhu vimadukku alikkum adhikaram undu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The Lahore session of the Indian National Congress in 1929, presided over by Jawaharlal Nehru, adopted the resolution of Poorna Swaraj (Complete Independence).",
-        "tanglish": "1929-aam aandu nadantha Lahore Congress sattathil Poorna Swaraj thirumanam eduthukondathu."
+        "english": "The Lahore session of the Indian National Congress in December 1929, presided over by Jawaharlal Nehru, adopted the resolution demanding 'Poorna Swaraj' or Complete Independence.",
+        "tanglish": "1929 December Indian National Congress Lahore session-la Jawaharlal Nehru adhyakshathuvathil Poorna Swaraj thirumanam eduthukkappattathu."
       }
     }
   ]

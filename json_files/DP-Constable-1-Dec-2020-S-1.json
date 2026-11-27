@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Union Budget 2020 abolished the Dividend Distribution Tax (DDT) to provide relief to investors and shareholders. Now dividends are taxed only in the hands of recipients.",
-        "tanglish": "Union Budget 2020-in aanmai, Dividend Distribution Tax (DDT) neekkam seyyappattathu. Ithu seyarkaalarukkum pangu alikkum yadavarukkum aaruthal alithathu."
+        "english": "The Union Budget 2020 abolished the Dividend Distribution Tax (DDT). Previously, companies paid DDT at 15% on dividends distributed. Now, the dividend income is taxable in the hands of the shareholders/recipients.",
+        "tanglish": "Union Budget 2020-la Dividend Distribution Tax (DDT) niruthappaattapattadhu. Mundhinam companies 15% DDT kattindu varundhu, ipo shareholders-kitta irundhu tax vaangappadum."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Viruses are considered borderline between living and non-living as they show living characteristics only inside host cells and remain inert outside.",
-        "tanglish": "Viruses jeevigalukkum ajeevigalukkum idaiyana ellaiyil ulladhu. Avai otru padukkal ulkul mattume uyirgal pola velankugalai kaankinrana, veliyile anilaiyaga irukkum."
+        "english": "Viruses are considered to be on the borderline between living and non-living organisms because they can only reproduce inside host cells and do not have cellular machinery of their own.",
+        "tanglish": "Viruses living and non-living idaiyil border-la irukkum. Avai host cells ullaye reproduction seiya mudiyum, aana avukku thaniyaaga cellular illa."
       }
     },
     {
@@ -90,7 +90,7 @@
       ],
       "explanation": {
         "english": "Article 42 of the Indian Constitution directs the State to make provision for securing just and humane conditions of work and for maternity relief.",
-        "tanglish": "India Arasiyalamaippu 42-am matthathil, aatchi thaaygalukku aaruthal kidaikkum vidham seyyavendum endru koorukirathu."
+        "tanglish": "Indian Constitution Article 42, State-ku maternity relief kudukka provision seiyya solli directive kodukkum."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Article 18(1) prohibits the conferment of titles by the State, except military or academic distinctions. It abolishes titles like Rai Sahib, Khan Bahadur etc.",
-        "tanglish": "India Arasiyalamaippu 18(1)-am matthathil, aatchi padavaigal kudukka koodaathu endradhu thadai seyyappattullathu; paanpadai endralum kalvi endralum matrathavirkal mattume thavira."
+        "english": "Article 18(1) of the Constitution prohibits the State from conferring any titles except military or academic distinctions.",
+        "tanglish": "Constitution Article 18(1), State military or academic distinction thavira vera title yellam kudukka mudiyadhu endru koorum."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "Maach is a traditional musical theatre form from Madhya Pradesh, combining folk music, dance and drama. It is popular in the Malwa region.",
-        "tanglish": "Maach endradhu Madhya Pradesh maanilathu udalin padithoor kalai. Idhu makkal isai, kuththam matrum nadagam ondri amaikappatta kalai."
+        "english": "Maach is a traditional folk theatre form of Madhya Pradesh, involving music, dance and dialogues.",
+        "tanglish": "Maach Madhya Pradesh-ku uriya traditonal natakam. Ithil music, dance, pesa podhu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Atanu Das is an Indian professional archer who received the Arjuna Award 2020 for his outstanding contribution to the sport of archery.",
-        "tanglish": "Atanu Das oru Bhaarathiya villaiyadi. Avar 2020 Arjuna Award parisu pettrathu thurul viladuthal thurathil avar seithathukku."
+        "english": "Atanu Das is an Indian archer who received the Arjuna Award in 2020 for his excellence in archery.",
+        "tanglish": "Atanu Das oru Indian archer. Avarku 2020-la Arjuna Award archery-la perform panna kudukkappattadhu."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "The International Booker Prize 2020 was awarded to 'The Discomfort of Evening' written by Marieke Lucas Rijneveld, translated from Dutch by Michele Hutchison.",
-        "tanglish": "2020 International Booker Prize 'The Discomfort of Evening' endra puthakathukku kidaithathu. Marieke Lucas Rijneveld ezhuthina indha puthakam Dutch mozhiyilirundhu mutharjam seyyappattullathu."
+        "english": "The Discomfort of Evening by Marieke Lucas Rijneveld won the International Booker Prize 2020.",
+        "tanglish": "The Discomfort of Evening Marieke Lucas Rijneveld ezhuthiyathu, International Booker Prize 2020 vangiyadhu."
       }
     },
     {
@@ -239,8 +239,8 @@
         }
       ],
       "explanation": {
-        "english": "Uday Kotak was appointed as the Chairperson of the Advisory Committee on Corporate Insolvency Resolution and Liquidation process under IBBI in June 2020.",
-        "tanglish": "June 2020-il Uday Kotak, Corporate Insolvency Resolution matrum Liquidation process salai kuzhu thanivaraga niyamikkappattar."
+        "english": "Uday Kotak was appointed as Chairperson of the Advisory Committee on Corporate Insolvency Resolution and Liquidation Process by the IBBI in June 2020.",
+        "tanglish": "Uday Kotak, June 2020-la IBBI Corporate Insolvency Resolution and Liquidation Committee chairperson-ah appoint senjanga."
       }
     },
     {
@@ -269,8 +269,8 @@
         }
       ],
       "explanation": {
-        "english": "West Bengal shares borders with Jharkhand, Bihar, Odisha, Sikkim and Assam. Meghalaya borders Assam and Bangladesh but does not share a border with West Bengal.",
-        "tanglish": "West Bengal maanilam Jharkhand, Bihar, Odisha, Sikkim, Assam endra maanilangalai adi padukirathu. Meghalaya West Bengal maanilathai adi padukavillai."
+        "english": "West Bengal shares borders with Jharkhand, Bihar, Odisha, Sikkim and Assam, but not with Meghalaya.",
+        "tanglish": "West Bengal Jharkhand, Bihar, Odisha, Sikkim, Assam oda border share pannum, aana Meghalaya oda illa."
       }
     },
     {
@@ -299,8 +299,8 @@
         }
       ],
       "explanation": {
-        "english": "Rattan Lal was awarded the 2020 World Food Prize for developing and mainstreaming a soil-centric approach to increasing food production that conserves natural resources.",
-        "tanglish": "Rattan Lal-ukku 2020 World Food Prize kidaithathu. Avar nilaiyaana mann uram sadup payanpaduthum muraiyai vikkiratharkum, unavu utpadippai valarpadharkum seythathurkkana."
+        "english": "Dr. Rattan Lal was awarded the 2020 World Food Prize for developing and mainstreaming a soil-centric approach to increasing food production and restoring degraded soils.",
+        "tanglish": "Dr. Rattan Lal, soil-centric approach-la food production increase panna World Food Prize 2020 vanginar."
       }
     },
     {
@@ -329,8 +329,8 @@
         }
       ],
       "explanation": {
-        "english": "Under the new tax regime in Budget 2020, the tax rate for income between ₹5 lakh to ₹7.5 lakh was reduced to 10% from the previous 20%.",
-        "tanglish": "2020 Union Budget-il pudhiya vari padupu nilai, ₹5 latcham irundu ₹7.5 latcham varai varumaanathirkku 10% vari kattappattullathu; ithu munbu 20% irundhu kuraipe sutram."
+        "english": "Under the new income tax regime announced in Budget 2020, the tax rate for income between ₹5 lakh to ₹7.5 lakh was reduced to 10%.",
+        "tanglish": "Budget 2020-la puthiya tax regime-la, ₹5 lakh irundhu ₹7.5 lakh vara income-ku 10% tax."
       }
     }
   ]

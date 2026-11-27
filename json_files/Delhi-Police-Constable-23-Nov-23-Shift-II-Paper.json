@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "The Communist Party of India was founded in Kanpur in 1925. It was established by revolutionaries including MN Roy.",
-        "tanglish": "Communist Party of India 1925-aam aandu Kanpur nagarathil sthapikkappattadhu. Idhu MN Roy poondu irundha punalthuli koottam moolamaaga sthapikkappattadhu."
+        "english": "The Communist Party of India was founded in Kanpur (then Cawnpore) in 1925. It was established by a group of revolutionaries including Satyabhakta and M.N. Roy.",
+        "tanglish": "Communist Party of India 1925 varudam Kanpur (Cawnpore) nagarathil arambikkappattathu. Idhu Satyabhakta, M.N. Roy matrum pala thondargalal arambikkappattathu."
       }
     },
     {
@@ -39,7 +39,7 @@
       "options": [
         {
           "id": "1",
-          "text": "Remo D'Souza",
+          "text": "Remo D' Souza",
           "is_correct": false
         },
         {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Vijay Ganguly won the 67th Filmfare Award 2022 for Best Choreography for the film Atrangi Re, specifically for the song 'Chaka Chak'.",
-        "tanglish": "Vijay Ganguly Atrangi Re padathirkaga 67-aam Filmfare Award 2022 Best Choreographyaward vanginaar. Migavum 'Chaka Chak' paattukaga thaan avargal inayattam seithu award vanginaar."
+        "english": "Vijay Ganguly won the 67th Filmfare Award for Best Choreography for the song 'Chaka Chak' from the film Atrangi Re (2021).",
+        "tanglish": "Atrangi Re padathilirundhu 'Chaka Chak' paattukkaaga Vijay Ganguly 67th Filmfare Award Best Choreography virudhu potrukkar."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "Nagaland recorded the lowest population growth rate during the 2011 Census, with a negative growth rate of -0.58%.",
-        "tanglish": "2011 Census-il Nagaland maanilathu matrulla maanilangalai vida adhigam negative growth rate (-0.58%) edam petru Indiaavil kammi saagasa vilaadchaalaiyai (lowest growth rate) eduthu kanbithadhu."
+        "english": "According to Census 2011, Nagaland recorded the lowest population growth rate at -0.58%, which is a negative growth due to various socio-economic factors.",
+        "tanglish": "2011 Census anusaaram Nagaland thani valarchiyile erundhaan. Athin valarchi vakkudam -0.58% negative growth ah irundhuthu."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Globalisation has led to increased inequality between countries, as developed nations benefit more from global trade compared to developing nations.",
-        "tanglish": "Globalisation naadugal idaiyil aniyaayathai (inequality) perukkum. Valarndha naadugal ulaga viyabaarathil irundhu adhigam payan petrudan, valarum naadugal adhigam labikkavadhillai."
+        "english": "Globalization has led to increased inequality between developed and developing countries. While it promotes economic growth, the benefits are not evenly distributed, often favoring developed nations and widening the gap between rich and poor countries.",
+        "tanglish": "Globalisation valarndha nattugalukkum valarum nattugalukkum ulla gap ah perukidhu. Idhukku mukkiyama developed nattugal than koodiya payan petrukkirathu."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "According to the Planning Commission of India (2011-12), Chhattisgarh had the highest percentage of population below the poverty line at 39.93%.",
-        "tanglish": "India Planning Commission 2011-12 anumaanithathu prakaaram, Chhattisgarh maanilathil 39.93% perithanam jaanavarigal poverty line keel irukkiraar. Idhu Indiaavil adhigam aagum."
+        "english": "As per the Planning Commission of India data (2011-12), Chhattisgarh had the highest percentage of population below the poverty line at 39.93%, followed by Jharkhand and Bihar.",
+        "tanglish": "Planning Commission India 2011-12 anusaaram Chhattisgarh than elakkathira varumai rekayil 39.93% janaganathodan adhigam aalukalai kurithu adhigapaduthiyathu."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Guru Amubi Singh is a renowned Manipuri dancer who won the Sangeet Natak Akademi Award for his contributions to Manipuri dance.",
-        "tanglish": "Guru Amubi Singh prasiddhaana Manipuri nirtha kalagaraar. Avargal Manipuri nirthathukku seitha sevaiykalukaga Sangeet Natak Akademi Award vanginaar."
+        "english": "Guru Amubi Singh was a renowned exponent of Manipuri dance. He received the Sangeet Natak Akademi Award for his contribution to the Manipuri dance form.",
+        "tanglish": "Guru Amubi Singh Manipuri nadanat margathil pugazh paadinaargal. Avar Manipuri nadanathirkaga Sangeet Natak Akademi Award potrukkar."
       }
     },
     {
@@ -209,8 +209,8 @@
         }
       ],
       "explanation": {
-        "english": "Teliaya Dam (also spelled Tilaiya Dam) is located in Jharkhand on the Barakar River. It is one of the first dams built under the Damodar Valley Corporation.",
-        "tanglish": "Teliaya Dam (Tilaiya Dam) Jharkhand maanilathil Barakar aatril amaikkappattulladhu. Idhu Damodar Valley Corporation kizha kattappatta muthal anaiyagalil ondru."
+        "english": "Tilaiya Dam (also spelled Teliaya) is located in Jharkhand on the Barakar River. It was the first dam and hydroelectric power station constructed by Damodar Valley Corporation across the Barakar River.",
+        "tanglish": "Teliaya (Tilaiya) Dam Jharkhand maanilathil ullathu. Idhu Barakar aatril Damodar Valley Corporation Kaiyalavu nirmanam seiyyapattathu."
       }
     }
   ]

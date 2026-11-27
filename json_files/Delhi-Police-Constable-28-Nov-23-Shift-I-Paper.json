@@ -29,8 +29,8 @@
         }
       ],
       "explanation": {
-        "english": "In North Indian temple architecture (Nagara style), the Shikhara (tower/spire) is classified based on its shape into Latina (curvilinear) and Phamsana (stepped pyramidal) types.",
-        "tanglish": "Uttara indiya kovil kattida muraiyil (Nagara thotil), Shikhara (gopuram) dhisai muraiyai azhaithu Latina (vakaiver adakkam) matrum Phamsana (padipatta piramid) endru vakuppikkappadugindrathu."
+        "english": "In Indian temple architecture, specifically in North Indian (Nagara) style, the Shikhara (spire/tower) is classified into types such as Phamsana (stepped pyramidal tower) and Latina (curved vertical projection with rounded profile).",
+        "tanglish": "Indhiya kovilgalin Shikhara (koppugal) phamsana mattrum latina endra vagaiyaga padikkappadugindrana. Phamsana padamarndha piramid mathiya koppugal; latina vakrarndha profailudan kudhiththa koppugal."
       }
     },
     {
@@ -59,8 +59,8 @@
         }
       ],
       "explanation": {
-        "english": "Oceans are the largest carbon reservoirs on Earth, storing approximately 38,000 gigatons of carbon, significantly more than the atmosphere or terrestrial ecosystems.",
-        "tanglish": "Kadalkal ulagil ulla miga periya karbon paadukaappugalaga ullana. Idhu karbonaipadai 38,000 gigaton karbonai saitaayamaga nilaiyattrullathu, idhu kaatru mandalam matrum nilathiru kattida nilaikal vida miga athigam."
+        "english": "Oceans are the largest carbon reservoirs on Earth, storing approximately 38,000 billion metric tons of carbon, which is significantly more than any other carbon sink including terrestrial ecosystems and the atmosphere.",
+        "tanglish": "Kadalgal bhoomiyile miga periya carbon kudam puli. Ithil 38,000 billion metric ton carbon sorganam seyya pattullana."
       }
     },
     {
@@ -89,8 +89,8 @@
         }
       ],
       "explanation": {
-        "english": "GDP Deflator is calculated as (Nominal GDP / Real GDP) × 100. Substituting the values: (1800/1000) × 100 = 180%.",
-        "tanglish": "GDP Deflator formula anuppadi (Nominal GDP / Real GDP) × 100 endru kanakida vendum. Maathirkaigalai marapatharku: (1800/1000) × 100 = 180%."
+        "english": "GDP Deflator is calculated using the formula: (Nominal GDP / Real GDP) × 100. Substituting the given values: (1800/1000) × 100 = 180%. This indicates the overall price level change between the base year and current year.",
+        "tanglish": "GDP deflator = (Nominal GDP / Real GDP) × 100 = (1800/1000) × 100 = 180%. Idhu ulag vilai payirchi alavukkuriththa maatraalargalai kuriththu kanakkidum."
       }
     },
     {
@@ -119,8 +119,8 @@
         }
       ],
       "explanation": {
-        "english": "Dhimsa is a traditional folk dance performed by the tribal communities of Araku Valley in Andhra Pradesh. Bihu is from Assam, Garba from Gujarat, and Jawara from Madhya Pradesh.",
-        "tanglish": "Dhimsa endrathu Andhra Pradesh-il Araku malaigalilulla ina makkal aadum oru padal aattam. Bihu endrathu Assam-kku uriyathu, Garba Gujarat-kku uriyathu, matrum Jawara Madhya Pradesh-kku uriyathu."
+        "english": "Dhimsa is a traditional folk dance performed by tribal communities in the Araku Valley of Andhra Pradesh. Bihu is from Assam, Garba from Gujarat, and Jawara is a harvest dance from Madhya Pradesh.",
+        "tanglish": "Dhimsa aattam Andhira Pradesh Araku mottathu adiyalaalaral aada padugiradhu. Bihu Assam, Garba Gujarat, Jawara Madhya Pradesh enbravatrai paadum."
       }
     },
     {
@@ -149,8 +149,8 @@
         }
       ],
       "explanation": {
-        "english": "S-waves cannot travel through the Earth's liquid outer core, creating a shadow zone beyond 105° from the epicenter where they are not recorded, while P-waves continue to be detected.",
-        "tanglish": "S-tarangal ulagin naduvilulla thanmaiyana ul padalam veedil payanam seyyamale, 105° thaandi seismograph-il pidikkappadaadhu, anaithu P-tarangal pidikkappadum."
+        "english": "S-waves cannot travel through the liquid outer core of the Earth. Beyond 105° from the epicentre, S-waves enter the shadow zone and cannot be detected, while P-waves can still be recorded as they travel through the core. Beyond approximately 145°, P-waves also enter a shadow zone.",
+        "tanglish": "S-alagugal bhoomiyin vadakoor baahiyaal sandhiththu selakkaatavai. 105° thaandi ulla idangalil S-alagugal illamal, P-alagugal mattume sevikkappadum."
       }
     },
     {
@@ -179,8 +179,8 @@
         }
       ],
       "explanation": {
-        "english": "Globalization involves integration with world economies (I) and promotes competition among producers (II). However, appreciation of domestic currency makes exports expensive, thereby reducing exports, not improving them (III is false).",
-        "tanglish": "Ulaga maitthanmai ulaga arthangaludan ondripatuthal (I) matrum ilainjarkal idaiyil pothechchi varuthuvathu (II) unmai. Ana, nattu mudra vakeerippu voopa vilaivukkalai vila perukkum, athanai yum vilaivukkalai kuraiyum, matramillai (III poiyana seithi)."
+        "english": "Globalisation involves integration with world economies and promotes competition among producers. However, appreciation of domestic currency makes exports more expensive in foreign markets, thereby reducing export competitiveness rather than improving it.",
+        "tanglish": "Ulaga muyaatchi ulaga atruporulaththudan oththuzhavukkum, utpanniyorgal idaiyil porththi koormigaiyaiyum valarum. Anaithu nattraik kaasu vela eeriththal, atruporulgal vilai achcham aagavittu, atruporul thanithap paduvaigal kuraindhuvidum."
       }
     }
   ]
