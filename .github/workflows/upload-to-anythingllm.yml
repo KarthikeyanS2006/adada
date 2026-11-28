@@ -6,6 +6,11 @@ on:
     paths:
       - '**/*.pdf'
   workflow_dispatch:
+    inputs:
+      delay_seconds:
+        description: 'Seconds to wait between each PDF'
+        required: false
+        default: '20'
 
 jobs:
   upload-pdf:
@@ -16,15 +21,16 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Upload changed PDFs to AnythingLLM
+      - name: Upload and embed PDFs into TNPSC workspace
         env:
           ANYTHINGLLM_API_KEY: ${{ secrets.ANYTHINGLLM_API_KEY }}
           WORKSPACE_SLUG: ${{ vars.ANYTHINGLLM_WORKSPACE }}
+          DELAY: ${{ github.event.inputs.delay_seconds || '20' }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
             FILES=$(git diff --name-only --diff-filter=AM "${{ github.event.before }}" "${{ github.sha }}" -- '*.pdf')
           else
-            FILES=$(find . -type f -name '*.pdf' | sed 's|^\./||')
+            FILES=$(find . -type f -name '*.pdf' | sed 's|^\./||' | sort)
           fi
 
           if [ -z "$FILES" ]; then
@@ -33,11 +39,32 @@ jobs:
           fi
 
           echo "$FILES" | while IFS= read -r file; do
-            echo "Uploading $file to workspace $WORKSPACE_SLUG..."
-            curl --fail-with-body -s -X POST \
+            echo "1/2 Uploading $file to My Documents..."
+            UPLOAD_RES=$(curl --fail-with-body --max-time 180 -s -X POST \
               "https://karthikeyans2006-n8n1.hf.space/api/v1/document/upload" \
               -H "Authorization: Bearer $ANYTHINGLLM_API_KEY" \
-              -F "file=@$file" \
-              -F "addToWorkspaces=$WORKSPACE_SLUG"
+              -F "file=@$file") || {
+                echo "::warning::Upload failed for $file"
+                sleep "$DELAY"
+                continue
+              }
+
+            DOC_LOC=$(echo "$UPLOAD_RES" | jq -r '.documents[0].location // empty')
+            if [ -z "$DOC_LOC" ]; then
+              echo "::warning::No document location returned for $file: $UPLOAD_RES"
+              sleep "$DELAY"
+              continue
+            fi
+
+            echo "2/2 Moving $DOC_LOC into workspace '$WORKSPACE_SLUG' and embedding..."
+            PAYLOAD=$(jq -n --arg loc "$DOC_LOC" '{adds: [$loc]}')
+            curl --fail-with-body --max-time 180 -s -X POST \
+              "https://karthikeyans2006-n8n1.hf.space/api/v1/workspace/${WORKSPACE_SLUG}/update-embeddings" \
+              -H "Authorization: Bearer $ANYTHINGLLM_API_KEY" \
+              -H "Content-Type: application/json" \
+              -d "$PAYLOAD" || echo "::warning::Embed failed for $file"
+
             echo ""
+            echo "Waiting ${DELAY}s for CPU to settle..."
+            sleep "$DELAY"
           done
