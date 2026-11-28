@@ -24,7 +24,7 @@ jobs:
       - name: Upload and embed PDFs into TNPSC workspace
         env:
           ANYTHINGLLM_API_KEY: ${{ secrets.ANYTHINGLLM_API_KEY }}
-          WORKSPACE_SLUG: ${{ vars.ANYTHINGLLM_WORKSPACE }}
+          WORKSPACE_SLUG: tnpsc
           DELAY: ${{ github.event.inputs.delay_seconds || '20' }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
