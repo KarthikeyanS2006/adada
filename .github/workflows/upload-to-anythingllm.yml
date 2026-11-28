@@ -1,0 +1,43 @@
+name: Upload PDFs to AnythingLLM
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**/*.pdf'
+  workflow_dispatch:
+
+jobs:
+  upload-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Upload changed PDFs to AnythingLLM
+        env:
+          ANYTHINGLLM_API_KEY: ${{ secrets.ANYTHINGLLM_API_KEY }}
+          WORKSPACE_SLUG: ${{ vars.ANYTHINGLLM_WORKSPACE }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            FILES=$(git diff --name-only --diff-filter=AM "${{ github.event.before }}" "${{ github.sha }}" -- '*.pdf')
+          else
+            FILES=$(find . -type f -name '*.pdf' | sed 's|^\./||')
+          fi
+
+          if [ -z "$FILES" ]; then
+            echo "No PDF files to upload."
+            exit 0
+          fi
+
+          echo "$FILES" | while IFS= read -r file; do
+            echo "Uploading $file to workspace $WORKSPACE_SLUG..."
+            curl --fail-with-body -s -X POST \
+              "https://karthikeyans2006-n8n1.hf.space/api/v1/document/upload" \
+              -H "Authorization: Bearer $ANYTHINGLLM_API_KEY" \
+              -F "file=@$file" \
+              -F "addToWorkspaces=$WORKSPACE_SLUG"
+            echo ""
+          done
